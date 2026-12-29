@@ -1,0 +1,13 @@
+# RenPyWeb progressive download rules - first match applies
+# '+' = progressive download, '-' = keep in game.zip (default)
+# See https://www.renpy.org/doc/html/build.html#classifying-and-ignoring-files for matching
+#
+# +/- type path
+- image game/gui/**
+- image game/atlas/**
+- image game/film/**
+- music game/film/**
+- voice game/film/**
++ image game/**
++ music game/audio/**
++ voice game/voice/**

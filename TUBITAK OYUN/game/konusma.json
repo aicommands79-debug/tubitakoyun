@@ -1,0 +1,2682 @@
+{
+  "s01": {
+    "witness": "Saray görevlisi",
+    "lines": [
+      {
+        "id": "s01_0",
+        "text": "Tahtın önündeki kalabalık iki yana açıldı. Genç hükümdar Edirne’ye dönmüştü.",
+        "who": "Anlatıcı",
+        "v": 0,
+        "at": 0.22
+      },
+      {
+        "id": "s01_1",
+        "text": "Yeni padişahın önüne hangi haritayı sereyim?",
+        "who": "Kâtip",
+        "v": 1,
+        "at": 6.94
+      },
+      {
+        "id": "s01_2",
+        "text": "İki yakayı da göstersin. Şu dar geçit ikisini birbirine bağlıyor.",
+        "who": "Görevli",
+        "v": 2,
+        "at": 10.97
+      },
+      {
+        "id": "s01_3",
+        "text": "İkinci Mehmed, ikinci kez tahta çıktığında on dokuz yaşındaydı. Önce barış antlaşmalarını yeniledi ve hazırlıklara girişti.",
+        "who": "Anlatıcı",
+        "v": 0,
+        "at": 17.17
+      }
+    ],
+    "length": 30
+  },
+  "s02": {
+    "witness": "Divan kâtibi",
+    "lines": [
+      {
+        "id": "s02_0",
+        "text": "Bizans elçileri, taht üzerinde hak iddia edebilecek Şehzade Orhan için daha fazla para istiyordu.",
+        "who": "Anlatıcı",
+        "v": 0,
+        "at": 0.22
+      },
+      {
+        "id": "s02_1",
+        "text": "Karaman’dan haber geldi. Sultan dönüş yolunda.",
+        "who": "Ulak",
+        "v": 1,
+        "at": 8.23
+      },
+      {
+        "id": "s02_2",
+        "text": "Venedik elçisine de haber ver. Macaristan mektubu henüz mühürlenmedi.",
+        "who": "Kâtip",
+        "v": 2,
+        "at": 13.2
+      },
+      {
+        "id": "s02_3",
+        "text": "Anadolu’daki seferin ardından yenilenen antlaşmalar, Osmanlıların İstanbul’a yönelmesini kolaylaştırdı.",
+        "who": "Anlatıcı",
+        "v": 0,
+        "at": 19.56
+      }
+    ],
+    "length": 30
+  },
+  "s03": {
+    "witness": "Taş ustası",
+    "lines": [
+      {
+        "id": "s03_0",
+        "text": "Bin dört yüz elli ikinin baharında, Boğaz’ın en dar yerinde taş üstüne taş konuyordu.",
+        "who": "Anlatıcı",
+        "v": 0,
+        "at": 0.22
+      },
+      {
+        "id": "s03_1",
+        "text": "Taşı buraya bırak. Karşı kıyıdaki kaleyi görüyor musun?",
+        "who": "Usta",
+        "v": 1,
+        "at": 7.24
+      },
+      {
+        "id": "s03_2",
+        "text": "Görüyorum. Burç bitince buradan bütün geçidi görebileceğiz.",
+        "who": "İşçi",
+        "v": 2,
+        "at": 12.64
+      },
+      {
+        "id": "s03_3",
+        "text": "Yaklaşık dört ayda yükselen Rumeli Hisarı, Anadolu Hisarı ile birlikte Karadeniz’den gelen gemilerin geçişini denetledi.",
+        "who": "Anlatıcı",
+        "v": 0,
+        "at": 18.26
+      }
+    ],
+    "length": 30
+  },
+  "s04": {
+    "witness": "Dökümhane işçisi",
+    "lines": [
+      {
+        "id": "s04_0",
+        "text": "Edirne’de Urban ve Osmanlı ustaları büyük tunç toplar döküyordu. Deneme öncesi tellallar halka haber verdi.",
+        "who": "Anlatıcı",
+        "v": 0,
+        "at": 0.22
+      },
+      {
+        "id": "s04_1",
+        "text": "Tekerlek çamura gömüldü. Biraz daha tahta getirin!",
+        "who": "Arabacı",
+        "v": 1,
+        "at": 9.12
+      },
+      {
+        "id": "s04_2",
+        "text": "Önce şu köprüye bakalım. Bu ağırlığı taşımalı.",
+        "who": "Yol ustası",
+        "v": 2,
+        "at": 14.45
+      },
+      {
+        "id": "s04_3",
+        "text": "İşçilerin bir bölümü yolu düzeltti. Diğerleri dev yükü dengede tutarak İstanbul’a kadar konvoya eşlik etti.",
+        "who": "Anlatıcı",
+        "v": 0,
+        "at": 19.41
+      }
+    ],
+    "length": 30
+  },
+  "s05": {
+    "witness": "Şehir sakini",
+    "lines": [
+      {
+        "id": "s05_0",
+        "text": "Ayasofya’da kiliselerin birleşmesi ilan edildi. Batı’dan yardım beklenirken şehirdeki tartışma büyüdü.",
+        "who": "Anlatıcı",
+        "v": 0,
+        "at": 0.22
+      },
+      {
+        "id": "s05_1",
+        "text": "Rıhtımda yine bir kalabalık var. Kim gelmiş?",
+        "who": "Tüccar",
+        "v": 1,
+        "at": 8.6
+      },
+      {
+        "id": "s05_2",
+        "text": "Cenevizli komutan ve askerleri. Haliç’in ağzına da zincir geriyorlar.",
+        "who": "Kayıkçı",
+        "v": 2,
+        "at": 13.45
+      },
+      {
+        "id": "s05_3",
+        "text": "Giustiniani savunmaya katıldı. Bahar geldiğinde Osmanlı ordusu kara surlarının karşısında yerini almıştı.",
+        "who": "Anlatıcı",
+        "v": 0,
+        "at": 19.88
+      }
+    ],
+    "length": 30
+  },
+  "s06": {
+    "witness": "Topçu eri",
+    "lines": [
+      {
+        "id": "s06_0",
+        "text": "Altı Nisan’da kuşatma hattı kapandı. İkinci Mehmed’in şehri teslim etme çağrısı reddedildi.",
+        "who": "Anlatıcı",
+        "v": 0,
+        "at": 0.22
+      },
+      {
+        "id": "s06_1",
+        "text": "Duman dağıldı. Dış duvarın taşları yere inmiş.",
+        "who": "Gözcü",
+        "v": 1,
+        "at": 8.09
+      },
+      {
+        "id": "s06_2",
+        "text": "Gece boyunca sesler kesilmedi. Gediği içeriden kapatıyorlar.",
+        "who": "Görevli",
+        "v": 2,
+        "at": 13.13
+      },
+      {
+        "id": "s06_3",
+        "text": "On iki Nisan’da ağır bombardıman başladı. Kara surlarındaki gedikler kuşatma boyunca tekrar tekrar onarıldı.",
+        "who": "Anlatıcı",
+        "v": 0,
+        "at": 19.11
+      }
+    ],
+    "length": 30
+  },
+  "s07": {
+    "witness": "Hendek başındaki asker",
+    "lines": [
+      {
+        "id": "s07_0",
+        "text": "On sekiz Nisan gecesi, Lykos Vadisi’nde açılan gedik karanlıkta güçlükle seçiliyordu.",
+        "who": "Anlatıcı",
+        "v": 0,
+        "at": 0.22
+      },
+      {
+        "id": "s07_1",
+        "text": "Hendekten ötesini göremiyorum. Meşaleler söndü!",
+        "who": "Asker",
+        "v": 1,
+        "at": 7.52
+      },
+      {
+        "id": "s07_2",
+        "text": "Geri dönüyoruz. Yanındakileri de çağır, kimse geride kalmasın.",
+        "who": "Çavuş",
+        "v": 2,
+        "at": 12.57
+      },
+      {
+        "id": "s07_3",
+        "text": "Surların önündeki dar geçitte saldırı durdu. İlk büyük gece hücumunun püskürtülmesi şehirde savunmaya güveni artırdı.",
+        "who": "Anlatıcı",
+        "v": 0,
+        "at": 18.9
+      }
+    ],
+    "length": 30
+  },
+  "s08": {
+    "witness": "Marmara kıyısında bir denizci",
+    "lines": [
+      {
+        "id": "s08_0",
+        "text": "Yirmi Nisan sabahı Marmara’da dört büyük yardım gemisinin yelkenleri belirdi.",
+        "who": "Anlatıcı",
+        "v": 0,
+        "at": 0.22
+      },
+      {
+        "id": "s08_1",
+        "text": "Rüzgâr kesildi. Gemiler yerinden kıpırdamıyor.",
+        "who": "Kayıkçı",
+        "v": 1,
+        "at": 6.29
+      },
+      {
+        "id": "s08_2",
+        "text": "Bayrağa bak! Rüzgâr geri döndü. Şimdi Haliç’e gidiyorlar.",
+        "who": "Denizci",
+        "v": 2,
+        "at": 11.38
+      },
+      {
+        "id": "s08_3",
+        "text": "Yüksek bordalı gemiler Osmanlı kadırgalarını aşarak zincirin ardına geçti. Kuşatma için yeni bir yol aranacaktı.",
+        "who": "Anlatıcı",
+        "v": 0,
+        "at": 17.86
+      }
+    ],
+    "length": 30
+  },
+  "s09": {
+    "witness": "Kızak hattındaki işçi",
+    "lines": [
+      {
+        "id": "s09_0",
+        "text": "Yirmi bir Nisan gecesi, Galata sırtlarında yağlanmış kalaslar Tophane’den Haliç’e uzanıyordu.",
+        "who": "Anlatıcı",
+        "v": 0,
+        "at": 0.22
+      },
+      {
+        "id": "s09_1",
+        "text": "Halat gerildi. Birlikte çekelim. Hazır mısınız?",
+        "who": "Usta",
+        "v": 1,
+        "at": 7.96
+      },
+      {
+        "id": "s09_2",
+        "text": "Biraz daha! Tepeyi aştık. Aşağıda su görünüyor!",
+        "who": "İşçi",
+        "v": 2,
+        "at": 13.75
+      },
+      {
+        "id": "s09_3",
+        "text": "Sabah olduğunda onlarca gemi Haliç’teydi. Zincir yerinde duruyordu ama artık şehrin kuzey kıyıları da tehdit altındaydı.",
+        "who": "Anlatıcı",
+        "v": 0,
+        "at": 19.76
+      }
+    ],
+    "length": 30
+  },
+  "s10": {
+    "witness": "Haliç nöbetçisi",
+    "lines": [
+      {
+        "id": "s10_0",
+        "text": "Yirmi sekiz Nisan gecesi, Haliç’teki Osmanlı gemilerine doğru bir grup tekne yaklaştı.",
+        "who": "Anlatıcı",
+        "v": 0,
+        "at": 0.22
+      },
+      {
+        "id": "s10_1",
+        "text": "Şu ışığı görüyor musun? Az önce kıyıya daha yakındı.",
+        "who": "Nöbetçi",
+        "v": 1,
+        "at": 7.46
+      },
+      {
+        "id": "s10_2",
+        "text": "Görüyorum. Limana haber verdiler. Herkes ayakta.",
+        "who": "Denizci",
+        "v": 2,
+        "at": 12.81
+      },
+      {
+        "id": "s10_3",
+        "text": "Ateş gemileriyle yapılan baskın önceden haber alınmıştı. Mayıs başında kara surlarına yapılan hücum da sonuç vermedi.",
+        "who": "Anlatıcı",
+        "v": 0,
+        "at": 18.79
+      }
+    ],
+    "length": 30
+  },
+  "s11": {
+    "witness": "Tüneldeki işçi",
+    "lines": [
+      {
+        "id": "s11_0",
+        "text": "Mayıs ortasında kuşatmanın sesleri toprağın altına kadar inmişti. İki taraftan tüneller kazılıyordu.",
+        "who": "Anlatıcı",
+        "v": 0,
+        "at": 0.22
+      },
+      {
+        "id": "s11_1",
+        "text": "Bir dakika durun. Şu vuruşu siz de duydunuz mu?",
+        "who": "İşçi",
+        "v": 1,
+        "at": 8.84
+      },
+      {
+        "id": "s11_2",
+        "text": "Bizimkiler kazmayı bıraktı. Ses, öteki taraftan geliyor.",
+        "who": "Usta",
+        "v": 2,
+        "at": 13.85
+      },
+      {
+        "id": "s11_3",
+        "text": "Karşı tüneller ilerlemeyi durdurdu. Yukarıda ise hendeğe kadar getirilen ahşap kuşatma kulesi yanıyordu.",
+        "who": "Anlatıcı",
+        "v": 0,
+        "at": 20.08
+      }
+    ],
+    "length": 30
+  },
+  "s12": {
+    "witness": "Meclis görevlisi",
+    "lines": [
+      {
+        "id": "s12_0",
+        "text": "Mayıs sonunda erzak, yorgunluk ve dışarıdan gelebilecek yardım haberleri savaş meclisini ikiye böldü.",
+        "who": "Anlatıcı",
+        "v": 0,
+        "at": 0.22
+      },
+      {
+        "id": "s12_1",
+        "text": "Çadırın önünde bekliyorlar. Kuşatma kalkacak mı?",
+        "who": "Ulak",
+        "v": 1,
+        "at": 8.25
+      },
+      {
+        "id": "s12_2",
+        "text": "Karar çıktı. Hazırlıklar bu gece tamamlanacak.",
+        "who": "Kâtip",
+        "v": 2,
+        "at": 13.65
+      },
+      {
+        "id": "s12_3",
+        "text": "Çandarlı Halil Paşa çekilme yanlısıydı. İkinci Mehmed ve Zağanos Paşa genel hücumdan yanaydı. Şehirde son ayin yapıldı.",
+        "who": "Anlatıcı",
+        "v": 0,
+        "at": 18.72
+      }
+    ],
+    "length": 30
+  },
+  "s13": {
+    "witness": "Surlar önünde bir asker",
+    "lines": [
+      {
+        "id": "s13_0",
+        "text": "Yirmi dokuz Mayıs’ın ilk saatlerinde davullar çaldı. Kara surlarının önünde genel hücum başladı.",
+        "who": "Anlatıcı",
+        "v": 0,
+        "at": 0.22
+      },
+      {
+        "id": "s13_1",
+        "text": "Öndeki birlikler geri geliyor. Hava hâlâ karanlık.",
+        "who": "Gözcü",
+        "v": 1,
+        "at": 8.11
+      },
+      {
+        "id": "s13_2",
+        "text": "Anadolu birlikleri geçiyor. Yol boyunca bütün meşaleler yandı.",
+        "who": "Asker",
+        "v": 2,
+        "at": 13.52
+      },
+      {
+        "id": "s13_3",
+        "text": "İlk dalga savunmayı yıprattı. İkinci dalgada düzenli birlikler gediklere ulaştı. Surların ardındaki direniş sürüyordu.",
+        "who": "Anlatıcı",
+        "v": 0,
+        "at": 19.42
+      }
+    ],
+    "length": 30
+  },
+  "s14": {
+    "witness": "Sur nöbetçisi",
+    "lines": [
+      {
+        "id": "s14_0",
+        "text": "Şafak yaklaşırken dinlenmiş yeniçeriler ilerledi. Topkapı gediğinde savunmayı yöneten Giustiniani yaralandı.",
+        "who": "Anlatıcı",
+        "v": 0,
+        "at": 0.22
+      },
+      {
+        "id": "s14_1",
+        "text": "Komutanı nereye götürüyorlar? İskeleye mi?",
+        "who": "Nöbetçi",
+        "v": 1,
+        "at": 8.8
+      },
+      {
+        "id": "s14_2",
+        "text": "Evet, yaralandı. Surların üstünde herkes onu soruyor.",
+        "who": "Haberci",
+        "v": 2,
+        "at": 13.5
+      },
+      {
+        "id": "s14_3",
+        "text": "Komutanın geri çekilmesi savunmacılar arasında paniğe yol açtı. Gün doğarken gedikteki düzen çözülmeye başladı.",
+        "who": "Anlatıcı",
+        "v": 0,
+        "at": 19.42
+      }
+    ],
+    "length": 30
+  },
+  "s15": {
+    "witness": "Burçlardaki tanık",
+    "lines": [
+      {
+        "id": "s15_0",
+        "text": "Sabah güneşi yükselirken Topkapı hattındaki savunma çözüldü. Burçlarda Osmanlı sancakları görünüyordu.",
+        "who": "Anlatıcı",
+        "v": 0,
+        "at": 0.22
+      },
+      {
+        "id": "s15_1",
+        "text": "Yukarı bak! Sancağı görüyor musun?",
+        "who": "Gözcü",
+        "v": 1,
+        "at": 8.91
+      },
+      {
+        "id": "s15_2",
+        "text": "Görüyorum. İlk kimin çıktığını buradan seçemiyorum.",
+        "who": "Haberci",
+        "v": 2,
+        "at": 13.24
+      },
+      {
+        "id": "s15_3",
+        "text": "Elli üç günlük kuşatma sona erdi. Kerkoporta ayrıntısı tartışmalıdır. Ulubatlı Hasan anlatısı daha geç bir metinde karşımıza çıkar.",
+        "who": "Anlatıcı",
+        "v": 0,
+        "at": 18.36
+      }
+    ],
+    "length": 30
+  },
+  "s16": {
+    "witness": "Şehir sakini",
+    "lines": [
+      {
+        "id": "s16_0",
+        "text": "Yirmi dokuz Mayıs öğleden sonra İkinci Mehmed şehre girdi. Ayasofya çevresinde kalabalık bekliyordu.",
+        "who": "Anlatıcı",
+        "v": 0,
+        "at": 0.22
+      },
+      {
+        "id": "s16_1",
+        "text": "Sokağın başında bir duyuru okudular. Ne söylediler?",
+        "who": "Şehir sakini",
+        "v": 1,
+        "at": 8.57
+      },
+      {
+        "id": "s16_2",
+        "text": "Can güvenliği sözü verildiğini söylüyorlar. Yakınlarımızı arayalım.",
+        "who": "Komşu",
+        "v": 2,
+        "at": 13.91
+      },
+      {
+        "id": "s16_3",
+        "text": "Kronikler halka güvence verildiğini aktarır. Savaş ve yağmanın ardından sokaklarda düzeni yeniden kurmak zaman alacaktı.",
+        "who": "Anlatıcı",
+        "v": 0,
+        "at": 19.98
+      }
+    ],
+    "length": 30
+  },
+  "s17": {
+    "witness": "Ayasofya görevlisi",
+    "lines": [
+      {
+        "id": "s17_0",
+        "text": "Fetihten sonraki ilk cuma yaklaşıyordu. Ayasofya’da mihrap ve minber için hazırlık yapıldı.",
+        "who": "Anlatıcı",
+        "v": 0,
+        "at": 0.22
+      },
+      {
+        "id": "s17_1",
+        "text": "Kandillerin yağını kim karşılayacak? Her akşam yenisi gerekiyor.",
+        "who": "Görevli",
+        "v": 1,
+        "at": 7.92
+      },
+      {
+        "id": "s17_2",
+        "text": "Vakıf defterini aç. Çarşıdaki dükkânların gelirlerini oraya yazdık.",
+        "who": "Kâtip",
+        "v": 2,
+        "at": 14.07
+      },
+      {
+        "id": "s17_3",
+        "text": "Bir Haziran’da ilk cuma namazı kılındı. Vakıf gelirleri yapının bakımı ve burada çalışanlar için kullanıldı.",
+        "who": "Anlatıcı",
+        "v": 0,
+        "at": 20.25
+      }
+    ],
+    "length": 30
+  },
+  "s18": {
+    "witness": "Eyüp’te bir ziyaretçi",
+    "lines": [
+      {
+        "id": "s18_0",
+        "text": "Haliç kıyısında, yüzyıllar önce İstanbul önlerinde vefat eden Ebu Eyyub el Ensari’nin mezarı aranıyordu.",
+        "who": "Anlatıcı",
+        "v": 0,
+        "at": 0.22
+      },
+      {
+        "id": "s18_1",
+        "text": "Kıyıya neden bu kadar çok usta gelmiş?",
+        "who": "Ziyaretçi",
+        "v": 1,
+        "at": 8.41
+      },
+      {
+        "id": "s18_2",
+        "text": "Buraya bir türbe yapılacak. Yanına da bir cami kurulacak.",
+        "who": "Usta",
+        "v": 2,
+        "at": 12.19
+      },
+      {
+        "id": "s18_3",
+        "text": "Osmanlı kronikleri, yeri Akşemseddin’in işaret ettiğini anlatır. Eyüp zamanla kentin önemli ziyaret merkezlerinden biri oldu.",
+        "who": "Anlatıcı",
+        "v": 0,
+        "at": 17.7
+      }
+    ],
+    "length": 30
+  },
+  "s19": {
+    "witness": "Berat törenindeki görevli",
+    "lines": [
+      {
+        "id": "s19_0",
+        "text": "Bin dört yüz elli dört yılının ocak ayında Ortodoks Patrikliği için yeni bir dönem başladı.",
+        "who": "Anlatıcı",
+        "v": 0,
+        "at": 0.22
+      },
+      {
+        "id": "s19_1",
+        "text": "Berat hazır mı? Patrik için gelenler avluda bekliyor.",
+        "who": "Kâtip",
+        "v": 1,
+        "at": 7.12
+      },
+      {
+        "id": "s19_2",
+        "text": "Hazır. Cemaatin ibadet ve yönetim hakları da metinde yer alıyor.",
+        "who": "Görevli",
+        "v": 2,
+        "at": 12.59
+      },
+      {
+        "id": "s19_3",
+        "text": "İkinci Mehmed, Gennadios’u patrik olarak onayladı. Bu düzenleme farklı inanç topluluklarının yönetiminde etkili olacaktı.",
+        "who": "Anlatıcı",
+        "v": 0,
+        "at": 18.73
+      }
+    ],
+    "length": 30
+  },
+  "s20": {
+    "witness": "Bedestende bir zanaatkâr",
+    "lines": [
+      {
+        "id": "s20_0",
+        "text": "Fetih sonrasında Anadolu ve Rumeli’den getirilen aileler, ustalar ve tüccarlar mahallelere yerleşti.",
+        "who": "Anlatıcı",
+        "v": 0,
+        "at": 0.22
+      },
+      {
+        "id": "s20_1",
+        "text": "Dün kepenkleri takmıştık. Bugün ilk kumaşlar geldi.",
+        "who": "Zanaatkâr",
+        "v": 1,
+        "at": 8.13
+      },
+      {
+        "id": "s20_2",
+        "text": "Çarşıya su da geldi. Yarın komşu dükkân açılıyor.",
+        "who": "Tüccar",
+        "v": 2,
+        "at": 13.65
+      },
+      {
+        "id": "s20_3",
+        "text": "Bedesten, medreseler ve külliyelerle İstanbul yeni bir başkente dönüşüyordu. Bin dört yüz elli üç, Doğu Roma İmparatorluğu’nun sonu oldu.",
+        "who": "Anlatıcı",
+        "v": 0,
+        "at": 18.88
+      }
+    ],
+    "length": 30
+  },
+  "a01_1": {
+    "witness": "",
+    "lines": [
+      {
+        "id": "a01_1_0",
+        "text": "Divanda bugün kimler var?",
+        "who": "Tanık",
+        "v": 1,
+        "at": 0.22
+      },
+      {
+        "id": "a01_1_1",
+        "text": "Çandarlı Paşa da orada. Yeni hükümdarın çevresinde yeni yüzler görüyorum.",
+        "who": "Tanık",
+        "v": 2,
+        "at": 3.05
+      }
+    ],
+    "length": 10
+  },
+  "a01_2": {
+    "witness": "",
+    "lines": [
+      {
+        "id": "a01_2_0",
+        "text": "Yeni padişah çok gençmiş.",
+        "who": "Tanık",
+        "v": 1,
+        "at": 0.22
+      },
+      {
+        "id": "a01_2_1",
+        "text": "Saray, Orhan meselesini yeniden açmak istiyor. Bakalım elçiler ne haber getirecek.",
+        "who": "Tanık",
+        "v": 2,
+        "at": 2.95
+      }
+    ],
+    "length": 10.1
+  },
+  "a01_3": {
+    "witness": "",
+    "lines": [
+      {
+        "id": "a01_3_0",
+        "text": "Gelibolu iskelesinde yer kalmadı.",
+        "who": "Tanık",
+        "v": 1,
+        "at": 0.22
+      },
+      {
+        "id": "a01_3_1",
+        "text": "Tersanede yeni gemiler hazırlanıyor. Karşı yakaya erzak götüreceğiz.",
+        "who": "Tanık",
+        "v": 2,
+        "at": 3.52
+      }
+    ],
+    "length": 10
+  },
+  "a01_4": {
+    "witness": "",
+    "lines": [
+      {
+        "id": "a01_4_0",
+        "text": "Konya’dan gelen haberi duydun mu?",
+        "who": "Tanık",
+        "v": 1,
+        "at": 0.22
+      },
+      {
+        "id": "a01_4_1",
+        "text": "İbrahim Bey sınırda harekete geçmiş. Sultan önce Anadolu’ya dönecek.",
+        "who": "Tanık",
+        "v": 2,
+        "at": 3.36
+      }
+    ],
+    "length": 10
+  },
+  "a01_5": {
+    "witness": "",
+    "lines": [
+      {
+        "id": "a01_5_0",
+        "text": "Bu defterler Manisa’dan mı geldi?",
+        "who": "Tanık",
+        "v": 1,
+        "at": 0.22
+      },
+      {
+        "id": "a01_5_1",
+        "text": "Evet. Şehzade burada yönetimi öğrenirken bilginleri de çevresinde toplardı.",
+        "who": "Tanık",
+        "v": 2,
+        "at": 3.45
+      }
+    ],
+    "length": 10
+  },
+  "a02_1": {
+    "witness": "",
+    "lines": [
+      {
+        "id": "a02_1_0",
+        "text": "Belgrad yolundaki ulak geri döndü mü?",
+        "who": "Tanık",
+        "v": 1,
+        "at": 0.22
+      },
+      {
+        "id": "a02_1_1",
+        "text": "Döndü. Macaristan’la ateşkes yenilenince sınırdaki gerginlik biraz azaldı.",
+        "who": "Tanık",
+        "v": 2,
+        "at": 3.57
+      }
+    ],
+    "length": 10
+  },
+  "a02_2": {
+    "witness": "",
+    "lines": [
+      {
+        "id": "a02_2_0",
+        "text": "Venedik’ten yardım gemileri çıkacak mı?",
+        "who": "Tanık",
+        "v": 1,
+        "at": 0.22
+      },
+      {
+        "id": "a02_2_1",
+        "text": "Tüccarlar beklemek istiyor. Osmanlı limanlarıyla alışverişi kaybetmekten korkuyorlar.",
+        "who": "Tanık",
+        "v": 2,
+        "at": 3.64
+      }
+    ],
+    "length": 10.7
+  },
+  "a02_3": {
+    "witness": "",
+    "lines": [
+      {
+        "id": "a02_3_0",
+        "text": "Buradan geçen bütün gemileri görebilir miyiz?",
+        "who": "Tanık",
+        "v": 1,
+        "at": 0.22
+      },
+      {
+        "id": "a02_3_1",
+        "text": "Görüyoruz ama hepsini durduramıyoruz. Karşı kıyıya da bir hisar kurulacakmış.",
+        "who": "Tanık",
+        "v": 2,
+        "at": 3.91
+      }
+    ],
+    "length": 10
+  },
+  "a02_4": {
+    "witness": "",
+    "lines": [
+      {
+        "id": "a02_4_0",
+        "text": "Saraydan bir mektup daha geldi.",
+        "who": "Tanık",
+        "v": 1,
+        "at": 0.22
+      },
+      {
+        "id": "a02_4_1",
+        "text": "Mara Hatun’un kurduğu bağlar sürüyor. Despot, anlaşmalara bağlı kalacakmış.",
+        "who": "Tanık",
+        "v": 2,
+        "at": 3.27
+      }
+    ],
+    "length": 10
+  },
+  "a02_5": {
+    "witness": "",
+    "lines": [
+      {
+        "id": "a02_5_0",
+        "text": "Roma’dan ne cevap geldi?",
+        "who": "Tanık",
+        "v": 1,
+        "at": 0.22
+      },
+      {
+        "id": "a02_5_1",
+        "text": "Papa önce kiliselerin birleşmesini istiyor. Bu haber şehirde çok tartışılacak.",
+        "who": "Tanık",
+        "v": 2,
+        "at": 3.02
+      }
+    ],
+    "length": 10
+  },
+  "a03_1": {
+    "witness": "",
+    "lines": [
+      {
+        "id": "a03_1_0",
+        "text": "Dümeni kır, kıyıdan işaret veriyorlar!",
+        "who": "Tanık",
+        "v": 1,
+        "at": 0.22
+      },
+      {
+        "id": "a03_1_1",
+        "text": "Yeni hisardan izin almadan artık Boğaz’ı geçemeyiz. Yelkenleri indir.",
+        "who": "Tanık",
+        "v": 2,
+        "at": 4.05
+      }
+    ],
+    "length": 10
+  },
+  "a03_2": {
+    "witness": "",
+    "lines": [
+      {
+        "id": "a03_2_0",
+        "text": "Kefe’den çıkan gemide ne var?",
+        "who": "Tanık",
+        "v": 1,
+        "at": 0.22
+      },
+      {
+        "id": "a03_2_1",
+        "text": "Buğday çuvalları. İstanbul’a varması için önce yeni hisarın önünden geçmesi gerekiyor.",
+        "who": "Tanık",
+        "v": 2,
+        "at": 3.05
+      }
+    ],
+    "length": 10
+  },
+  "a03_3": {
+    "witness": "",
+    "lines": [
+      {
+        "id": "a03_3_0",
+        "text": "Galata kapılarını kime açacak?",
+        "who": "Tanık",
+        "v": 1,
+        "at": 0.22
+      },
+      {
+        "id": "a03_3_1",
+        "text": "İki yakayla da ticaret yapıyoruz. Burada herkes tarafsız kalmaktan söz ediyor.",
+        "who": "Tanık",
+        "v": 2,
+        "at": 3.24
+      }
+    ],
+    "length": 10
+  },
+  "a03_4": {
+    "witness": "",
+    "lines": [
+      {
+        "id": "a03_4_0",
+        "text": "Mora’dan İstanbul’a asker gidecek mi?",
+        "who": "Tanık",
+        "v": 1,
+        "at": 0.22
+      },
+      {
+        "id": "a03_4_1",
+        "text": "Turahan Bey’in akını başladı. Buradaki birliklerin ayrılması şimdi çok zor.",
+        "who": "Tanık",
+        "v": 2,
+        "at": 3.65
+      }
+    ],
+    "length": 10
+  },
+  "a03_5": {
+    "witness": "",
+    "lines": [
+      {
+        "id": "a03_5_0",
+        "text": "Kapıların kapanacağını söylediler.",
+        "who": "Tanık",
+        "v": 1,
+        "at": 0.22
+      },
+      {
+        "id": "a03_5_1",
+        "text": "Elçilerden kötü haber gelmiş. Pazarda herkes kış için tahıl arıyor.",
+        "who": "Tanık",
+        "v": 2,
+        "at": 3.58
+      }
+    ],
+    "length": 10
+  },
+  "a04_1": {
+    "witness": "",
+    "lines": [
+      {
+        "id": "a04_1_0",
+        "text": "Kalıpları hazırladınız mı?",
+        "who": "Tanık",
+        "v": 1,
+        "at": 0.22
+      },
+      {
+        "id": "a04_1_1",
+        "text": "Tunç hazır. Bakırla kalayı karıştırdık. Bu büyük döküm için çok malzeme gerekti.",
+        "who": "Tanık",
+        "v": 2,
+        "at": 2.86
+      }
+    ],
+    "length": 10
+  },
+  "a04_2": {
+    "witness": "",
+    "lines": [
+      {
+        "id": "a04_2_0",
+        "text": "Köprüyü neden yeniden kuruyoruz?",
+        "who": "Tanık",
+        "v": 1,
+        "at": 0.22
+      },
+      {
+        "id": "a04_2_1",
+        "text": "Edirne’den ağır arabalar gelecek. Önce çatlayan kirişleri değiştirmemiz gerek.",
+        "who": "Tanık",
+        "v": 2,
+        "at": 3.29
+      }
+    ],
+    "length": 10
+  },
+  "a04_3": {
+    "witness": "",
+    "lines": [
+      {
+        "id": "a04_3_0",
+        "text": "Limandaki zırhlı askerler nereye gidiyor?",
+        "who": "Tanık",
+        "v": 1,
+        "at": 0.22
+      },
+      {
+        "id": "a04_3_1",
+        "text": "Giustiniani ile İstanbul’a. Surların savunmasına yardım edecekler.",
+        "who": "Tanık",
+        "v": 2,
+        "at": 3.97
+      }
+    ],
+    "length": 10
+  },
+  "a04_4": {
+    "witness": "",
+    "lines": [
+      {
+        "id": "a04_4_0",
+        "text": "Bu kütükleri neden denize indiriyoruz?",
+        "who": "Tanık",
+        "v": 1,
+        "at": 0.22
+      },
+      {
+        "id": "a04_4_1",
+        "text": "Zinciri suyun üstünde tutacaklar. Öbür ucunu Galata kıyısına bağlayacağız.",
+        "who": "Tanık",
+        "v": 2,
+        "at": 3.54
+      }
+    ],
+    "length": 10
+  },
+  "a04_5": {
+    "witness": "",
+    "lines": [
+      {
+        "id": "a04_5_0",
+        "text": "Duvardaki taşlar yerinden oynuyor.",
+        "who": "Tanık",
+        "v": 1,
+        "at": 0.22
+      },
+      {
+        "id": "a04_5_1",
+        "text": "Hendekleri de temizlemek gerek. Bugün limandan denizciler yardıma geldi.",
+        "who": "Tanık",
+        "v": 2,
+        "at": 3.7
+      }
+    ],
+    "length": 10
+  },
+  "a05_1": {
+    "witness": "",
+    "lines": [
+      {
+        "id": "a05_1_0",
+        "text": "Trakya’dan gelen yol açık mı?",
+        "who": "Tanık",
+        "v": 1,
+        "at": 0.22
+      },
+      {
+        "id": "a05_1_1",
+        "text": "Vize ve Silivri çevresindeki kaleler el değiştirdi. Öncü birlikler şehre yaklaşıyor.",
+        "who": "Tanık",
+        "v": 2,
+        "at": 3.15
+      }
+    ],
+    "length": 10
+  },
+  "a05_2": {
+    "witness": "",
+    "lines": [
+      {
+        "id": "a05_2_0",
+        "text": "Karşıya geçmek için bekleyenler kim?",
+        "who": "Tanık",
+        "v": 1,
+        "at": 0.22
+      },
+      {
+        "id": "a05_2_1",
+        "text": "Anadolu’dan toplandılar. Tekneler onları Rumeli’deki ana orduya taşıyacak.",
+        "who": "Tanık",
+        "v": 2,
+        "at": 3.65
+      }
+    ],
+    "length": 10
+  },
+  "a05_3": {
+    "witness": "",
+    "lines": [
+      {
+        "id": "a05_3_0",
+        "text": "Bütün kıyı kürek sesleriyle doldu.",
+        "who": "Tanık",
+        "v": 1,
+        "at": 0.22
+      },
+      {
+        "id": "a05_3_1",
+        "text": "Beşiktaş açıklarında kadırgalar toplanıyor. Arkalarından erzak tekneleri de geliyor.",
+        "who": "Tanık",
+        "v": 2,
+        "at": 3.25
+      }
+    ],
+    "length": 10
+  },
+  "a05_4": {
+    "witness": "",
+    "lines": [
+      {
+        "id": "a05_4_0",
+        "text": "Neden törene bu kadar az kişi geldi?",
+        "who": "Tanık",
+        "v": 1,
+        "at": 0.22
+      },
+      {
+        "id": "a05_4_1",
+        "text": "Kiliselerin birleşmesine karşı çıkanlar hâlâ Ayasofya’ya gelmek istemiyor.",
+        "who": "Tanık",
+        "v": 2,
+        "at": 3.7
+      }
+    ],
+    "length": 10
+  },
+  "a05_5": {
+    "witness": "",
+    "lines": [
+      {
+        "id": "a05_5_0",
+        "text": "Karşıdaki büyük çadırı gördün mü?",
+        "who": "Tanık",
+        "v": 1,
+        "at": 0.22
+      },
+      {
+        "id": "a05_5_1",
+        "text": "Evet. İki taraf da vadinin bu en alçak noktasını dikkatle izliyor.",
+        "who": "Tanık",
+        "v": 2,
+        "at": 3.41
+      }
+    ],
+    "length": 10
+  },
+  "a06_1": {
+    "witness": "",
+    "lines": [
+      {
+        "id": "a06_1_0",
+        "text": "Top sesleri neden kesildi?",
+        "who": "Tanık",
+        "v": 1,
+        "at": 0.22
+      },
+      {
+        "id": "a06_1_1",
+        "text": "Namlunun soğumasını bekliyorlar. Bu sırada gediğe toprak dolu fıçılar taşıyoruz.",
+        "who": "Tanık",
+        "v": 2,
+        "at": 3.07
+      }
+    ],
+    "length": 10
+  },
+  "a06_2": {
+    "witness": "",
+    "lines": [
+      {
+        "id": "a06_2_0",
+        "text": "Edirnekapı’dan da haber geldi.",
+        "who": "Tanık",
+        "v": 1,
+        "at": 0.22
+      },
+      {
+        "id": "a06_2_1",
+        "text": "Orada da duvarlar sarsılıyor. Nöbetçilerin bir kısmı kuzeye gitti.",
+        "who": "Tanık",
+        "v": 2,
+        "at": 3.27
+      }
+    ],
+    "length": 10
+  },
+  "a06_3": {
+    "witness": "",
+    "lines": [
+      {
+        "id": "a06_3_0",
+        "text": "Adanın önündeki tekneler kimin?",
+        "who": "Tanık",
+        "v": 1,
+        "at": 0.22
+      },
+      {
+        "id": "a06_3_1",
+        "text": "Osmanlı donanması geldi. Marmara’daki adalar deniz yolları için çok önemli.",
+        "who": "Tanık",
+        "v": 2,
+        "at": 3.36
+      }
+    ],
+    "length": 10
+  },
+  "a06_4": {
+    "witness": "",
+    "lines": [
+      {
+        "id": "a06_4_0",
+        "text": "Zincirin arkasında kimler bekliyor?",
+        "who": "Tanık",
+        "v": 1,
+        "at": 0.22
+      },
+      {
+        "id": "a06_4_1",
+        "text": "Venedik, Ceneviz ve Bizans gemileri yan yana durmuş. Kıyıyı gözetliyorlar.",
+        "who": "Tanık",
+        "v": 2,
+        "at": 3.52
+      }
+    ],
+    "length": 10
+  },
+  "a06_5": {
+    "witness": "",
+    "lines": [
+      {
+        "id": "a06_5_0",
+        "text": "Bu kadar taşı nereye götürüyorlar?",
+        "who": "Tanık",
+        "v": 1,
+        "at": 0.22
+      },
+      {
+        "id": "a06_5_1",
+        "text": "Gece boyunca hendeğe taşıdılar. Kütüklerle birlikte derin çukurları dolduruyorlar.",
+        "who": "Tanık",
+        "v": 2,
+        "at": 3.41
+      }
+    ],
+    "length": 10
+  },
+  "a07_1": {
+    "witness": "",
+    "lines": [
+      {
+        "id": "a07_1_0",
+        "text": "Sokaktan sevinç sesleri geliyor.",
+        "who": "Tanık",
+        "v": 1,
+        "at": 0.22
+      },
+      {
+        "id": "a07_1_1",
+        "text": "Gece saldırısı durdu. Yine de kimse gedik başındaki nöbetini bırakmıyor.",
+        "who": "Tanık",
+        "v": 2,
+        "at": 3.57
+      }
+    ],
+    "length": 10
+  },
+  "a07_2": {
+    "witness": "",
+    "lines": [
+      {
+        "id": "a07_2_0",
+        "text": "Bu gece de hücum olacak mı?",
+        "who": "Tanık",
+        "v": 1,
+        "at": 0.22
+      },
+      {
+        "id": "a07_2_1",
+        "text": "İlk deneme başarısız oldu. Karargâhta bombardımanı uzatmaktan söz ediliyor.",
+        "who": "Tanık",
+        "v": 2,
+        "at": 3.14
+      }
+    ],
+    "length": 10
+  },
+  "a07_3": {
+    "witness": "",
+    "lines": [
+      {
+        "id": "a07_3_0",
+        "text": "Şu dört büyük yelkenliyi görüyor musun?",
+        "who": "Tanık",
+        "v": 1,
+        "at": 0.22
+      },
+      {
+        "id": "a07_3_1",
+        "text": "Yükleri İstanbul için. Çanakkale’yi geçince Marmara’ya çıkacaklar.",
+        "who": "Tanık",
+        "v": 2,
+        "at": 3.86
+      }
+    ],
+    "length": 10
+  },
+  "a07_4": {
+    "witness": "",
+    "lines": [
+      {
+        "id": "a07_4_0",
+        "text": "Herkes neden surlara çıkıyor?",
+        "who": "Tanık",
+        "v": 1,
+        "at": 0.22
+      },
+      {
+        "id": "a07_4_1",
+        "text": "Yardım gemileri yaklaşmış. Karşı kıyıda da insanlar denize bakıyor.",
+        "who": "Tanık",
+        "v": 2,
+        "at": 3.34
+      }
+    ],
+    "length": 10
+  },
+  "a07_5": {
+    "witness": "",
+    "lines": [
+      {
+        "id": "a07_5_0",
+        "text": "Tepeden Haliç’in öbür yakası görünüyor.",
+        "who": "Tanık",
+        "v": 1,
+        "at": 0.22
+      },
+      {
+        "id": "a07_5_1",
+        "text": "Bak, kara surları kadar kalabalık değil. Kıyıda çok az nöbetçi var.",
+        "who": "Tanık",
+        "v": 2,
+        "at": 3.67
+      }
+    ],
+    "length": 10
+  },
+  "a08_1": {
+    "witness": "",
+    "lines": [
+      {
+        "id": "a08_1_0",
+        "text": "İskelede yeni emir mi okunuyor?",
+        "who": "Tanık",
+        "v": 1,
+        "at": 0.22
+      },
+      {
+        "id": "a08_1_1",
+        "text": "Evet. Deniz çarpışmasının ardından donanmanın başına Hamza Bey getirildi.",
+        "who": "Tanık",
+        "v": 2,
+        "at": 3.36
+      }
+    ],
+    "length": 10
+  },
+  "a08_2": {
+    "witness": "",
+    "lines": [
+      {
+        "id": "a08_2_0",
+        "text": "Bu kalasları nereye sereceğiz?",
+        "who": "Tanık",
+        "v": 1,
+        "at": 0.22
+      },
+      {
+        "id": "a08_2_1",
+        "text": "Kasımpaşa’ya kadar. Kızakların rahatça kayması için tahtalar yağlanacak.",
+        "who": "Tanık",
+        "v": 2,
+        "at": 3.26
+      }
+    ],
+    "length": 10
+  },
+  "a08_3": {
+    "witness": "",
+    "lines": [
+      {
+        "id": "a08_3_0",
+        "text": "Gemilerin geçmesi herkesi sarstı.",
+        "who": "Tanık",
+        "v": 1,
+        "at": 0.22
+      },
+      {
+        "id": "a08_3_1",
+        "text": "Meclisten haber geldi. Kuşatma sürecek. Sultan başka bir yol arıyormuş.",
+        "who": "Tanık",
+        "v": 2,
+        "at": 3.49
+      }
+    ],
+    "length": 10.3
+  },
+  "a08_4": {
+    "witness": "",
+    "lines": [
+      {
+        "id": "a08_4_0",
+        "text": "Sırtlarda ne hazırlıyorlar acaba?",
+        "who": "Tanık",
+        "v": 1,
+        "at": 0.22
+      },
+      {
+        "id": "a08_4_1",
+        "text": "Galata’dan görenler olmuş. Saraya ne kadar haber gittiğini kimse bilmiyor.",
+        "who": "Tanık",
+        "v": 2,
+        "at": 3.53
+      }
+    ],
+    "length": 10
+  },
+  "a08_5": {
+    "witness": "",
+    "lines": [
+      {
+        "id": "a08_5_0",
+        "text": "Bütün gece top sesleri duyuldu.",
+        "who": "Tanık",
+        "v": 1,
+        "at": 0.22
+      },
+      {
+        "id": "a08_5_1",
+        "text": "Surlardaki nöbetçiler o tarafa bakarken Galata sırtlarında hummalı bir çalışma var.",
+        "who": "Tanık",
+        "v": 2,
+        "at": 3.4
+      }
+    ],
+    "length": 10
+  },
+  "a09_1": {
+    "witness": "",
+    "lines": [
+      {
+        "id": "a09_1_0",
+        "text": "Şu direkler dün burada mıydı?",
+        "who": "Tanık",
+        "v": 1,
+        "at": 0.22
+      },
+      {
+        "id": "a09_1_1",
+        "text": "Hayır. Gemileri gece tepeden geçirmişler. Sabah Haliç’te görünce gözlerime inanamadım.",
+        "who": "Tanık",
+        "v": 2,
+        "at": 2.98
+      }
+    ],
+    "length": 10.4
+  },
+  "a09_2": {
+    "witness": "",
+    "lines": [
+      {
+        "id": "a09_2_0",
+        "text": "Fıçıları neden yan yana bağlıyorlar?",
+        "who": "Tanık",
+        "v": 1,
+        "at": 0.22
+      },
+      {
+        "id": "a09_2_1",
+        "text": "Üstlerine kalas döşenecek. Yüzen bir köprüyle iki kıyı arasında geçiş sağlanacak.",
+        "who": "Tanık",
+        "v": 2,
+        "at": 3.42
+      }
+    ],
+    "length": 10
+  },
+  "a09_3": {
+    "witness": "",
+    "lines": [
+      {
+        "id": "a09_3_0",
+        "text": "Kuzey kıyısına da nöbetçi istiyorlar.",
+        "who": "Tanık",
+        "v": 1,
+        "at": 0.22
+      },
+      {
+        "id": "a09_3_1",
+        "text": "Kara surlarındaki adamları bölmek zorunda kaldık. Haliç’te artık Osmanlı gemileri var.",
+        "who": "Tanık",
+        "v": 2,
+        "at": 3.51
+      }
+    ],
+    "length": 10.2
+  },
+  "a09_4": {
+    "witness": "",
+    "lines": [
+      {
+        "id": "a09_4_0",
+        "text": "Galata’dan gelen haber neymiş?",
+        "who": "Tanık",
+        "v": 1,
+        "at": 0.22
+      },
+      {
+        "id": "a09_4_1",
+        "text": "Limandaki gemilere gece baskını hazırlanıyormuş. Planın duyulduğu söyleniyor.",
+        "who": "Tanık",
+        "v": 2,
+        "at": 3.23
+      }
+    ],
+    "length": 10
+  },
+  "a09_5": {
+    "witness": "",
+    "lines": [
+      {
+        "id": "a09_5_0",
+        "text": "Tepedeki sesler nereden geliyor?",
+        "who": "Tanık",
+        "v": 1,
+        "at": 0.22
+      },
+      {
+        "id": "a09_5_1",
+        "text": "Galata’nın arkasından Haliç’e doğru atış yapılıyor. Gemiler yer değiştiriyor.",
+        "who": "Tanık",
+        "v": 2,
+        "at": 3.47
+      }
+    ],
+    "length": 10
+  },
+  "a10_1": {
+    "witness": "",
+    "lines": [
+      {
+        "id": "a10_1_0",
+        "text": "Haliç’te ne oldu bu gece?",
+        "who": "Tanık",
+        "v": 1,
+        "at": 0.22
+      },
+      {
+        "id": "a10_1_1",
+        "text": "Baskın önceden duyulmuş. Öndeki ateş gemisi batınca diğer tekneler dağıldı.",
+        "who": "Tanık",
+        "v": 2,
+        "at": 2.96
+      }
+    ],
+    "length": 10
+  },
+  "a10_2": {
+    "witness": "",
+    "lines": [
+      {
+        "id": "a10_2_0",
+        "text": "Surların iki yanında da sessizlik var.",
+        "who": "Tanık",
+        "v": 1,
+        "at": 0.22
+      },
+      {
+        "id": "a10_2_1",
+        "text": "Esirlere nasıl davranıldığını duyduk. Bu kuşatma herkesi çok yıprattı.",
+        "who": "Tanık",
+        "v": 2,
+        "at": 3.69
+      }
+    ],
+    "length": 10
+  },
+  "a10_3": {
+    "witness": "",
+    "lines": [
+      {
+        "id": "a10_3_0",
+        "text": "Keşif teknesi geri geldi mi?",
+        "who": "Tanık",
+        "v": 1,
+        "at": 0.22
+      },
+      {
+        "id": "a10_3_1",
+        "text": "Ege’yi taramışlar. Beklediğimiz Venedik donanmasını kimse görmemiş.",
+        "who": "Tanık",
+        "v": 2,
+        "at": 3.21
+      }
+    ],
+    "length": 10
+  },
+  "a10_4": {
+    "witness": "",
+    "lines": [
+      {
+        "id": "a10_4_0",
+        "text": "Ekmek kuyruğu bugün daha uzun.",
+        "who": "Tanık",
+        "v": 1,
+        "at": 0.22
+      },
+      {
+        "id": "a10_4_1",
+        "text": "Depodaki tahıl azalıyor. Her aileye ne kadar verildiğini tek tek yazıyorlar.",
+        "who": "Tanık",
+        "v": 2,
+        "at": 3.25
+      }
+    ],
+    "length": 10
+  },
+  "a10_5": {
+    "witness": "",
+    "lines": [
+      {
+        "id": "a10_5_0",
+        "text": "Madenlerden gelen bu ustalar kim?",
+        "who": "Tanık",
+        "v": 1,
+        "at": 0.22
+      },
+      {
+        "id": "a10_5_1",
+        "text": "Novo Brdo’dan geldiler. Toprağın altında çalışmayı iyi bildikleri için çağrıldılar.",
+        "who": "Tanık",
+        "v": 2,
+        "at": 3.44
+      }
+    ],
+    "length": 10
+  },
+  "a11_1": {
+    "witness": "",
+    "lines": [
+      {
+        "id": "a11_1_0",
+        "text": "Duvarın dibinden bir ses geliyor.",
+        "who": "Tanık",
+        "v": 1,
+        "at": 0.22
+      },
+      {
+        "id": "a11_1_1",
+        "text": "Karşı taraftan da kazıyorlar. Mühendis Grant’ın açtırdığı tüneller birbirine yaklaştı.",
+        "who": "Tanık",
+        "v": 2,
+        "at": 3.29
+      }
+    ],
+    "length": 10.1
+  },
+  "a11_2": {
+    "witness": "",
+    "lines": [
+      {
+        "id": "a11_2_0",
+        "text": "O büyük kule hâlâ orada mı?",
+        "who": "Tanık",
+        "v": 1,
+        "at": 0.22
+      },
+      {
+        "id": "a11_2_1",
+        "text": "Ahşap gövdesi gece tutuşmuş. Sabah olunca yalnızca kararmış kirişler kalmıştı.",
+        "who": "Tanık",
+        "v": 2,
+        "at": 3.09
+      }
+    ],
+    "length": 10
+  },
+  "a11_3": {
+    "witness": "",
+    "lines": [
+      {
+        "id": "a11_3_0",
+        "text": "Ayın bir yanı karardı. Sen de görüyor musun?",
+        "who": "Tanık",
+        "v": 1,
+        "at": 0.22
+      },
+      {
+        "id": "a11_3_1",
+        "text": "Evet. Meydanda toplananlar bunu kötüye yoruyor. Herkes gökyüzüne bakıyor.",
+        "who": "Tanık",
+        "v": 2,
+        "at": 4.44
+      }
+    ],
+    "length": 11.3
+  },
+  "a11_4": {
+    "witness": "",
+    "lines": [
+      {
+        "id": "a11_4_0",
+        "text": "Tuna’dan haber var mı?",
+        "who": "Tanık",
+        "v": 1,
+        "at": 0.22
+      },
+      {
+        "id": "a11_4_1",
+        "text": "Bir ordunun yola çıkacağı söyleniyor. Haber henüz doğrulanmadı ama kampta yayıldı.",
+        "who": "Tanık",
+        "v": 2,
+        "at": 2.82
+      }
+    ],
+    "length": 10
+  },
+  "a11_5": {
+    "witness": "",
+    "lines": [
+      {
+        "id": "a11_5_0",
+        "text": "Komutanların hepsi niçin buraya geliyor?",
+        "who": "Tanık",
+        "v": 1,
+        "at": 0.22
+      },
+      {
+        "id": "a11_5_1",
+        "text": "Savaş meclisi toplanacak. Kuşatma uzadı ve dışarıdan yardım geleceği konuşuluyor.",
+        "who": "Tanık",
+        "v": 2,
+        "at": 3.6
+      }
+    ],
+    "length": 10.3
+  },
+  "a12_1": {
+    "witness": "",
+    "lines": [
+      {
+        "id": "a12_1_0",
+        "text": "Son emirler çadırlara ulaştı mı?",
+        "who": "Tanık",
+        "v": 1,
+        "at": 0.22
+      },
+      {
+        "id": "a12_1_1",
+        "text": "Haberciler şimdi dağılıyor. Birlikler gece yarısından sonra sırayla hareket edecek.",
+        "who": "Tanık",
+        "v": 2,
+        "at": 3.31
+      }
+    ],
+    "length": 10
+  },
+  "a12_2": {
+    "witness": "",
+    "lines": [
+      {
+        "id": "a12_2_0",
+        "text": "Karşı yamaç birden aydınlandı.",
+        "who": "Tanık",
+        "v": 1,
+        "at": 0.22
+      },
+      {
+        "id": "a12_2_1",
+        "text": "Bütün ordugâhta ateşler yakıldı. Birazdan ışıkları söndürüp dinlenecekler.",
+        "who": "Tanık",
+        "v": 2,
+        "at": 3.33
+      }
+    ],
+    "length": 10
+  },
+  "a12_3": {
+    "witness": "",
+    "lines": [
+      {
+        "id": "a12_3_0",
+        "text": "Çanları duyuyor musun?",
+        "who": "Tanık",
+        "v": 1,
+        "at": 0.22
+      },
+      {
+        "id": "a12_3_1",
+        "text": "Bu gece herkes Ayasofya’da bir araya geliyor. Birlikte dua edeceğiz.",
+        "who": "Tanık",
+        "v": 2,
+        "at": 2.82
+      }
+    ],
+    "length": 10
+  },
+  "a12_4": {
+    "witness": "",
+    "lines": [
+      {
+        "id": "a12_4_0",
+        "text": "İç kapı neden kapandı?",
+        "who": "Tanık",
+        "v": 1,
+        "at": 0.22
+      },
+      {
+        "id": "a12_4_1",
+        "text": "Öndeki birlikleri bir arada tutmaya çalışıyorlar. Bu gece nöbet dış duvarda.",
+        "who": "Tanık",
+        "v": 2,
+        "at": 2.91
+      }
+    ],
+    "length": 10
+  },
+  "a12_5": {
+    "witness": "",
+    "lines": [
+      {
+        "id": "a12_5_0",
+        "text": "Kara surlarından sesler geliyor.",
+        "who": "Tanık",
+        "v": 1,
+        "at": 0.22
+      },
+      {
+        "id": "a12_5_1",
+        "text": "Kıyıya da bak. Gemiler yaklaşıyor. Buradaki nöbetçiler yerlerinden ayrılamıyor.",
+        "who": "Tanık",
+        "v": 2,
+        "at": 3.24
+      }
+    ],
+    "length": 10.3
+  },
+  "a13_1": {
+    "witness": "",
+    "lines": [
+      {
+        "id": "a13_1_0",
+        "text": "Yayını bir an bile bırakmadın.",
+        "who": "Tanık",
+        "v": 1,
+        "at": 0.22
+      },
+      {
+        "id": "a13_1_1",
+        "text": "İlk iki dalgayı durdurduk ama sabah oluyor. Oklarımız iyice azaldı.",
+        "who": "Tanık",
+        "v": 2,
+        "at": 3.16
+      }
+    ],
+    "length": 10
+  },
+  "a13_2": {
+    "witness": "",
+    "lines": [
+      {
+        "id": "a13_2_0",
+        "text": "Topkapı’dan takviye istiyorlar.",
+        "who": "Tanık",
+        "v": 1,
+        "at": 0.22
+      },
+      {
+        "id": "a13_2_1",
+        "text": "Edirnekapı’da da baskı sürüyor. Buradan ayrılacak kimse kalmadı.",
+        "who": "Tanık",
+        "v": 2,
+        "at": 3.46
+      }
+    ],
+    "length": 10
+  },
+  "a13_3": {
+    "witness": "",
+    "lines": [
+      {
+        "id": "a13_3_0",
+        "text": "Güneydeki kapılar dayanıyor mu?",
+        "who": "Tanık",
+        "v": 1,
+        "at": 0.22
+      },
+      {
+        "id": "a13_3_1",
+        "text": "Şimdilik evet. Ama merkezden gelen habercilerin arası gittikçe açılıyor.",
+        "who": "Tanık",
+        "v": 2,
+        "at": 3.39
+      }
+    ],
+    "length": 10
+  },
+  "a13_4": {
+    "witness": "",
+    "lines": [
+      {
+        "id": "a13_4_0",
+        "text": "Kıyıdaki nöbet ne zaman bitecek?",
+        "who": "Tanık",
+        "v": 1,
+        "at": 0.22
+      },
+      {
+        "id": "a13_4_1",
+        "text": "Gemiler hâlâ yakında. Liman boyunca merdiven taşıyanları görebiliyoruz.",
+        "who": "Tanık",
+        "v": 2,
+        "at": 3.42
+      }
+    ],
+    "length": 10
+  },
+  "a13_5": {
+    "witness": "",
+    "lines": [
+      {
+        "id": "a13_5_0",
+        "text": "Merkezdeki saflar hareketlendi.",
+        "who": "Tanık",
+        "v": 1,
+        "at": 0.22
+      },
+      {
+        "id": "a13_5_1",
+        "text": "Gece boyunca bekleyen yeniçeriler şimdi öne geçiyor. Gün ağarmak üzere.",
+        "who": "Tanık",
+        "v": 2,
+        "at": 3.61
+      }
+    ],
+    "length": 10
+  },
+  "a14_1": {
+    "witness": "",
+    "lines": [
+      {
+        "id": "a14_1_0",
+        "text": "Kapı neden açıldı?",
+        "who": "Tanık",
+        "v": 1,
+        "at": 0.22
+      },
+      {
+        "id": "a14_1_1",
+        "text": "Yaralı komutanı geçiriyorlar. Onun gidişini görenler bir an ne yapacağını şaşırdı.",
+        "who": "Tanık",
+        "v": 2,
+        "at": 2.57
+      }
+    ],
+    "length": 10
+  },
+  "a14_2": {
+    "witness": "",
+    "lines": [
+      {
+        "id": "a14_2_0",
+        "text": "Şu küçük kapı açık mı kalmış?",
+        "who": "Tanık",
+        "v": 1,
+        "at": 0.22
+      },
+      {
+        "id": "a14_2_1",
+        "text": "Öyle anlatıyorlar. Buradan ne olduğunu göremedik. Haber elden ele dolaşıyor.",
+        "who": "Tanık",
+        "v": 2,
+        "at": 3.1
+      }
+    ],
+    "length": 10
+  },
+  "a14_3": {
+    "witness": "",
+    "lines": [
+      {
+        "id": "a14_3_0",
+        "text": "Burcun üstünde bir hareket var.",
+        "who": "Tanık",
+        "v": 1,
+        "at": 0.22
+      },
+      {
+        "id": "a14_3_1",
+        "text": "Bir sancak yükseldi. Şimdi öbür kulelerden de aynı sesler geliyor.",
+        "who": "Tanık",
+        "v": 2,
+        "at": 3.28
+      }
+    ],
+    "length": 10
+  },
+  "a14_4": {
+    "witness": "",
+    "lines": [
+      {
+        "id": "a14_4_0",
+        "text": "İmparatordan haber alabildiniz mi?",
+        "who": "Tanık",
+        "v": 1,
+        "at": 0.22
+      },
+      {
+        "id": "a14_4_1",
+        "text": "Onu son kez gedik yakınında görenler olmuş. Sonrasında anlatılanlar birbirini tutmuyor.",
+        "who": "Tanık",
+        "v": 2,
+        "at": 3.37
+      }
+    ],
+    "length": 10.3
+  },
+  "a14_5": {
+    "witness": "",
+    "lines": [
+      {
+        "id": "a14_5_0",
+        "text": "İskeledeki halatları çözüyorlar.",
+        "who": "Tanık",
+        "v": 1,
+        "at": 0.22
+      },
+      {
+        "id": "a14_5_1",
+        "text": "Bazı gemiler limandan ayrılmaya çalışıyor. Zincirin yanında büyük bir kalabalık var.",
+        "who": "Tanık",
+        "v": 2,
+        "at": 3.42
+      }
+    ],
+    "length": 10
+  },
+  "a15_1": {
+    "witness": "",
+    "lines": [
+      {
+        "id": "a15_1_0",
+        "text": "Edirnekapı’nın içinden sesler geliyor.",
+        "who": "Tanık",
+        "v": 1,
+        "at": 0.22
+      },
+      {
+        "id": "a15_1_1",
+        "text": "Kapılar açıldı. Birlikler surların ardından sokaklara doğru ilerliyor.",
+        "who": "Tanık",
+        "v": 2,
+        "at": 3.78
+      }
+    ],
+    "length": 10
+  },
+  "a15_2": {
+    "witness": "",
+    "lines": [
+      {
+        "id": "a15_2_0",
+        "text": "Kapının önünde kimi bekliyorsun?",
+        "who": "Tanık",
+        "v": 1,
+        "at": 0.22
+      },
+      {
+        "id": "a15_2_1",
+        "text": "Ailemi arıyorum. Sokaktan kaçanların çoğu Ayasofya’ya sığınmış.",
+        "who": "Tanık",
+        "v": 2,
+        "at": 3.46
+      }
+    ],
+    "length": 10
+  },
+  "a15_3": {
+    "witness": "",
+    "lines": [
+      {
+        "id": "a15_3_0",
+        "text": "Galata’dan çıkan heyet nereye gidiyor?",
+        "who": "Tanık",
+        "v": 1,
+        "at": 0.22
+      },
+      {
+        "id": "a15_3_1",
+        "text": "Şehrin anahtarlarını götürüyorlar. Ticaret haklarını korumak için görüşecekler.",
+        "who": "Tanık",
+        "v": 2,
+        "at": 3.47
+      }
+    ],
+    "length": 10
+  },
+  "a15_4": {
+    "witness": "",
+    "lines": [
+      {
+        "id": "a15_4_0",
+        "text": "Bu meydan hep böyle boş muydu?",
+        "who": "Tanık",
+        "v": 1,
+        "at": 0.22
+      },
+      {
+        "id": "a15_4_1",
+        "text": "Eskiden burada yarışlar yapılırmış. Çok eski yağmaların izleri hâlâ duruyor.",
+        "who": "Tanık",
+        "v": 2,
+        "at": 3.28
+      }
+    ],
+    "length": 10
+  },
+  "a15_5": {
+    "witness": "",
+    "lines": [
+      {
+        "id": "a15_5_0",
+        "text": "Yol boyunca muhafızlar dizildi.",
+        "who": "Tanık",
+        "v": 1,
+        "at": 0.22
+      },
+      {
+        "id": "a15_5_1",
+        "text": "Sultan şehre girdi. Sokaklarda yağmanın durdurulması için emir okunuyor.",
+        "who": "Tanık",
+        "v": 2,
+        "at": 3.44
+      }
+    ],
+    "length": 10
+  },
+  "a16_1": {
+    "witness": "",
+    "lines": [
+      {
+        "id": "a16_1_0",
+        "text": "Cuma gününe kadar yetişecek mi?",
+        "who": "Tanık",
+        "v": 1,
+        "at": 0.22
+      },
+      {
+        "id": "a16_1_1",
+        "text": "İçeriyi temizliyoruz. Mihrap ve minber hazırlanırken yapıya zarar verilmemesi istendi.",
+        "who": "Tanık",
+        "v": 2,
+        "at": 3.23
+      }
+    ],
+    "length": 10
+  },
+  "a16_2": {
+    "witness": "",
+    "lines": [
+      {
+        "id": "a16_2_0",
+        "text": "Galata’ya gelen belgeyi okudun mu?",
+        "who": "Tanık",
+        "v": 1,
+        "at": 0.22
+      },
+      {
+        "id": "a16_2_1",
+        "text": "Can ve mal güvenliğinden söz ediyor. Ticaretin sürmesi için güvence verilmiş.",
+        "who": "Tanık",
+        "v": 2,
+        "at": 3.42
+      }
+    ],
+    "length": 10
+  },
+  "a16_3": {
+    "witness": "",
+    "lines": [
+      {
+        "id": "a16_3_0",
+        "text": "Meydandaki görevliler ne yapıyor?",
+        "who": "Tanık",
+        "v": 1,
+        "at": 0.22
+      },
+      {
+        "id": "a16_3_1",
+        "text": "Savaşın ardından kaybolanları arayan çok kişi var. Kapılarda düzen sağlamaya çalışıyorlar.",
+        "who": "Tanık",
+        "v": 2,
+        "at": 3.32
+      }
+    ],
+    "length": 10.5
+  },
+  "a16_4": {
+    "witness": "",
+    "lines": [
+      {
+        "id": "a16_4_0",
+        "text": "Komşularımız geri gelecek mi?",
+        "who": "Tanık",
+        "v": 1,
+        "at": 0.22
+      },
+      {
+        "id": "a16_4_1",
+        "text": "Evlerine dönenlere güvence verileceği duyuruldu. Haberi Fener’e kadar götürüyorlar.",
+        "who": "Tanık",
+        "v": 2,
+        "at": 3.19
+      }
+    ],
+    "length": 10
+  },
+  "a16_5": {
+    "witness": "",
+    "lines": [
+      {
+        "id": "a16_5_0",
+        "text": "Saray yine Edirne’de mi kalacak?",
+        "who": "Tanık",
+        "v": 1,
+        "at": 0.22
+      },
+      {
+        "id": "a16_5_1",
+        "text": "Sultan İstanbul’u yönetim merkezi yapmak istiyor. Şehrin ihtiyaçları kayda geçiriliyor.",
+        "who": "Tanık",
+        "v": 2,
+        "at": 3.14
+      }
+    ],
+    "length": 10
+  },
+  "a17_1": {
+    "witness": "",
+    "lines": [
+      {
+        "id": "a17_1_0",
+        "text": "Kandillerin masrafını nereye yazalım?",
+        "who": "Tanık",
+        "v": 1,
+        "at": 0.22
+      },
+      {
+        "id": "a17_1_1",
+        "text": "Vakıf defterine. Dükkânlardan gelen kira, bakım ve aydınlatmaya da ayrılıyor.",
+        "who": "Tanık",
+        "v": 2,
+        "at": 3.37
+      }
+    ],
+    "length": 10.1
+  },
+  "a17_2": {
+    "witness": "",
+    "lines": [
+      {
+        "id": "a17_2_0",
+        "text": "Altınkapı’da neden ölçü alıyorlar?",
+        "who": "Tanık",
+        "v": 1,
+        "at": 0.22
+      },
+      {
+        "id": "a17_2_1",
+        "text": "Yıpranan duvarları onaracaklar. Burada yeni bir hisar kurulacağı söyleniyor.",
+        "who": "Tanık",
+        "v": 2,
+        "at": 3.54
+      }
+    ],
+    "length": 10
+  },
+  "a17_3": {
+    "witness": "",
+    "lines": [
+      {
+        "id": "a17_3_0",
+        "text": "Divanda yeni bir haber var mı?",
+        "who": "Tanık",
+        "v": 1,
+        "at": 0.22
+      },
+      {
+        "id": "a17_3_1",
+        "text": "Çandarlı Halil Paşa görevden alınmış. Sarayda herkes bu değişikliği konuşuyor.",
+        "who": "Tanık",
+        "v": 2,
+        "at": 3.21
+      }
+    ],
+    "length": 10
+  },
+  "a17_4": {
+    "witness": "",
+    "lines": [
+      {
+        "id": "a17_4_0",
+        "text": "Haliç kıyısında ne arıyorlar?",
+        "who": "Tanık",
+        "v": 1,
+        "at": 0.22
+      },
+      {
+        "id": "a17_4_1",
+        "text": "Eski kuşatmalarda burada vefat eden Ebu Eyyub’un kabrini bulmaya çalışıyorlar.",
+        "who": "Tanık",
+        "v": 2,
+        "at": 3.28
+      }
+    ],
+    "length": 10
+  },
+  "a17_5": {
+    "witness": "",
+    "lines": [
+      {
+        "id": "a17_5_0",
+        "text": "Meydanın çevresinde ipler gerilmiş.",
+        "who": "Tanık",
+        "v": 1,
+        "at": 0.22
+      },
+      {
+        "id": "a17_5_1",
+        "text": "Yeni sarayın yerini ölçüyorlar. Tam da eski forumun bulunduğu tepede.",
+        "who": "Tanık",
+        "v": 2,
+        "at": 3.59
+      }
+    ],
+    "length": 10
+  },
+  "a18_1": {
+    "witness": "",
+    "lines": [
+      {
+        "id": "a18_1_0",
+        "text": "Kıyıdan gelen patika nereye çıkıyor?",
+        "who": "Tanık",
+        "v": 1,
+        "at": 0.22
+      },
+      {
+        "id": "a18_1_1",
+        "text": "Türbenin kurulacağı yere. Yakınına bir cami ve başka yapılar da yapılacak.",
+        "who": "Tanık",
+        "v": 2,
+        "at": 3.61
+      }
+    ],
+    "length": 10
+  },
+  "a18_2": {
+    "witness": "",
+    "lines": [
+      {
+        "id": "a18_2_0",
+        "text": "İstanbul’dan haber ulaşmış mı?",
+        "who": "Tanık",
+        "v": 1,
+        "at": 0.22
+      },
+      {
+        "id": "a18_2_1",
+        "text": "Venedik’te herkes bunu konuşuyor. Tüccarlar yeni bir anlaşma bekliyor.",
+        "who": "Tanık",
+        "v": 2,
+        "at": 3.39
+      }
+    ],
+    "length": 10
+  },
+  "a18_3": {
+    "witness": "",
+    "lines": [
+      {
+        "id": "a18_3_0",
+        "text": "Roma’dan bir çağrı daha geldi.",
+        "who": "Tanık",
+        "v": 1,
+        "at": 0.22
+      },
+      {
+        "id": "a18_3_1",
+        "text": "Avrupa sarayları kendi aralarında anlaşamıyor. Ortak bir sefer henüz görünmüyor.",
+        "who": "Tanık",
+        "v": 2,
+        "at": 3.18
+      }
+    ],
+    "length": 10
+  },
+  "a18_4": {
+    "witness": "",
+    "lines": [
+      {
+        "id": "a18_4_0",
+        "text": "Bu kilisede kimler toplanacak?",
+        "who": "Tanık",
+        "v": 1,
+        "at": 0.22
+      },
+      {
+        "id": "a18_4_1",
+        "text": "Patriklik için hazırlık yapılıyor. Yeni patriğin kim olacağı konuşuluyor.",
+        "who": "Tanık",
+        "v": 2,
+        "at": 3.39
+      }
+    ],
+    "length": 10
+  },
+  "a18_5": {
+    "witness": "",
+    "lines": [
+      {
+        "id": "a18_5_0",
+        "text": "Yoldaki kafile nereden geliyor?",
+        "who": "Tanık",
+        "v": 1,
+        "at": 0.22
+      },
+      {
+        "id": "a18_5_1",
+        "text": "Rumeli’den aileler getirilmiş. Aralarında dokumacılar ve başka ustalar da var.",
+        "who": "Tanık",
+        "v": 2,
+        "at": 3.32
+      }
+    ],
+    "length": 10
+  },
+  "a19_1": {
+    "witness": "",
+    "lines": [
+      {
+        "id": "a19_1_0",
+        "text": "Beratta hangi konular yazılı?",
+        "who": "Tanık",
+        "v": 1,
+        "at": 0.22
+      },
+      {
+        "id": "a19_1_1",
+        "text": "Cemaatin ibadetleri ve kendi içindeki bazı hukuk işleri için tanınan yetkiler.",
+        "who": "Tanık",
+        "v": 2,
+        "at": 3.32
+      }
+    ],
+    "length": 10
+  },
+  "a19_2": {
+    "witness": "",
+    "lines": [
+      {
+        "id": "a19_2_0",
+        "text": "Tezgâhları da yanınızda mı getirdiniz?",
+        "who": "Tanık",
+        "v": 1,
+        "at": 0.22
+      },
+      {
+        "id": "a19_2_1",
+        "text": "Evet. Karaman’dan yola çıktık. İstanbul’da yeni bir dükkân kuracağız.",
+        "who": "Tanık",
+        "v": 2,
+        "at": 3.39
+      }
+    ],
+    "length": 10
+  },
+  "a19_3": {
+    "witness": "",
+    "lines": [
+      {
+        "id": "a19_3_0",
+        "text": "Kemerin üstünde su görünüyor!",
+        "who": "Tanık",
+        "v": 1,
+        "at": 0.22
+      },
+      {
+        "id": "a19_3_1",
+        "text": "Kırılan yolları onardık. Mahalle çeşmelerine yeniden su ulaşmasını bekliyoruz.",
+        "who": "Tanık",
+        "v": 2,
+        "at": 3.19
+      }
+    ],
+    "length": 10
+  },
+  "a19_4": {
+    "witness": "",
+    "lines": [
+      {
+        "id": "a19_4_0",
+        "text": "Bu kumaşları gece nerede saklayalım?",
+        "who": "Tanık",
+        "v": 1,
+        "at": 0.22
+      },
+      {
+        "id": "a19_4_1",
+        "text": "Bedestende. Kalın duvarlarının ardında tüccarların değerli malları korunacak.",
+        "who": "Tanık",
+        "v": 2,
+        "at": 3.59
+      }
+    ],
+    "length": 10
+  },
+  "a19_5": {
+    "witness": "",
+    "lines": [
+      {
+        "id": "a19_5_0",
+        "text": "Kıyıya yine kereste getirmişler.",
+        "who": "Tanık",
+        "v": 1,
+        "at": 0.22
+      },
+      {
+        "id": "a19_5_1",
+        "text": "Yeni kızaklar kuruluyor. Haliç’te artık daha çok gemiye yer açılacak.",
+        "who": "Tanık",
+        "v": 2,
+        "at": 3.47
+      }
+    ],
+    "length": 10
+  },
+  "a20_1": {
+    "witness": "",
+    "lines": [
+      {
+        "id": "a20_1_0",
+        "text": "Ders nerede yapılacak?",
+        "who": "Tanık",
+        "v": 1,
+        "at": 0.22
+      },
+      {
+        "id": "a20_1_1",
+        "text": "Külliyenin avlusundan geçince medreseler var. Kitapları oraya götürüyoruz.",
+        "who": "Tanık",
+        "v": 2,
+        "at": 2.88
+      }
+    ],
+    "length": 10
+  },
+  "a20_2": {
+    "witness": "",
+    "lines": [
+      {
+        "id": "a20_2_0",
+        "text": "Sarayburnu’nda ne inşa ediliyor?",
+        "who": "Tanık",
+        "v": 1,
+        "at": 0.22
+      },
+      {
+        "id": "a20_2_1",
+        "text": "Yeni saray. Avluları ve kapılarıyla şehrin yönetim merkezi burada kuruluyor.",
+        "who": "Tanık",
+        "v": 2,
+        "at": 3.45
+      }
+    ],
+    "length": 10
+  },
+  "a20_3": {
+    "witness": "",
+    "lines": [
+      {
+        "id": "a20_3_0",
+        "text": "Trabzon’dan son haber nedir?",
+        "who": "Tanık",
+        "v": 1,
+        "at": 0.22
+      },
+      {
+        "id": "a20_3_1",
+        "text": "İstanbul’un fethinden sekiz yıl sonra Trabzon da Osmanlı yönetimine geçti.",
+        "who": "Tanık",
+        "v": 2,
+        "at": 3.25
+      }
+    ],
+    "length": 10
+  },
+  "a20_4": {
+    "witness": "",
+    "lines": [
+      {
+        "id": "a20_4_0",
+        "text": "Mora’daki yolculuğun nasıl geçti?",
+        "who": "Tanık",
+        "v": 1,
+        "at": 0.22
+      },
+      {
+        "id": "a20_4_1",
+        "text": "Yarımadada yönetim değişti. Limanlarda şimdi Ege’deki yeni dengeler konuşuluyor.",
+        "who": "Tanık",
+        "v": 2,
+        "at": 3.38
+      }
+    ],
+    "length": 10
+  },
+  "a20_5": {
+    "witness": "",
+    "lines": [
+      {
+        "id": "a20_5_0",
+        "text": "Tüccarlar neden başka yolları tartışıyor?",
+        "who": "Tanık",
+        "v": 1,
+        "at": 0.22
+      },
+      {
+        "id": "a20_5_1",
+        "text": "Doğu Akdeniz’de dengeler değişiyor. Batıda da uzak denizlere açılan yeni yollar aranıyor.",
+        "who": "Tanık",
+        "v": 2,
+        "at": 3.85
+      }
+    ],
+    "length": 10.7
+  }
+}

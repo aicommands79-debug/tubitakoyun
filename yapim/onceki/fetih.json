@@ -1,0 +1,334 @@
+{
+  "SCENES": [
+    {
+      "title": "İkinci Kez Tahta Çıkış ve Büyük Hedef",
+      "place": "Şubat 1451, Edirne Sarayı",
+      "story": "1451 yılında 19 yaşında ikinci kez tahta çıkan II. Mehmed’in önünde tek bir büyük düğüm vardı: Osmanlı topraklarının kalbinde bir ada gibi kalan Konstantinopolis (9). Şehir alınmadan ne Boğazlar güvende olabilirdi ne de Rumeli ile Anadolu tam anlamıyla bütünleşebilirdi (5, 12).",
+      "note": "II. Mehmed’in 1444–1446 arasındaki ilk saltanatının ardından 1451’de ikinci kez tahta geçtiği kesindir (9); ilk iş olarak mevcut barış antlaşmalarını yenileyip hazırlıklara yönelmiştir (8, 12).",
+      "extra": [
+        "II. Mehmed’in ikinci saltanatı babası II. Murad’ın ölümünden sonra başladı (9). Konstantinopolis, Osmanlı’nın Rumeli ve Anadolu toprakları arasında yer alıyordu (5).",
+        "Çevresi Osmanlı topraklarıyla tamamen kuşatılmış şehrin siyasi, ticari ve stratejik konumu vurgulanır (8, 12)."
+      ],
+      "refs": [
+        "5",
+        "8",
+        "9",
+        "12"
+      ]
+    },
+    {
+      "title": "Diplomatik Çember ve Şehzade Orhan Krizi",
+      "place": "1451 yazı – sonbaharı, Anadolu (Karaman) ve Edirne Divanı",
+      "story": "Bizans, Osmanlı tahtında hak iddia edebilecek Şehzade Orhan’ı bir tehdit olarak öne sürdü (4). Genç Sultan ise öfkeye kapılmadı; önce Anadolu’da düzeni sağladı (2), ardından Venedik ve Macaristan’la barış antlaşmalarını yenileyerek Bizans’ı diplomatik açıdan yalnızlaştırdı (8, 9).",
+      "note": "Bizans elçilerinin Şehzade Orhan’ın tahsisatı için yaptığı girişim, II. Mehmed’in kuşatma kararını kesinleştiren ve Boğaz’da yeni bir hisar inşasını hızlandıran dönüm noktalarından biridir (4, 8).",
+      "extra": [
+        "Bizans’ın, İstanbul’da tutulan Osmanlı şehzadesi Orhan’ı koz olarak kullanıp ödeneğinin artırılmasını istemesi (4).",
+        "II. Mehmed’in Karaman seferini tamamlayarak Anadolu cephesini sağlama alması ve Venedik, Macaristan ile barış antlaşmalarını yenilemesi (2, 8, 9)."
+      ],
+      "refs": [
+        "2",
+        "4",
+        "8",
+        "9"
+      ]
+    },
+    {
+      "title": "Boğazkesen (Rumeli Hisarı)’in İnşası",
+      "place": "Nisan – Ağustos 1452, İstanbul Boğazı (Rumeli Yakası)",
+      "story": "1452 baharında Boğaz’ın en dar kıyısında Boğazkesen, bugünkü adıyla Rumeli Hisarı hızla yükseldi (4, 6). Yalnızca dört ayda tamamlanan bu kale, Anadolu Hisarı’yla el ele vererek Karadeniz’den İstanbul’a uzanan can damarını kesti. Boğaz artık Osmanlı topçusunun kontrolündeydi (12).",
+      "note": "Hisar Nisan–Ağustos 1452 arasında inşa edilmiş, 13 burca sahip yapının komutası ve 400 askeri Firuz Ağa’ya verilmiştir (4, 6). Yapımı durdurmak için gönderilen iki Bizans elçisinin idam edildiği kaynaklarda aktarılır (4).",
+      "extra": [
+        "Karadeniz’den Bizans’a gelebilecek tahıl ve asker yardımını kesmek için Boğaz’ın en dar noktasının seçilmesi (4, 12).",
+        "13 burçlu Rumeli Hisarı’nın yaklaşık dört ayda tamamlanması ve üç büyük burca yerleştirilen topların Boğaz trafiğini denetlemesi (4, 6)."
+      ],
+      "refs": [
+        "4",
+        "6",
+        "12"
+      ]
+    },
+    {
+      "title": "Urban’ın Şahi Topları ve Mühendislik",
+      "place": "Sonbahar 1452 – Mart 1453, Edirne Dökümhanesi ve Trakya Yolu",
+      "story": "Bin yıldır aşılamayan Theodosios surlarını yıkmanın yolu çağın en ileri ateş gücünden geçiyordu. Usta Urban ve Osmanlı mühendislerinin tunçtan döktüğü dev toplar Edirne’de denendi (4, 12). Yolları düzleyen yüzlerce işçinin eşliğinde İstanbul’a taşındı (5).",
+      "note": "Şahi topları yüksek maliyetli ama dayanıklı tunçtan dökülmüştür; en büyük topun taşınmasında önde yol düzleyen, arkada tamir eden ve yanlardan dengeleyen yüzlerce kişilik ekipler görev almıştır (4, 5). Bazı kaynaklar büyük topun kuşatma sırasında çatladığını/parçalandığını ve Urban’ın da bu esnada öldüğünü kaydeder (5).",
+      "extra": [
+        "Bizans’tan istediğini alamayıp Osmanlı hizmetine giren Macar asıllı top döküm ustası Urban’ın Edirne’de dev toplar dökmesi (4, 12).",
+        "Atış denemeleri öncesi Edirne halkına tellallar çıkarılarak gürültünün önceden haber verilmesi (4, 5)."
+      ],
+      "refs": [
+        "4",
+        "5",
+        "12"
+      ]
+    },
+    {
+      "title": "Şehirde Bölünme ve Ordunun Yürüyüşü",
+      "place": "Aralık 1452 – Mart 1453, Ayasofya İçi ve Edirne’den İstanbul’a Uzanan Otağ Yolu",
+      "story": "Yardım umuduyla Ayasofya’da ilan edilen Kiliselerin Birliği, şehirdeki kırılmayı derinleştirdi (4, 16). Savunmayı güçlendiren en önemli isim ise Cenevizli komutan Giustiniani oldu (3). Bahar geldiğinde ise Osmanlı ordusu, tarihî surların karşısına dikildi (15).",
+      "note": "Ayasofya’da birleşme töreni 12 Aralık 1452’de gerçekleşmiş ancak Ortodoks halkın önemli bir kesimi bu birliğe karşı çıkmıştır (4, 16). Bizans’ın savunma ordusu yaklaşık 7–8 bin civarındayken (şehir içi gönüllüler ve yabancı birlikler dâhil), Osmanlı ordusu kaynaklara göre değişiklik göstermekle birlikte modern tarihçilerce genellikle 80–100 bin dolayında değerlendirilir (15).",
+      "extra": [
+        "İmparator XI. Konstantinos’un Batı’dan yardım alabilmek amacıyla Katolik ve Ortodoks kiliselerinin birleşmesini Ayasofya’da ilan etmesi (12 Aralık 1452) ve halk arasındaki büyük tepki (4, 15, 16).",
+        "Cenevizli komutan Giovanni Giustiniani Longo’nun 700 kadar zırhlı askerle savunmaya katılması; Haliç’in ağzına dev zincirin gerilmesi (3, 15)."
+      ],
+      "refs": [
+        "3",
+        "4",
+        "12",
+        "15",
+        "16"
+      ]
+    },
+    {
+      "title": "Kuşatmanın Başlaması ve İlk Ateş",
+      "place": "6–12 Nisan 1453, Kara Surları Önü (Topkapı / St. Romanos Çevresi)",
+      "story": "6 Nisan 1453’te 53 günlük kuşatma başladı (3). Sultan’ın teslim çağrısı reddedilince (12), 12 Nisan’da bütün hat boyunca toplar ateşlendi. Taş gülleler yüzlerce yıllık surlarda derin yarıklar açmaya başladı (3, 17).",
+      "note": "Osmanlı ordusu 6 Nisan’da surlar önüne yerleşmiş, teslim teklifinin reddedilmesinin ardından yoğun topçu bombardımanı 12 Nisan’da başlamıştır (bazı kaynaklar ilk münferit atışları 7 Nisan’a tarihlendirir) (3, 12). Teslim teklifi, İslam savaş hukuku gereği şehrin barış yoluyla alınması amacıyla yapılmıştır (17).",
+      "extra": [
+        "6 Nisan’da kuşatma hattının tamamen kapanması; II. Mehmed’in kan dökülmemesi için İmparator’a teslim çağrısı göndermesi ve çağrının reddi (12, 17).",
+        "12 Nisan’da büyük topların St. Romanos Kapısı (Topkapı) ve Edirnekapı hattına yoğun ateş açması (3, 12)."
+      ],
+      "refs": [
+        "3",
+        "12",
+        "17"
+      ]
+    },
+    {
+      "title": "İlk Gedik ve Gece Taarruzu",
+      "place": "18 Nisan 1453, Bayrampaşa Deresi (Lykos Vadisi)",
+      "story": "18 Nisan gecesi surlarda açılan ilk gedikten içeri girmek için taarruz emri verildi (3). Dar geçitte Giustiniani’nin birlikleri ve alev silahları saldırıyı püskürttü (4, 6). Kuşatmanın kolay olmayacağı ilk geceden anlaşılmıştı.",
+      "note": "18 Nisan gece taarruzu başarısız olmuş, bu durum şehirdeki savunmacıların moralini geçici olarak yükseltmiştir (3, 6).",
+      "extra": [
+        "Top atışlarıyla Bayrampaşa Deresi hattındaki birinci ve ikinci surda ilk ciddi gediğin açılması (3, 6).",
+        "Gece başlatılan Osmanlı taarruzunda hendeklerin taş ve toprakla doldurulmaya çalışılması; Bizans’ın dar geçitte sert direnişi ve grejuva kullanımı (3, 4)."
+      ],
+      "refs": [
+        "3",
+        "4",
+        "6"
+      ]
+    },
+    {
+      "title": "Deniz Çarpışması ve Yardım Kalyonları",
+      "place": "20 Nisan 1453, Marmara Denizi (Yenikapı – Haliç Önleri)",
+      "story": "20 Nisan’da dört dev yardım kalyonu Marmara’da göründü (3). Alçak Osmanlı kadırgaları yüksek kalyonlara tırmanmaya çalıştıysa da rüzgârın dönmesiyle gemiler zincirin arkasına sığındı (12, 13). Denizden zafer kazanılamadığı o gün ortaya çıktı.",
+      "note": "20 Nisan deniz muharebesinden sonra Baltaoğlu Süleyman Bey görevden alınmış, yerine Hamza Bey getirilmiştir (12, 13). Kalyonların geçişi Osmanlı tarafında Haliç zincirini aşmak için alternatif planı tetiklemiştir (3).",
+      "extra": [
+        "Flantanellas komutasındaki 1 Bizans ve 3 Ceneviz yardım kalyonunun güçlü rüzgârla Boğaz’a yönelmesi (3, 12).",
+        "Baltaoğlu Süleyman Bey’in daha alçak bordalı Osmanlı kadırgalarıyla kalyonları durdurmaya çalışması ancak rüzgârın kesilip tekrar çıkması sonucu kalyonların Haliç zincirini geçmesi (3, 13)."
+      ],
+      "refs": [
+        "3",
+        "12",
+        "13"
+      ]
+    },
+    {
+      "title": "Gemilerin Karadan Haliç’e İndirilmesi",
+      "place": "21–22 Nisan 1453 Gecesi, Tophane – Kasımpaşa Vadisi – Haliç",
+      "story": "Zincir geçilemeyince, tarihî bir karar alındı: 21 Nisan’ı 22 Nisan’a bağlayan gece, yağlanmış kızaklar üzerinde onlarca Osmanlı gemisi karadan yürütülerek Haliç’e indirildi (3, 12, 17). Şafak söktüğünde Bizanslılar gözlerine inanamadı; artık savunmak zorunda oldukları ikinci bir cephe vardı (5).",
+      "note": "Kaynaklar gemi sayısını 67–72 arasında verir (Kritovulos 67, Barbaro 72) (3, 12). Operasyon, Galata sırtlarından Kasımpaşa’ya uzanan kızaklı hat üzerinden tek gecede gerçekleştirilmiş ve kuşatmanın taktik dengesini kökten değiştirmiştir (5, 17).",
+      "extra": [
+        "Haliç zincirini kıramayan II. Mehmed’in, gemileri Galata sırtlarından kızaklarla karadan indirme kararı (12, 17).",
+        "Bir yandan St. Romanos hattındaki surlar dövülerek Bizans’ın dikkati dağıtılırken, diğer yandan ~70 kadar geminin yağlanmış kızaklar ve hayvan/insan gücüyle Kasımpaşa’dan Haliç’e indirilmesi (3, 12)."
+      ],
+      "refs": [
+        "3",
+        "5",
+        "12",
+        "17"
+      ]
+    },
+    {
+      "title": "Grejuva Baskını ve İkinci Büyük Hücum",
+      "place": "28 Nisan – 7 Mayıs 1453, Haliç Suları ve Kara Surları",
+      "story": "Bizans, 28 Nisan gecesi ateş gemileriyle Haliç’teki donanmayı yakmaya çalıştı; ancak istihbarat alan Osmanlı topçuları baskını boşa çıkardı (3, 4). Buna rağmen mayıs başında kara surlarına yapılan büyük hücumlar da savunmayı kıramadı (12).",
+      "note": "28 Nisan baskınının Galata Cenevizlilerinden sızan bilgi sayesinde önceden öğrenildiği ve Coco’nun gemisinin batırıldığı Barbaro tarafından detaylı biçimde kaydedilmiştir (3).",
+      "extra": [
+        "Venedikli Jacomo Coco’nun Osmanlı donanmasını yakmak için 28 Nisan gecesi başlattığı baskının önceden öğrenilip topçu ateşiyle engellenmesi (3, 4).",
+        "Haliç’in güvenceye alınmasının ardından 6–7 Mayıs’ta kara surlarına yapılan büyük gece taarruzunun yine ağır kayıplarla durdurulması (3, 12)."
+      ],
+      "refs": [
+        "3",
+        "4",
+        "12"
+      ]
+    },
+    {
+      "title": "Lağım Savaşları ve Yürüyen Kule",
+      "place": "16–22 Mayıs 1453, Kara Surları Altı ve Hendek Önü",
+      "story": "Savaş yalnızca surların üzerinde değil, yerin altında da sürüyordu. Kazılan lağımlar karşı tünellerle buluştu (3, 13). Yerüstünde ise hendeği aşmaya çalışan dev yürüyen kuleler alevler içinde kaldı (6). Kuşatma tam bir irade sınavına dönüşmüştü.",
+      "note": "Osmanlı ordusunda Novo Brdo kökenli deneyimli lağımcılar görev almış, Bizans savunmasında ise İskoç veya Alman kökenli olduğu belirtilen mühendis Johannes Grant karşı lağım savunmasını yönetmiştir (3, 13).",
+      "extra": [
+        "Osmanlı lağımcılarının (Sırp Novo Brdo madencileri dâhil) surların altına tüneller kazması; Bizans’ın Johannes Grant yönetiminde karşı lağımlarla karşılık vermesi (3, 13).",
+        "Toprak üstünde hendek doldurularak tekerlekli dev bir kuşatma kulesinin surlara yanaştırılması ve yoğun çatışmalar sonunda yakılması (3, 6)."
+      ],
+      "refs": [
+        "3",
+        "6",
+        "13"
+      ]
+    },
+    {
+      "title": "Son Savaş Meclisi ve Son Gece",
+      "place": "26–28 Mayıs 1453, Otağ-ı Hümâyûn ve Konstantinopolis İçi",
+      "story": "Mayıs sonuna gelindiğinde yorgunluk ve Macaristan’dan gelebilecek yardım söylentileri orduyu zorladı (8). Çandarlı Halil Paşa çekilmekten söz etse de II. Mehmed ve Zağanos Paşa kararlıydı: 29 Mayıs şafağında genel hücum yapılacaktı (12, 17). 28 Mayıs gecesi iki taraf da son duasına durdu (4).",
+      "note": "Divandaki görüş ayrılığı ve 28 Mayıs’taki yoğun hazırlık dönemi hem Osmanlı hem Bizans kaynakları tarafından doğrulanmaktadır (4, 8, 12, 17).",
+      "extra": [
+        "26 Mayıs’ta toplanan divanda Veziriazam Çandarlı Halil Paşa’nın kuşatmanın kaldırılmasından yana görüş belirtmesi; Zağanos Paşa ve padişahın son hücum kararı alması (8, 12, 17).",
+        "28 Mayıs’ta iki tarafta da son hazırlıkların tamamlanması; şehirde son ayinin yapılması, Osmanlı ordugâhında ateşlerin yakılıp sessizce dinlenmeye çekilinmesi (4, 17)."
+      ],
+      "refs": [
+        "4",
+        "8",
+        "12",
+        "17"
+      ]
+    },
+    {
+      "title": "I. ve II. Hücum Dalgaları (Azaplar ve Anadolu Birlikleri)",
+      "place": "29 Mayıs 1453, Şafak Vakti (~01.30–04.00), St. Romanos / Topkapı Hattı",
+      "story": "29 Mayıs’ın ilk saatlerinde genel hücum üç aşamalı bir planla başladı (3, 12). Önce azaplar savunmayı yordu; ardından düzenli Anadolu birlikleri gediklere yüklendi (6). Her iki dalga da ağır direnişle karşılaşsa da Bizans savunmasının gücü hızla tükeniyordu.",
+      "note": "II. Mehmed’in üç dalgalı hücum planı (yıpratma birlikleri -> Anadolu/düzenli birlikler -> dinlenmiş Yeniçeriler) tüm temel kaynaklarda müşterek olarak aktarılır (3, 6, 12).",
+      "extra": [
+        "İlk hücum dalgasında hafif silahlı öncü birliklerin (azaplar ve düzensiz kuvvetler) savunmayı yormak ve ok/cephanesini tüketmek için saldırısı (3, 12).",
+        "İkinci dalgada zırhlı ve disiplinli Anadolu birliklerinin gediğe yüklenmesi; surlardaki gediklerde göğüs göğüse çarpışma (3, 6)."
+      ],
+      "refs": [
+        "3",
+        "6",
+        "12"
+      ]
+    },
+    {
+      "title": "Yeniçerilerin Hücumu ve Giustiniani’nin Yaralanması",
+      "place": "29 Mayıs 1453, Gün Doğumuna Doğru, St. Romanos (Topkapı) Gediği",
+      "story": "En kritik anda II. Mehmed, dinlenmiş Yeniçerileri ileri sürdü (12). Aynı dakikalarda savunmanın kahraman komutanı Giustiniani ağır yaralandı ve gemisine götürülmek üzere gediği terk etti (3, 13). Savunmanın morali bir anda kırıldı.",
+      "note": "Giustiniani’nin yaralanıp surları terk etmesi, bütün Bizans ve Batı kaynaklarının neredeyse ortak biçimde \"fetih anındaki en büyük kırılma\" olarak tanımladığı olaydır (3, 12, 13).",
+      "extra": [
+        "Savunma yorgunluktan çökmek üzereyken II. Mehmed’in dinlenmiş seçkin birlikleri olan Yeniçerileri sahaya sürmesi (3, 12).",
+        "Savunmanın belkemiği Cenevizli komutan Giovanni Giustiniani’nin ağır yaralanarak savaş alanından çekilmek istemesi; bunun üzerine surları tutan birliklerde çözülmelerin başlaması (3, 12, 13)."
+      ],
+      "refs": [
+        "3",
+        "12",
+        "13"
+      ]
+    },
+    {
+      "title": "Surların Aşılması — Kerkoporta ve Sancak",
+      "place": "29 Mayıs 1453, Sabah, Kerkoporta ve Kara Surları",
+      "story": "Dukas’ın anlatısına göre bir grup asker Kerkoporta’dan içeri girdi (4). Topkapı hattındaki savunma çökerken surlarda Osmanlı sancakları göründü (3). 53 günlük kuşatma sona erdi (5).",
+      "note": "Kerkoporta rivayeti Dukas’ta yer alır (4). Popüler kültürde simgeleşen Ulubatlı Hasan anlatısı ise çağdaş tanıklarda (3, 4, 12, 17) geçmez; 16. yüzyılda Makarios Melissenos tarafından genişletilen *Chronicon Maius*’ta ortaya çıkar (16). Bu nedenle oyunda ana olay \"sur burcuna ilk sancağın dikilmesi\" olarak sunulmalı, Ulubatlı Hasan anlatısı opsiyonel tarihçi notu olarak belirtilmelidir (5, 8). İmparator XI. Konstantinos’un kesin ölüm biçimi kaynaklarda farklı aktarılır; ancak çarpışma sırasında öldüğü kabul edilir (3, 4).",
+      "extra": [
+        "Dukas, küçük bir çıkış kapısının açık kaldığını aktarır (4). Bu ayrıntı tartışmalıdır.",
+        "Topkapı gediğinin aşılması ve sur burçlarında Osmanlı sancaklarının görünmeye başlaması; İmparator XI. Konstantinos’un çarpışma sırasında hayatını kaybetmesi (3, 4)."
+      ],
+      "refs": [
+        "3",
+        "4",
+        "5",
+        "8",
+        "12",
+        "16",
+        "17"
+      ]
+    },
+    {
+      "title": "Şehre Giriş, Emân Fermanı ve Ayasofya",
+      "place": "29 Mayıs 1453 Öğleden Sonra, Topkapı Caddesi ve Ayasofya Önü",
+      "story": "29 Mayıs öğleden sonra şehre giren II. Mehmed’in ilk duraklarından biri Ayasofya oldu (17). Korkuyla bekleyen halka emân verildi; kimsenin canına dokunulmayacağı ve inancında serbest olacağı ilan edildi (12). Artık fetih bitmiş, yeni bir düzen kurma vakti gelmişti (8).",
+      "note": "Tursun Bey ve Kritovulos, II. Mehmed’in Ayasofya’ya girip yapıya zarar verilmesini engellediğini ve halka emân verdiğini ayrıntılı şekilde aktarır (12, 17). Fetih sonrası İslam hukuku teamülü gereği şehirde yağmaya izin verilen süre sınırlandırılmış, kısa süre içinde asayiş sağlanmıştır (8).",
+      "extra": [
+        "II. Mehmed’in öğleden sonra şehre girişi; harap olmuş yapıları ve şehrin sessizliğini gözlemlemesi (12, 17).",
+        "Ayasofya’ya sığınmış binlerce sivilin önüne gelerek can ve inanç güvenliği (emân) verdiğini ilan etmesi (12, 17)."
+      ],
+      "refs": [
+        "8",
+        "12",
+        "17"
+      ]
+    },
+    {
+      "title": "Ayasofya’da İlk Cuma Namazı",
+      "place": "1 Haziran 1453, Ayasofya Camii",
+      "story": "1 Haziran 1453 Cuma günü, Doğu Roma’nın en büyük mabedi Ayasofya’da ilk cuma namazı kılındı (17). II. Mehmed yalnızca şehri değil, dünyanın en görkemli mimari mirasını da koruma altına alarak onun bakım ve hizmetleri için büyük bir vakıf kurdurdu (7).",
+      "note": "Fetih günü olan 29 Mayıs 1453 Salı’nın ardından ilk cuma günü 1 Haziran 1453’tür. Ayasofya’nın camiye çevrilip vakfiye ile korunması Tursun Bey ve Fatih Vakfiyesi belgeleriyle sabittir (7, 17).",
+      "extra": [
+        "Fethin üçüncü günü olan 1 Haziran Cuma günü için Ayasofya’daki hazırlıkların tamamlanması (minber ve mihrabın kurulması) (5, 17).",
+        "Akşemseddin’in hutbesi ve ilk cuma namazının kılınmasıyla fethin sembolik mührünün vurulması (5, 17)."
+      ],
+      "refs": [
+        "5",
+        "7",
+        "17"
+      ]
+    },
+    {
+      "title": "Ebû Eyyûb el-Ensârî’nin Kabrinin Tespiti",
+      "place": "1453 Yazı, Haliç Kıyısı (Eyüp)",
+      "story": "Fetih, Osmanlılar için yalnızca siyasi bir zafer değildi. 7. yüzyılda bu surların önünde şehit düşen Ebû Eyyûb el-Ensârî’nin kabri Akşemseddin’in işaretiyle tespit edilip burada bir türbe ve cami inşa edildi (1, 2). Eyüp, yüzyıllar boyunca padişahların kılıç kuşandığı manevi merkez oldu (17).",
+      "note": "Ebû Eyyûb el-Ensârî’nin 7. yüzyıl kuşatması sırasında İstanbul önlerinde vefat ettiği İslam tarih kaynaklarında yer alır; mezarın yerinin fethin hemen ardından Akşemseddin tarafından tespit edildiği erken Osmanlı kroniklerinde aktarılır (1, 2, 17).",
+      "extra": [
+        "7. yüzyıldaki İslam kuşatması sırasında surlar önünde şehit düşen sahabi Ebû Eyyûb el-Ensârî’nin kabrinin yerinin aranması (1).",
+        "II. Mehmed’in hocası Akşemseddin’in tespitiyle belirlenen alanda türbe, cami ve külliye inşasına başlanması (1, 2, 17)."
+      ],
+      "refs": [
+        "1",
+        "2",
+        "17"
+      ]
+    },
+    {
+      "title": "Patrik Gennadios’un Tayini ve Millet Sistemi",
+      "place": "Ocak 1454, İstanbul (Havariler Kilisesi ve Saray)",
+      "story": "Ocak 1454’te II. Mehmed, Rum Ortodoks Patrikliği’ni yeniden kurdurarak başına bilgin Gennadios’u getirdi (12). Patrik’e önceki dönemdeki hak ve yetkilerini tanıyan bu karar, Osmanlı’nın farklı inançları bir arada yöneten millet sisteminin temel taşlarından biri oldu (9, 11).",
+      "note": "II. Mehmed, Gennadios II Scholarios’u Ocak 1454’te patrik olarak onaylayarak Ortodoks cemaati Osmanlı yönetimi altında güvenceye almış, bu sayede Batı’nın yeni bir Haçlı ittifakı kurma ihtimalini de siyasi olarak zayıflatmıştır (9, 11, 12).",
+      "extra": [
+        "II. Mehmed’in boş kalan Rum Ortodoks Patrikliği makamına, Kiliselerin Birliği karşıtlığının önde gelen ismi Georgios Scholarios’u (Gennadios II) seçtirmesi (9, 11, 12).",
+        "Padişahın yeni patriğe inanç özgürlüğü, kilise yargısı ve vergi muafiyeti haklarını içeren beratını vermesi (11, 12)."
+      ],
+      "refs": [
+        "9",
+        "11",
+        "12"
+      ]
+    },
+    {
+      "title": "İskân, İmar ve Çağın Kapanışı",
+      "place": "1454–1460’lar, İstanbul (Kapalıçarşı / Bedesten, Fatih Külliyesi ve Dünya Haritası)",
+      "story": "İskân politikalarıyla şehir yeniden doldu (10, 14); Bedesten, hamamlar, medreseler ve külliyeler yükseldi (17). 29 Mayıs 1453, bin yıllık Doğu Roma İmparatorluğu’nu sona erdirirken, üç kıtaya yayılacak Osmanlı İmparatorluğu’nun başkentini ve yeni bir çağı başlattı (5).",
+      "note": "Fethin hemen ardından II. Mehmed’in önceliği, nüfusu yaklaşık 40–50 binlere kadar düşen şehri iskân, vergi teşvikleri ve vakıf imarlarıyla canlandırmak olmuştur (10, 17). 1453, tarih yazımında Orta Çağ’ın sonu ve Yeni Çağ’ın başlangıcını simgeleyen temel dönüm noktalarından biri kabul edilir (5).",
+      "extra": [
+        "Nüfusu iyice azalmış olan şehrin Anadolu ve Rumeli’den getirilen zanaatkâr, tüccar ve halkla (iskân politikası) yeniden şenlendirilmesi (10, 14, 17).",
+        "Bedesten (Kapalıçarşı çekirdeği), su kemerleri ve Fatih Külliyesi’nin inşasıyla başkentin ekonomik ve ilmî bir merkeze dönüşmesi (10, 17)."
+      ],
+      "refs": [
+        "5",
+        "10",
+        "14",
+        "17"
+      ]
+    }
+  ],
+  "SOURCES": {
+    "1": "Algül, H. (1994). Ebû Eyyûb el-Ensârî. TDV İslâm Ansiklopedisi içinde (C. 10, s. 123–125). Türkiye Diyanet Vakfı.",
+    "2": "Âşıkpaşazâde. (2003). Tevârîh-i Âl-i Osmân (Osmanoğulları’nın Tarihi) (K. Yavuz ve M. A. Y. Saraç, Haz.). K Kitaplığı.",
+    "3": "Barbaro, N. (1953). Kostantiniye muhasarası ruznamesi: 1453 (Ş. T. Diler, Çev.). İstanbul Fethi Derneği Yayınları. (Orijinal çalışma 1453 yılında yazılmıştır)",
+    "4": "Dukas. (1956). Bizans tarihi (V. Mirmiroğlu, Çev.). İstanbul Enstitüsü Yayınları / İstanbul Fetih Derneği.",
+    "5": "Emecen, F. M. (2019). Fetih ve kıyamet 1453. Kapı Yayınları.",
+    "6": "Emecen, F. M. (2024). İstanbul kuşatması ve fetih 1453. Türk Tarih Kurumu Yayınları.",
+    "7": "Fatih Sultan Mehmed’in Ayasofya Vakfiyesi (Vakfiye kaydı). (Tarihsiz / 15. yüzyıl arşiv belgesi). Vakıflar Genel Müdürlüğü Arşivi.",
+    "8": "İnalcık, H. (1954). Fatih devri üzerinde tetkikler ve vesikalar I. Türk Tarih Kurumu Yayınları.",
+    "9": "İnalcık, H. (2003). Mehmed II. TDV İslâm Ansiklopedisi içinde (C. 28, s. 395–407). Türkiye Diyanet Vakfı.",
+    "10": "İnalcık, H., ve Quataert, D. (Ed.). (2004). Osmanlı İmparatorluğu’nun ekonomik ve sosyal tarihi (C. 1–2; H. Berktay, A. Berktay, S. Alper, İ. F. Çekem ve H. Koçak, Çev.). Eren Yayıncılık.",
+    "11": "İstanbul Tarihi (Antik Çağ’dan XXI. Yüzyıla Büyük İstanbul Tarihi). (2015). İBB Kültür A.Ş. / TDV İslâm Araştırmaları Merkezi (İSAM). https://istanbultarihi.ist",
+    "12": "Kritovulos. (2011). İstanbul’un fethi (Karolidi, Çev.; S. D. Çiftçi, Haz.). Kaknüs Yayınları. (Orijinal eser Tarih-i Sultan Mehmed Hân-ı Sânî, 15. yüzyıl)",
+    "13": "Leonardus Chiensis (Sakızlı Leonardo). (1969). Papa V. Nicholas’a Konstantinopolis’in düşüşü hakkında mektup (16 Ağustos 1453). J. R. Melville Jones (Ed.), The Siege of Constantinople 1453: Seven Contemporary Accounts içinde. Adolf M. Hakkert.",
+    "14": "Neşrî, M. (1987). Kitâb-ı Cihannümâ (Neşrî Tarihi) (F. R. Unat ve M. A. Köymen, Haz., C. 1–2). Türk Tarih Kurumu Yayınları.",
+    "15": "Runciman, S. (1972). Konstantiniyye düştü (D. Türkömer, Çev.). Milliyet Yayınları. (Orijinal eser The Fall of Constantinople 1453, 1965)",
+    "16": "Sphrantzes, G. (1980). The fall of the Byzantine Empire: A chronicle by George Sphrantzes 1401–1477 (Chronicon Minus) (M. Philippides, Çev.). University of Massachusetts Press. (Not: Chronicon Maius, 16. yüzyılda Makarios Melissenos tarafından genişletilen derlemedir)",
+    "17": "Tursun Bey. (1977). Târîh-i Ebü’l-Feth (A. M. Tulum, Haz.). İstanbul Fetih Cemiyeti Yayınları."
+  }
+}

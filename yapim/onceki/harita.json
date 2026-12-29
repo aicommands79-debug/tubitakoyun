@@ -1,0 +1,1549 @@
+[
+  {
+    "period": "Şubat 1451 – Yaz 1451",
+    "points": [
+      {
+        "id": "1.1",
+        "place": "Edirne Sarayı",
+        "title": "Devletin Yönetim Merkezi",
+        "body": "II. Mehmed’in ikinci kez tahta çıkmasıyla Edirne yeniden yoğun bir diplomasi ve ordu hazırlık merkezine dönüştü; vezir Çandarlı Halil Paşa ile genç padişahın çevresindeki yeni kadro arasındaki dengeler şekillenmeye başladı.",
+        "refs": [
+          "8",
+          "9"
+        ],
+        "pos": [
+          320,
+          136
+        ]
+      },
+      {
+        "id": "1.2",
+        "place": "Konstantinopolis (Blaherna)",
+        "title": "Bizans’ın Yanlış Hesabı",
+        "body": "Bizans sarayı, 19 yaşındaki yeni padişahı deneyimsiz görerek Osmanlı’dan baskıyla taviz koparabileceğini düşündü ve Şehzade Orhan kartını yeniden masaya sürmeye hazırlandı.",
+        "refs": [
+          "4",
+          "12"
+        ],
+        "pos": [
+          525,
+          209
+        ]
+      },
+      {
+        "id": "1.3",
+        "place": "Gelibolu",
+        "title": "Deniz Üssü ve Tersane",
+        "body": "Osmanlı’nın Rumeli’ye geçiş kapısı olan Gelibolu, yeni dönemde hem donanma inşasının hem de Balkan seferlerinin temel lojistik üssü olarak önemini korudu.",
+        "refs": [
+          "8",
+          "9"
+        ],
+        "pos": [
+          330,
+          279
+        ]
+      },
+      {
+        "id": "1.4",
+        "place": "Konya (Karamanoğulları)",
+        "title": "Anadolu’daki Hareketlilik",
+        "body": "II. Murad’ın vefatını fırsat bilen Karamanoğlu İbrahim Bey’in sınır hareketliliği, Osmanlı’nın batıya odaklanmadan önce Anadolu’da düzeni sağlamasını zorunlu kıldı.",
+        "refs": [
+          "2",
+          "14"
+        ],
+        "pos": [
+          830,
+          564
+        ]
+      },
+      {
+        "id": "1.5",
+        "place": "Manisa",
+        "title": "Şehzadelik Yıllarının İzleri",
+        "body": "Tahta ikinci kez dönmeden önce II. Mehmed’in yönetim deneyimi kazandığı Manisa, genç padişahın bilim, sanat ve devlet idaresi vizyonunu besleyen merkez olmuştu.",
+        "refs": [
+          "5",
+          "9"
+        ],
+        "pos": [
+          395,
+          480
+        ]
+      }
+    ],
+    "image": "atlas/map1.png",
+    "type": "Bölge haritası"
+  },
+  {
+    "period": "Sonbahar 1451 – Mart 1452",
+    "points": [
+      {
+        "id": "2.1",
+        "place": "Belgrad / Macaristan",
+        "title": "Barışın Yenilenmesi",
+        "body": "II. Mehmed, Karaman seferinden dönüşünde Macaristan’la ateşkes antlaşmasını yenileyerek kuşatma sırasında Balkanlar’dan gelebilecek büyük bir Haçlı saldırısı riskini azalttı.",
+        "refs": [
+          "8",
+          "9"
+        ],
+        "pos": [
+          551,
+          214
+        ]
+      },
+      {
+        "id": "2.2",
+        "place": "Venedik",
+        "title": "Ticari Dengeler",
+        "body": "Akdeniz ticaretine odaklanan Venedik Cumhuriyeti, Osmanlı ile ticari antlaşmalarını sürdürme eğiliminde olduğundan Bizans’ın erken yardım çağrılarına temkinli yaklaştı.",
+        "refs": [
+          "3",
+          "8"
+        ],
+        "pos": [
+          185,
+          175
+        ]
+      },
+      {
+        "id": "2.3",
+        "place": "Anadolu Hisarı (Güzelcehisar)",
+        "title": "Karşı Kıyıdaki Eski Kale",
+        "body": "Yıldırım Bayezid döneminde yaptırılan Anadolu Hisarı tek başına Boğaz’ı tamamen kilitleyemediğinden, II. Mehmed tam karşısına çok daha güçlü bir hisar yaptırmaya karar verdi.",
+        "refs": [
+          "4",
+          "12"
+        ],
+        "pos": [
+          938,
+          443
+        ]
+      },
+      {
+        "id": "2.4",
+        "place": "Sırbistan",
+        "title": "Vasal İlişkileri",
+        "body": "Sırp Despotu Đurađ Branković’in kızı Mara Hatun aracılığıyla Osmanlı sarayıyla sürdürdüğü diplomatik bağlar, Sırbistan’ın bu süreçte çatışma yerine tarafsızlık ve yükümlülük çizgisinde kalmasını sağladı.",
+        "refs": [
+          "4",
+          "9"
+        ],
+        "pos": [
+          625,
+          334
+        ]
+      },
+      {
+        "id": "2.5",
+        "place": "Roma (Vatikan)",
+        "title": "Papa’nın Yardım Vaatleri",
+        "body": "Papa V. Nicholas, Bizans’ın askerî yardım talebini Ortodoks ve Katolik kiliselerinin birleşmesi şartına bağlayarak Konstantinopolis’teki iç gerilimi farkında olmadan tırmandırdı.",
+        "refs": [
+          "4",
+          "15"
+        ],
+        "pos": [
+          190,
+          393
+        ]
+      }
+    ],
+    "image": "atlas/map2.png",
+    "type": "Bölge haritası"
+  },
+  {
+    "period": "Ağustos 1452 – Sonbahar 1452",
+    "points": [
+      {
+        "id": "3.1",
+        "place": "Rumeli Hisarı",
+        "title": "Boğaz Trafiğinin Kilitlenmesi",
+        "body": "İnşası tamamlanan hisardan yapılan top atışlarıyla Boğaz’dan izinsiz geçmeye çalışan gemiler durduruldu; bu durum Karadeniz tahıl yolunun Osmanlı denetimine girdiğini bütün Avrupa’ya gösterdi.",
+        "refs": [
+          "4",
+          "6"
+        ],
+        "pos": [
+          643,
+          295
+        ]
+      },
+      {
+        "id": "3.2",
+        "place": "Kefe / Karadeniz",
+        "title": "Kesilen Tahıl ve Yardım",
+        "body": "Karadeniz kıyılarındaki Ceneviz ticaret kolonilerinden İstanbul’a düzenli ulaşan tahıl ve erzak gemileri, Boğazkesen’in devreye girmesiyle büyük bir risk altına girdi.",
+        "refs": [
+          "4",
+          "12"
+        ],
+        "pos": [
+          871,
+          91
+        ]
+      },
+      {
+        "id": "3.3",
+        "place": "Galata (Pera)",
+        "title": "Tarafsızlık Arayışı",
+        "body": "Haliç’in kuzeyindeki Ceneviz kolonisi Galata, hem Osmanlı ile ticari ilişkilerini bozmamak hem de Bizans’ı tamamen karşısına almamak için iki tarafı da kollayan hassas bir denge politikası izledi.",
+        "refs": [
+          "3",
+          "13"
+        ],
+        "pos": [
+          450,
+          324
+        ]
+      },
+      {
+        "id": "3.4",
+        "place": "Mora Yarımadası",
+        "title": "Yardımın Önlenmesi",
+        "body": "II. Mehmed, Bizans imparatorunun Mora’daki kardeşlerinin İstanbul’a asker göndermesini engellemek için Turahan Bey’i Mora’ya yönelik bir oyalama akınıyla görevlendirdi.",
+        "refs": [
+          "12",
+          "16"
+        ],
+        "pos": [
+          209,
+          605
+        ]
+      },
+      {
+        "id": "3.5",
+        "place": "Konstantinopolis",
+        "title": "Kapalı Kapılar ve Korku",
+        "body": "Rumeli Hisarı’nın tamamlanmasının ardından iki elçisinin idam edildiği haberi şehre ulaşınca, Konstantinopolis’te savaşın artık kaçınılmaz olduğu anlaşıldı ve erzak stoklama çabaları hızlandı.",
+        "refs": [
+          "4",
+          "16"
+        ],
+        "pos": [
+          565,
+          461
+        ]
+      }
+    ],
+    "image": "atlas/map3.png",
+    "type": "Bölge haritası"
+  },
+  {
+    "period": "Kış 1452 – Mart 1453",
+    "points": [
+      {
+        "id": "4.1",
+        "place": "Edirne Dökümhanesi",
+        "title": "Tunç Teknolojisi",
+        "body": "Avrupa’da çoğu top maliyet nedeniyle demirden dökülürken, Osmanlı dökümhanesinde bakır ve kalay alaşımı yüksek dayanımlı tunç topların seri üretimine geçildi.",
+        "refs": [
+          "5",
+          "12"
+        ],
+        "pos": [
+          801,
+          260
+        ]
+      },
+      {
+        "id": "4.2",
+        "place": "Dimetoka / Trakya",
+        "title": "İkmal Hatları",
+        "body": "Trakya’daki kasabalar ve köyler boyunca yollar düzeltilip köprüler güçlendirildi; ağır topların, barut fıçılarının ve erzak arabalarının ilerleyeceği güzergâh adım adım hazırlandı.",
+        "refs": [
+          "4",
+          "5"
+        ],
+        "pos": [
+          766,
+          415
+        ]
+      },
+      {
+        "id": "4.3",
+        "place": "Ceneviz",
+        "title": "Gönüllü Komutanın Hazırlığı",
+        "body": "Surların savunmasında uzmanlaşmış Cenevizli kaptan Giovanni Giustiniani Longo, kendi imkânlarıyla topladığı zırhlı askerlerle birlikte Bizans’a destek olmak üzere denize açılmaya hazırlandı.",
+        "refs": [
+          "3",
+          "15"
+        ],
+        "pos": [
+          97,
+          186
+        ]
+      },
+      {
+        "id": "4.4",
+        "place": "Haliç Girişi (Sarayburnu – Galata)",
+        "title": "Dev Zincir Planı",
+        "body": "Bizanslılar, Osmanlı donanmasının Haliç’in zayıf kıyı surlarına yaklaşmasını önlemek için büyük ahşap dubalarla desteklenen kalın demir zinciri germe hazırlıklarını tamamladı.",
+        "refs": [
+          "3",
+          "13"
+        ],
+        "pos": [
+          1017,
+          340
+        ]
+      },
+      {
+        "id": "4.5",
+        "place": "Konstantinopolis (Theodosios Surları)",
+        "title": "Bin Yıllık Tamirat",
+        "body": "Uzun süredir bakımsız kalan dış surlar, hendekler ve mazgallar şehir halkının, keşişlerin ve yabancı denizcilerin ortak çalışmasıyla onarılmaya çalışıldı.",
+        "refs": [
+          "3",
+          "16"
+        ],
+        "pos": [
+          980,
+          462
+        ]
+      }
+    ],
+    "image": "atlas/map4.png",
+    "type": "Bölge haritası"
+  },
+  {
+    "period": "Mart 1453 – 6 Nisan 1453",
+    "points": [
+      {
+        "id": "5.1",
+        "place": "Vize ve Silivri",
+        "title": "Sur Dışı Kalelerin Düşüşü",
+        "body": "İstanbul önlerine gelmeden önce Karaca Paşa komutasındaki öncü Osmanlı birlikleri Trakya’da Bizans’a bağlı kalan son küçük kaleleri (Misivri, Ahyolu, Vize, Silivri çevresi) ele geçirdi.",
+        "refs": [
+          "4",
+          "12"
+        ],
+        "pos": [
+          101,
+          84
+        ]
+      },
+      {
+        "id": "5.2",
+        "place": "Maltepe / Anadolu Yakası",
+        "title": "Asya Birliklerinin Geçişi",
+        "body": "Anadolu’dan toplanan eyalet askerleri Boğaz’ı geçerek Trakya’daki ana orduyla birleşti; Osmanlı ordusu kara surları boyunca üç koldan konuşlanmaya başladı.",
+        "refs": [
+          "12",
+          "17"
+        ],
+        "pos": [
+          956,
+          498
+        ]
+      },
+      {
+        "id": "5.3",
+        "place": "Beşiktaş (Çiftesütunlar)",
+        "title": "Osmanlı Donanmasının Demirlemesi",
+        "body": "Çok sayıda kürekli kadırga ve nakliye gemisinden oluşan Osmanlı donanması Beşiktaş kıyılarında toplanarak Boğaz’ın ve Marmara’nın giriş çıkışlarını kontrol altına aldı.",
+        "refs": [
+          "3",
+          "12"
+        ],
+        "pos": [
+          851,
+          69
+        ]
+      },
+      {
+        "id": "5.4",
+        "place": "Ayasofya",
+        "title": "Halkın Tepkisi",
+        "body": "Aralık 1452’deki birlik töreninin ardından birçok Ortodoks din adamı ve yurttaş Ayasofya’yı boykot ederek şehirdeki siyasi-dini bölünmeyi sürdürdü.",
+        "refs": [
+          "4",
+          "16"
+        ],
+        "pos": [
+          722,
+          407
+        ]
+      },
+      {
+        "id": "5.5",
+        "place": "St. Romanos (Topkapı)",
+        "title": "Komuta Noktalarının Seçimi",
+        "body": "II. Mehmed otağını kara surlarının en alçak ve saldırıya açık bölümü olan Lykos Vadisi (St. Romanos / Topkapı) karşısına kurdurdu; İmparator Konstantinos da savunma karargâhını aynı hatta yerleştirdi.",
+        "refs": [
+          "3",
+          "12"
+        ],
+        "pos": [
+          297,
+          326
+        ]
+      }
+    ],
+    "image": "atlas/map5.png",
+    "type": "İstanbul ve çevresi  •  Sol üstte ayrı ölçek"
+  },
+  {
+    "period": "12 Nisan 1453 – 18 Nisan 1453",
+    "points": [
+      {
+        "id": "6.1",
+        "place": "St. Romanos (Topkapı)",
+        "title": "Dev Topun Ritmi",
+        "body": "Dev Şahi topu aşırı ısınmayı önlemek için günde yalnızca sınırlı sayıda ateşlenebiliyordu; bu aralıklar Bizanslılara yıkılan yerlere toprak dolu fıçılar ve kütüklerle barikat kurma fırsatı verdi.",
+        "refs": [
+          "3",
+          "4"
+        ],
+        "pos": [
+          297,
+          326
+        ]
+      },
+      {
+        "id": "6.2",
+        "place": "Edirnekapı (Charsios)",
+        "title": "İkinci Topçu Bataryası",
+        "body": "Osmanlı bataryaları yalnızca Topkapı’yı değil, kuzeydeki Edirnekapı ve Blaherna hattını da eşzamanlı döverek kısıtlı sayıdaki Bizans savunmacısını geniş bir alana yayılmaya zorladı.",
+        "refs": [
+          "3",
+          "6"
+        ],
+        "pos": [
+          353,
+          224
+        ]
+      },
+      {
+        "id": "6.3",
+        "place": "Büyükada (Prinkipo)",
+        "title": "Marmara Adalarının Alınması",
+        "body": "Kuşatmanın ilk günlerinde Baltaoğlu Süleyman Bey komutasındaki Osmanlı birlikleri Marmara Denizi’ndeki adaları ele geçirerek denizdeki ikmal hatlarını güvenceye aldı.",
+        "refs": [
+          "3",
+          "12"
+        ],
+        "pos": [
+          882,
+          576
+        ]
+      },
+      {
+        "id": "6.4",
+        "place": "Haliç (Zincir Arkası)",
+        "title": "Savunma Donanması",
+        "body": "Venedik, Ceneviz ve Bizans gemilerinden oluşan karma savunma filosu zincirin arkasında bekleyerek hem kıyıdan gelebilecek çıkarmaları hem de olası bir zincir zorlamasını engellemeye çalıştı.",
+        "refs": [
+          "3",
+          "13"
+        ],
+        "pos": [
+          618,
+          281
+        ]
+      },
+      {
+        "id": "6.5",
+        "place": "Lykos Vadisi Hendeği",
+        "title": "Taş ve Çalı Dolgusu",
+        "body": "Osmanlı askerleri, topların açtığı gediklere ulaşabilmek için gece karanlığında surların önündeki derin hendeği toprak, kütük ve taşlarla doldurmaya başladı.",
+        "refs": [
+          "3",
+          "4"
+        ],
+        "pos": [
+          226,
+          393
+        ]
+      }
+    ],
+    "image": "atlas/city.png",
+    "type": "İstanbul ve Haliç"
+  },
+  {
+    "period": "18 Nisan 1453 – 20 Nisan 1453",
+    "points": [
+      {
+        "id": "7.1",
+        "place": "Sur İçi (Sokaklar)",
+        "title": "Gece Zaferinin Sevinci",
+        "body": "18 Nisan gece taarruzunun püskürtülmesi şehirde büyük bir rahatlama yarattı; savunmacılar kılıç ve meşalelerle gediklerin başında nöbet tutmaya devam etti.",
+        "refs": [
+          "3",
+          "6"
+        ],
+        "pos": [
+          540,
+          372
+        ]
+      },
+      {
+        "id": "7.2",
+        "place": "Osmanlı Ordugâhı",
+        "title": "Taktik Yeniden Değerlendirme",
+        "body": "İlk hücumun başarısız olması üzerine Osmanlı komuta kademesi, surları piyade saldırısı öncesinde çok daha uzun süre top ateşiyle yıpratma kararı aldı.",
+        "refs": [
+          "6",
+          "12"
+        ],
+        "pos": [
+          170,
+          291
+        ]
+      },
+      {
+        "id": "7.3",
+        "place": "Ege Denizi / Sakız Adası",
+        "title": "Yardım Filosunun Gelişi",
+        "body": "Papa ve Ceneviz bağlantılı dört büyük yük ve savaş kalyonu, yiyecek ve silah yüklü olarak Çanakkale’yi geçip Marmara’da Konstantinopolis’e doğru yelken açtı.",
+        "refs": [
+          "3",
+          "12"
+        ],
+        "pos": [
+          110,
+          139
+        ]
+      },
+      {
+        "id": "7.4",
+        "place": "Yenikapı (Marmara Surları)",
+        "title": "Kıyıdan İzlenen Savaş",
+        "body": "Yardım gemilerinin yaklaştığı haberi yayılınca hem Bizans halkı sur tepelerine hem de Osmanlı birlikleri Marmara kıyılarına akın ederek denizdeki mücadeleyi izledi.",
+        "refs": [
+          "3",
+          "13"
+        ],
+        "pos": [
+          454,
+          506
+        ]
+      },
+      {
+        "id": "7.5",
+        "place": "Beyoğlu Sırtları",
+        "title": "Yüksekten Gözlem",
+        "body": "Galata sırtlarından bakıldığında Haliç içindeki boş kalan savunmasız kıyı surları net şekilde görülebiliyordu; bu coğrafya birkaç gün sonra tarihin en ünlü planlarından birine ilham verecekti.",
+        "refs": [
+          "5",
+          "12"
+        ],
+        "pos": [
+          662,
+          109
+        ]
+      }
+    ],
+    "image": "atlas/map7.png",
+    "type": "İstanbul ve çevresi  •  Sol üstte ayrı ölçek"
+  },
+  {
+    "period": "20 Nisan 1453 – 21 Nisan 1453",
+    "points": [
+      {
+        "id": "8.1",
+        "place": "Beşiktaş Kıyısı",
+        "title": "Komuta Değişikliği",
+        "body": "20 Nisan deniz çatışmasındaki başarısızlığın ardından Baltaoğlu Süleyman Bey donanma komutanlığından alındı ve yerine Hamza Bey getirildi.",
+        "refs": [
+          "12",
+          "13"
+        ],
+        "pos": [
+          851,
+          69
+        ]
+      },
+      {
+        "id": "8.2",
+        "place": "Tophane Sırtları",
+        "title": "Gizli Yol Hazırlığı",
+        "body": "Osmanlı mühendisleri ve işçileri, Tophane’den Kasımpaşa’ya uzanan yokuşlu hattı gizlice düzleyip kalın tahtalar, kızaklar ve hayvan yağıyla bir taşıma yoluna dönüştürdü.",
+        "refs": [
+          "5",
+          "12"
+        ],
+        "pos": [
+          754,
+          154
+        ]
+      },
+      {
+        "id": "8.3",
+        "place": "Otağ-ı Hümâyûn",
+        "title": "Savaş Şûrasındaki Tartışma",
+        "body": "Kalyonların Haliç’e girmesi orduda kısa süreli bir moral düşüşü yarattı; ancak II. Mehmed’in kararlılığı ve ulemâ ile bazı paşaların desteği kuşatmanın sürdürülmesini sağladı.",
+        "refs": [
+          "8",
+          "17"
+        ],
+        "pos": [
+          166,
+          309
+        ]
+      },
+      {
+        "id": "8.4",
+        "place": "Galata Limanı",
+        "title": "Cenevizlilerin Sessizliği",
+        "body": "Galata kıyılarından geçen Osmanlı hazırlıklarını fark eden bazı Cenevizliler, iki taraf arasındaki tarafsızlık dengesini koruma endişesiyle durumu Bizans sarayına tam olarak bildirmedi.",
+        "refs": [
+          "3",
+          "13"
+        ],
+        "pos": [
+          690,
+          242
+        ]
+      },
+      {
+        "id": "8.5",
+        "place": "St. Romanos (Topkapı)",
+        "title": "Dikkat Dağıtıcı Ateş",
+        "body": "Operasyon gecesi Osmanlı topçuları St. Romanos hattındaki gediği aralıksız döverek Bizanslıların bütün dikkatini ve nöbetçilerini kara surlarına çekti.",
+        "refs": [
+          "3",
+          "5"
+        ],
+        "pos": [
+          297,
+          326
+        ]
+      }
+    ],
+    "image": "atlas/city.png",
+    "type": "İstanbul ve Haliç"
+  },
+  {
+    "period": "22 Nisan 1453 – 28 Nisan 1453",
+    "points": [
+      {
+        "id": "9.1",
+        "place": "Kasımpaşa Vadisi",
+        "title": "Haliç’e İnen Kadırgalar",
+        "body": "22 Nisan sabahında Kasımpaşa’dan Haliç’e inen Osmanlı gemileri, şehrin kuzey kıyı surlarının önünde doğrudan bir tehdit oluşturdu.",
+        "refs": [
+          "3",
+          "12"
+        ],
+        "pos": [
+          549,
+          145
+        ]
+      },
+      {
+        "id": "9.2",
+        "place": "Ayvansaray – Hasköy",
+        "title": "Dubalı Köprü İnşası",
+        "body": "Haliç’e inen donanmayı ve iki yakadaki Osmanlı birliklerini birbirine bağlamak için fıçılar ve kalaslar üzerinde yüzen bir köprü kuruldu; böylece asker ve top geçişi hızlandı.",
+        "refs": [
+          "3",
+          "17"
+        ],
+        "pos": [
+          396,
+          128
+        ]
+      },
+      {
+        "id": "9.3",
+        "place": "Blaherna / Fener Kıyısı",
+        "title": "Bölünen Savunma",
+        "body": "Artık Haliç surlarını da korumak zorunda kalan Bizans, zaten yetersiz olan kara surları birliklerinin bir kısmını kuzey kıyısına kaydırmak zorunda kaldı.",
+        "refs": [
+          "3",
+          "15"
+        ],
+        "pos": [
+          462,
+          219
+        ]
+      },
+      {
+        "id": "9.4",
+        "place": "Galata Surları",
+        "title": "Gizli İstihbarat",
+        "body": "Bizans ve Venediklilerin Osmanlı gemilerini yakmak için hazırladığı baskın planı, Galata’daki Cenevizliler aracılığıyla Osmanlı tarafına sızdırıldı.",
+        "refs": [
+          "3",
+          "4"
+        ],
+        "pos": [
+          684,
+          224
+        ]
+      },
+      {
+        "id": "9.5",
+        "place": "Pera Tepesi",
+        "title": "Yüksekten Aşırtma Atış",
+        "body": "Galata arkasına yerleştirilen Osmanlı topları, Haliç’te demirli düşman gemilerini eğimli atışlarla taciz ederek denizcileri sürekli hareket hâlinde kalmaya zorladı.",
+        "refs": [
+          "3",
+          "12"
+        ],
+        "pos": [
+          674,
+          104
+        ]
+      }
+    ],
+    "image": "atlas/city.png",
+    "type": "İstanbul ve Haliç"
+  },
+  {
+    "period": "28 Nisan 1453 – 16 Mayıs 1453",
+    "points": [
+      {
+        "id": "10.1",
+        "place": "Haliç (Fener – Hasköy)",
+        "title": "Baskının Bastırılması",
+        "body": "28 Nisan gecesi Jacomo Coco’nun ateş gemisi batırılınca Bizans’ın Haliç’teki Osmanlı donanmasını yakma umudu tamamen sona erdi.",
+        "refs": [
+          "3",
+          "4"
+        ],
+        "pos": [
+          453,
+          177
+        ]
+      },
+      {
+        "id": "10.2",
+        "place": "Surlar ve İdamlar",
+        "title": "Karşılıklı Sertleşme",
+        "body": "Başarısız baskından sonra iki taraf da esirlere karşı çok daha sert tutum aldı; kuşatma giderek tam bir yıpratma savaşına dönüştü.",
+        "refs": [
+          "3",
+          "13"
+        ],
+        "pos": [
+          284,
+          366
+        ]
+      },
+      {
+        "id": "10.3",
+        "place": "Ege / Boğazlar",
+        "title": "Venedik’ten Gelmeyen Yardım",
+        "body": "Bizanslıların keşfe gönderdiği bir gemi Ege Denizi’ni tarayıp döndüğünde beklenen büyük Venedik yardım filosunun ufukta görünmediğini bildirdi; bu haber şehirde büyük hayal kırıklığı yarattı.",
+        "refs": [
+          "3",
+          "16"
+        ],
+        "pos": [
+          186,
+          146
+        ]
+      },
+      {
+        "id": "10.4",
+        "place": "Şehir İçi Pazarlar",
+        "title": "Kıtlık ve Kuyruklar",
+        "body": "Kuşatma ikinci ayına girerken şehirde yiyecek stoku hızla eridi; ekmek ve tahıl dağıtımı sıkı denetime alındı.",
+        "refs": [
+          "3",
+          "15"
+        ],
+        "pos": [
+          564,
+          392
+        ]
+      },
+      {
+        "id": "10.5",
+        "place": "Sırbistan (Novo Brdo)",
+        "title": "Madenci Ustaları",
+        "body": "Osmanlı ordusu, surları üstten yıkmak yanında alttan çökertmek için Balkanlar’ın ünlü madencilik bölgesi Novo Brdo’dan getirilen uzman lağımcıları cepheye sürdü.",
+        "refs": [
+          "3",
+          "13"
+        ],
+        "pos": [
+          98,
+          62
+        ]
+      }
+    ],
+    "image": "atlas/map10.png",
+    "type": "İstanbul ve çevresi  •  Sol üstte ayrı ölçek"
+  },
+  {
+    "period": "22 Mayıs 1453 – 26 Mayıs 1453",
+    "points": [
+      {
+        "id": "11.1",
+        "place": "Eğrikapı / Blaherna Altı",
+        "title": "Yeraltı Çarpışmaları",
+        "body": "Bizanslı mühendis Johannes Grant’ın kazdırdığı karşı tüneller Osmanlı lağımlarını fark edip su, duman ve ateşle kullanılamaz hâle getirdi.",
+        "refs": [
+          "3",
+          "13"
+        ],
+        "pos": [
+          386,
+          170
+        ]
+      },
+      {
+        "id": "11.2",
+        "place": "St. Romanos (Topkapı)",
+        "title": "Yanan Kuşatma Kulesi",
+        "body": "Hendeğin üzerinden sura dayandırılan dev ahşap yürüyen kule yoğun çatışmalar sırasında Bizanslıların açtığı ateşle yakıldı; ancak bu olay surların daha da yıpranmasını engelleyemedi.",
+        "refs": [
+          "3",
+          "6"
+        ],
+        "pos": [
+          297,
+          326
+        ]
+      },
+      {
+        "id": "11.3",
+        "place": "Ayasofya ve Gökyüzü",
+        "title": "22 Mayıs Ay Tutulması",
+        "body": "22 Mayıs gecesi yaşanan kısmi ay tutulması, şehir halkı arasında eski kehanetlerle birleştirilerek uğursuzluk işareti olarak yorumlandı ve moralleri derinden sarstı.",
+        "refs": [
+          "3",
+          "5"
+        ],
+        "pos": [
+          722,
+          407
+        ]
+      },
+      {
+        "id": "11.4",
+        "place": "Macaristan Sınırı",
+        "title": "Yardım Söylentileri",
+        "body": "Osmanlı ordugâhına Macaristan’dan büyük bir ordunun Tuna’yı geçmeye hazırlandığı ve Batı’dan bir Haçlı donanmasının yaklaştığı yönünde endişe verici haberler ulaştı.",
+        "refs": [
+          "4",
+          "8"
+        ],
+        "pos": [
+          145,
+          110
+        ]
+      },
+      {
+        "id": "11.5",
+        "place": "Osmanlı Karargâhı",
+        "title": "Son Karar Baskısı",
+        "body": "Uzayan kuşatmanın yol açtığı yorgunluk ve dış yardım söylentileri, II. Mehmed’i 26 Mayıs’ta bütün komutanların katılacağı belirleyici savaş divanını toplamaya yöneltti.",
+        "refs": [
+          "8",
+          "12"
+        ],
+        "pos": [
+          171,
+          307
+        ]
+      }
+    ],
+    "image": "atlas/map11.png",
+    "type": "İstanbul ve çevresi  •  Sol üstte ayrı ölçek"
+  },
+  {
+    "period": "28 Mayıs 1453 Gece – 29 Mayıs 1453 Şafak",
+    "points": [
+      {
+        "id": "12.1",
+        "place": "Otağ-ı Hümâyûn",
+        "title": "Son Talimatlar",
+        "body": "II. Mehmed, bütün komutanlara gece yarısından sonra üç dalga hâlinde uygulanacak kesin hücum düzenini ve birliklerin yerlerini bizzat bildirdi.",
+        "refs": [
+          "12",
+          "17"
+        ],
+        "pos": [
+          166,
+          309
+        ]
+      },
+      {
+        "id": "12.2",
+        "place": "Osmanlı Ordugâhı",
+        "title": "Binlerce Meşale ve Sessizlik",
+        "body": "28 Mayıs akşamı karargâh boyunca yakılan binlerce ateş ve tekbir sesleri şehir surlarından izlendi; gece ilerledikçe ordu son hücum öncesi kısa bir dinlenmeye çekildi.",
+        "refs": [
+          "3",
+          "17"
+        ],
+        "pos": [
+          143,
+          456
+        ]
+      },
+      {
+        "id": "12.3",
+        "place": "Ayasofya İçi",
+        "title": "Son Ortak Ayin",
+        "body": "28 Mayıs’ta Katolik ve Ortodoks yurttaşlar kırgınlıklarını bir kenara bırakarak Ayasofya’da son kez bir arada dua etti; şehirde bütün çanlar çaldı.",
+        "refs": [
+          "4",
+          "16"
+        ],
+        "pos": [
+          722,
+          407
+        ]
+      },
+      {
+        "id": "12.4",
+        "place": "Blaherna ve St. Romanos",
+        "title": "Kilitlenen Kapılar",
+        "body": "İmparator XI. Konstantinos ve Giustiniani dış surlardaki birliklerin geri kaçmasını önlemek ve düzeni korumak için iç sur kapılarının çoğunu kapattırıp savunmayı dış duvara sabitledi.",
+        "refs": [
+          "3",
+          "13"
+        ],
+        "pos": [
+          353,
+          224
+        ]
+      },
+      {
+        "id": "12.5",
+        "place": "Haliç ve Marmara Kıyıları",
+        "title": "Eşzamanlı Baskı",
+        "body": "Kara surlarıyla aynı anda donanma da Haliç ve Marmara kıyı surlarına yaklaşarak merdivenlerle tırmanma tehdidi oluşturdu ve Bizans birliklerini kıyıya bağladı.",
+        "refs": [
+          "3",
+          "12"
+        ],
+        "pos": [
+          752,
+          513
+        ]
+      }
+    ],
+    "image": "atlas/city.png",
+    "type": "İstanbul ve Haliç"
+  },
+  {
+    "period": "29 Mayıs 1453, ~03.30–05.00",
+    "points": [
+      {
+        "id": "13.1",
+        "place": "Topkapı Gediği (Dış Sur)",
+        "title": "Yıpranan Okçular",
+        "body": "İlk iki hücum dalgasını püskürten savunmacılar saatler süren çarpışma sonunda ağır yorgunluk ve cephane tükenişi yaşamaya başladı.",
+        "refs": [
+          "3",
+          "6"
+        ],
+        "pos": [
+          297,
+          326
+        ]
+      },
+      {
+        "id": "13.2",
+        "place": "Edirnekapı (Charsios)",
+        "title": "İkincil Cephe Baskısı",
+        "body": "Ana ağırlık Topkapı hattında olsa da Edirnekapı ve Blaherna çevresinde süren baskı, Bizans’ın yedek birlik kaydırmasını imkânsız kıldı.",
+        "refs": [
+          "3",
+          "12"
+        ],
+        "pos": [
+          353,
+          224
+        ]
+      },
+      {
+        "id": "13.3",
+        "place": "Silivrikapı ve Yedikule",
+        "title": "Güney Hattındaki Direniş",
+        "body": "Güney kara surlarında tutulan hat henüz yarılmamış olsa da merkezdeki baskının artmasıyla güney cephesi giderek yalnızlaşmaya başladı.",
+        "refs": [
+          "3",
+          "15"
+        ],
+        "pos": [
+          252,
+          470
+        ]
+      },
+      {
+        "id": "13.4",
+        "place": "Haliç Kıyı Surları",
+        "title": "Denizden Tırmanış Tehdidi",
+        "body": "Osmanlı gemilerinin kıyıya yanaşması ve köprüden geçen birliklerin baskısı, şehirdeki sivil savunmacıların kuzey hattından ayrılmasını engelledi.",
+        "refs": [
+          "3",
+          "17"
+        ],
+        "pos": [
+          530,
+          269
+        ]
+      },
+      {
+        "id": "13.5",
+        "place": "Osmanlı Merkez Hattı",
+        "title": "Yeniçerilerin Sahneye Çıkışı",
+        "body": "II. Mehmed, iki dalganın savunmayı yıprattığını gördüğü anda zinde ve seçkin Yeniçeri alaylarını düzenli saflar hâlinde St. Romanos gediğine sürdü.",
+        "refs": [
+          "6",
+          "12"
+        ],
+        "pos": [
+          167,
+          327
+        ]
+      }
+    ],
+    "image": "atlas/map13.png",
+    "type": "İstanbul ve Haliç"
+  },
+  {
+    "period": "29 Mayıs 1453, Şafak – Gün Doğumu",
+    "points": [
+      {
+        "id": "14.1",
+        "place": "St. Romanos İç Kapısı",
+        "title": "Komutanın Çekilmesi",
+        "body": "Ağır yaralanan Giustiniani’nin kapının açılmasını isteyip savaş alanından ayrılması, çevresindeki Ceneviz ve Bizans askerlerinde büyük bir panik dalgası başlattı.",
+        "refs": [
+          "3",
+          "12",
+          "13"
+        ],
+        "pos": [
+          405,
+          318
+        ]
+      },
+      {
+        "id": "14.2",
+        "place": "Kerkoporta (Eğrikapı Yakını)",
+        "title": "Unutulan Küçük Kapı",
+        "body": "Huruç (dışarı çıkma) için açılan Kerkoporta’nın açık kalması, küçük bir Osmanlı öncü grubunun surların arkasına sızmasına imkân verdi.",
+        "refs": [
+          "4"
+        ],
+        "warning": "Rivayet uyarısı  •  Dukas’ın aktardığı bu ayrıntı tartışmalıdır.",
+        "pos": [
+          386,
+          170
+        ]
+      },
+      {
+        "id": "14.3",
+        "place": "St. Romanos Burcu",
+        "title": "Sancakların Görünmesi",
+        "body": "Burçlarda Osmanlı sancaklarının belirmesiyle \"Şehir düştü!\" çığlıkları hat boyunca yayıldı ve zaten sarsılmış olan savunma düzeni tamamen çözüldü.",
+        "refs": [
+          "3",
+          "4"
+        ],
+        "pos": [
+          228,
+          274
+        ]
+      },
+      {
+        "id": "14.4",
+        "place": "Lykos Vadisi Kapıları",
+        "title": "İmparator’un Son Anları",
+        "body": "XI. Konstantinos, kaçmayıp savunma hattının başında kaldı ve gedikteki çarpışmalar sırasında hayatını kaybetti.",
+        "refs": [
+          "3",
+          "4"
+        ],
+        "warning": "Tarihçi notu  •  İmparatorun ölüm biçimi kaynaklarda farklı anlatılır.",
+        "pos": [
+          271,
+          437
+        ]
+      },
+      {
+        "id": "14.5",
+        "place": "Haliç (Galata İskelesi)",
+        "title": "Gemilere Kaçış",
+        "body": "Şehir hattının yarıldığını gören bazı Venedikli ve Cenevizli denizciler, gemilerine binip Haliç zincirini aşarak açık denize açılmaya çalıştı.",
+        "refs": [
+          "3",
+          "13"
+        ],
+        "pos": [
+          690,
+          242
+        ]
+      }
+    ],
+    "image": "atlas/map14.png",
+    "type": "İstanbul ve Haliç"
+  },
+  {
+    "period": "29 Mayıs 1453, Sabah – Öğleden Sonra",
+    "points": [
+      {
+        "id": "15.1",
+        "place": "Edirnekapı",
+        "title": "Şehrin Kapılarının Açılması",
+        "body": "Osmanlı ordusunun ana kolları yarılan gediklerden ve açılan kapılardan şehrin iç mahallelerine doğru düzenli biçimde yayıldı.",
+        "refs": [
+          "12",
+          "17"
+        ],
+        "pos": [
+          353,
+          224
+        ]
+      },
+      {
+        "id": "15.2",
+        "place": "Ayasofya Önü",
+        "title": "Sığınan Kalabalık",
+        "body": "Çarpışmalardan kaçan binlerce sivil, son sığınak olarak gördükleri Ayasofya’nın büyük bronz kapılarını kapatarak içeride beklemeye başladı.",
+        "refs": [
+          "4",
+          "12"
+        ],
+        "pos": [
+          772,
+          382
+        ]
+      },
+      {
+        "id": "15.3",
+        "place": "Galata (Pera)",
+        "title": "Barışçı Teslim Görüşmeleri",
+        "body": "Galata Cenevizlileri direniş göstermek yerine II. Mehmed’e heyet göndererek şehrin anahtarlarını sundu ve ticari imtiyazlarının korunmasını istedi.",
+        "refs": [
+          "3",
+          "8"
+        ],
+        "pos": [
+          684,
+          205
+        ]
+      },
+      {
+        "id": "15.4",
+        "place": "Hipodrom (Atmeydanı)",
+        "title": "Yorgun Başkent",
+        "body": "Bir zamanların görkemli Bizans başkenti, Dördüncü Haçlı Seferi’nden (1204) ve yüzyıllar süren krizlerden sonra zaten yarı boş ve harap hâldeydi.",
+        "refs": [
+          "10",
+          "15"
+        ],
+        "pos": [
+          661,
+          487
+        ]
+      },
+      {
+        "id": "15.5",
+        "place": "Topkapı Caddesi",
+        "title": "Zafer ve Sessizlik",
+        "body": "Öğleden sonra şehre giren II. Mehmed, harap olmuş sokaklarda ilerleyerek yağma ve yıkımın durdurulması için kesin emirler verdi.",
+        "refs": [
+          "12",
+          "17"
+        ],
+        "pos": [
+          431,
+          355
+        ]
+      }
+    ],
+    "image": "atlas/map15.png",
+    "type": "İstanbul ve Haliç"
+  },
+  {
+    "period": "29 Mayıs 1453 Akşam – 1 Haziran 1453",
+    "points": [
+      {
+        "id": "16.1",
+        "place": "Ayasofya İçi",
+        "title": "İlk Temizlik ve Dönüşüm",
+        "body": "Yapıya zarar verilmesi yasaklandı; 1 Haziran’daki ilk cuma namazına yetişmesi için içeride aceleyle mihrap, minber ve ahşap minare hazırlıklarına başlandı.",
+        "refs": [
+          "5",
+          "17"
+        ],
+        "pos": [
+          722,
+          407
+        ]
+      },
+      {
+        "id": "16.2",
+        "place": "Galata",
+        "title": "Emânnâme (Ahidnâme)",
+        "body": "II. Mehmed, Galata halkına can, mal ve inanç güvenliğini tanıyan, ticari faaliyetlerini sürdürmelerini sağlayan resmî ahidnâmeyi (1453) onayladı.",
+        "refs": [
+          "8",
+          "11"
+        ],
+        "pos": [
+          684,
+          205
+        ]
+      },
+      {
+        "id": "16.3",
+        "place": "Esir Pazarı / Ordugâh",
+        "title": "Asayişin Kurulması",
+        "body": "Savaş ganimeti ve esirler konusunda yaşanan karmaşanın büyümemesi için şehir kapılarına ve ana meydanlara muhafız birlikleri yerleştirildi.",
+        "refs": [
+          "8",
+          "12"
+        ],
+        "pos": [
+          139,
+          461
+        ]
+      },
+      {
+        "id": "16.4",
+        "place": "Fener ve Balat",
+        "title": "Halkın Geri Dönüş Çağrısı",
+        "body": "Şehirdeki korkuyu yatıştırmak ve nüfusu hızla toparlamak için saklanan veya kaçan sakinlere evlerine dönmeleri hâlinde güvence verileceği duyuruldu.",
+        "refs": [
+          "10",
+          "12"
+        ],
+        "pos": [
+          462,
+          219
+        ]
+      },
+      {
+        "id": "16.5",
+        "place": "Surların Dışındaki Otağ",
+        "title": "Yeni Başkent Kararı",
+        "body": "II. Mehmed, Edirne yerine İstanbul’u imparatorluğun yeni siyasi ve idari başkenti yapma iradesini ilk günlerden itibaren açıkça ortaya koydu.",
+        "refs": [
+          "9",
+          "17"
+        ],
+        "pos": [
+          166,
+          309
+        ]
+      }
+    ],
+    "image": "atlas/city.png",
+    "type": "İstanbul ve Haliç"
+  },
+  {
+    "period": "Haziran 1453 – Yaz 1453",
+    "points": [
+      {
+        "id": "17.1",
+        "place": "Ayasofya Vakıf Arazileri",
+        "title": "Koruma Sistemi",
+        "body": "Ayasofya’nın bakım, aydınlatma ve görevli giderlerinin kesintisiz karşılanması için gelir getirici çarşı ve mülkler vakıf sistemine bağlandı.",
+        "refs": [
+          "7",
+          "17"
+        ],
+        "pos": [
+          722,
+          407
+        ]
+      },
+      {
+        "id": "17.2",
+        "place": "Yedikule / Altınkapı",
+        "title": "Eski Kale ve Hazine",
+        "body": "Şehrin güneybatısındaki surlar onarıldı; ilerleyen yıllarda hazinenin ve devlet arşivlerinin de korunduğu Yedikule Hisarı inşa edilecekti.",
+        "refs": [
+          "11",
+          "17"
+        ],
+        "pos": [
+          223,
+          526
+        ]
+      },
+      {
+        "id": "17.3",
+        "place": "Edirne",
+        "title": "Divan ve İktidar Değişikliği",
+        "body": "Fetihten hemen sonra savaş boyunca kuşatmaya karşı çıkan Veziriazam Çandarlı Halil Paşa görevden alınarak tutuklandı; Osmanlı yönetiminde yeni bir denge kuruldu.",
+        "refs": [
+          "4",
+          "8",
+          "9"
+        ],
+        "pos": [
+          108,
+          69
+        ]
+      },
+      {
+        "id": "17.4",
+        "place": "Haliç Kıyısı (Eyüp)",
+        "title": "Tarihî Arayış",
+        "body": "7. yüzyıldaki İslam kuşatmalarında surlar önünde şehit düşen Ebû Eyyûb el-Ensârî’nin kabrinin yerini belirlemek için incelemeler başlatıldı.",
+        "refs": [
+          "1",
+          "2"
+        ],
+        "pos": [
+          333,
+          71
+        ]
+      },
+      {
+        "id": "17.5",
+        "place": "Beyazıt Meydanı (Tauri)",
+        "title": "İlk Saray (Eski Saray)",
+        "body": "II. Mehmed, şehrin tam merkezindeki eski forum alanına Osmanlı’nın İstanbul’daki ilk yönetim sarayı olan Eski Saray’ın (Saray-ı Atik) yapılmasını emretti.",
+        "refs": [
+          "11",
+          "17"
+        ],
+        "pos": [
+          541,
+          412
+        ]
+      }
+    ],
+    "image": "atlas/map17.png",
+    "type": "İstanbul ve çevresi  •  Sol üstte ayrı ölçek"
+  },
+  {
+    "period": "Sonbahar 1453 – Ocak 1454",
+    "points": [
+      {
+        "id": "18.1",
+        "place": "Eyüp Türbesi ve Çevresi",
+        "title": "Manevi Merkez",
+        "body": "Kabrin tespitinin ardından bölgede türbe, cami ve külliye temelleri atıldı; Eyüp kısa sürede şehrin en önemli manevi ziyaretgahı oldu.",
+        "refs": [
+          "1",
+          "17"
+        ],
+        "pos": [
+          967,
+          360
+        ]
+      },
+      {
+        "id": "18.2",
+        "place": "Venedik",
+        "title": "Şok ve Yeni Diplomasi",
+        "body": "İstanbul’un düştüğü haberi Venedik’e ulaşınca büyük bir sarsıntı yaşandı; ancak ticari çıkarlarını korumak isteyen cumhuriyet kısa sürede Osmanlı’yla yeni antlaşma zemini aradı.",
+        "refs": [
+          "3",
+          "8"
+        ],
+        "pos": [
+          185,
+          175
+        ]
+      },
+      {
+        "id": "18.3",
+        "place": "Roma (Vatikan)",
+        "title": "Haçlı Çağrılarının Başarısızlığı",
+        "body": "Papa’nın fetih sonrasında Avrupa krallarına yaptığı yeni Haçlı seferi çağrıları, kıtadaki iç savaşlar ve devletler arası rekabet nedeniyle güçlü bir karşılık bulamadı.",
+        "refs": [
+          "13",
+          "15"
+        ],
+        "pos": [
+          190,
+          393
+        ]
+      },
+      {
+        "id": "18.4",
+        "place": "Havariler Kilisesi (Fatih)",
+        "title": "Patrikliğin Yeni Merkezi",
+        "body": "Boşalan Rum Ortodoks Patrikliği makamına aday arayışı başlatıldı ve patriklik merkezi önce Havariler Kilisesi’nde yeniden yapılandırıldı.",
+        "refs": [
+          "9",
+          "11",
+          "12"
+        ],
+        "pos": [
+          978,
+          515
+        ]
+      },
+      {
+        "id": "18.5",
+        "place": "Edirne – İstanbul Yolu",
+        "title": "İlk Sürgün ve İskân Kafileleri",
+        "body": "Şehrin boşalan mahallelerini canlandırmak için Anadolu ve Rumeli’deki bazı şehirlerden zanaatkârlar, tüccarlar ve aileler İstanbul’a sevk edilmeye başlandı.",
+        "refs": [
+          "2",
+          "10",
+          "14"
+        ],
+        "pos": [
+          777,
+          436
+        ]
+      }
+    ],
+    "image": "atlas/map18.png",
+    "type": "Bölge haritası"
+  },
+  {
+    "period": "Ocak 1454 – 1455",
+    "points": [
+      {
+        "id": "19.1",
+        "place": "Patrikhane (İstanbul)",
+        "title": "Berat ve Yetkiler",
+        "body": "Patrik Gennadios II Scholarios’a verilen berat, Ortodoks cemaatin dini, ailevi ve miras hukuku konularında kendi kurumlarıyla yaşamasının önünü açtı.",
+        "refs": [
+          "9",
+          "11",
+          "12"
+        ],
+        "pos": [
+          463,
+          321
+        ]
+      },
+      {
+        "id": "19.2",
+        "place": "Aksaray – Karaman",
+        "title": "Ticaret ve Zanaat Göçü",
+        "body": "Anadolu’nun farklı bölgelerinden gelen ustalar, dokumacılar ve esnaf yeni kurulan mahallelere yerleşerek İstanbul’un üretim kapasitesini hızla yükseltti.",
+        "refs": [
+          "10",
+          "14"
+        ],
+        "pos": [
+          135,
+          118
+        ]
+      },
+      {
+        "id": "19.3",
+        "place": "Su Kemerleri (Halkalı – Valens)",
+        "title": "Altyapı Onarımı",
+        "body": "Nüfus artışını desteklemek için harap durumdaki Bizans su kemerleri ve sarnıç sistemleri onarıldı; şehre yeniden düzenli içme suyu bağlandı.",
+        "refs": [
+          "11",
+          "17"
+        ],
+        "pos": [
+          366,
+          422
+        ]
+      },
+      {
+        "id": "19.4",
+        "place": "Bedesten (Kapalıçarşı)",
+        "title": "Ekonomik Kalbin Kuruluşu",
+        "body": "İstanbul’u bölgesel bir ticaret üssü yapmak için kıymetli kumaş, mücevher ve ithal malların korunduğu ilk kâgir Bedesten inşa edildi.",
+        "refs": [
+          "10",
+          "17"
+        ],
+        "pos": [
+          595,
+          404
+        ]
+      },
+      {
+        "id": "19.5",
+        "place": "Kasımpaşa / Haliç Tersanesi",
+        "title": "Deniz Gücünün Büyümesi",
+        "body": "Haliç kıyılarında yeni tersane ve kızak alanlarının temeli atılarak Osmanlı’nın Doğu Akdeniz’deki deniz hâkimiyetinin altyapısı kuruldu.",
+        "refs": [
+          "9",
+          "11"
+        ],
+        "pos": [
+          549,
+          145
+        ]
+      }
+    ],
+    "image": "atlas/map19.png",
+    "type": "İstanbul ve çevresi  •  Sol üstte ayrı ölçek"
+  },
+  {
+    "period": "1460’lar ve Sonrası",
+    "points": [
+      {
+        "id": "20.1",
+        "place": "Fatih Külliyesi",
+        "title": "Bilim ve Eğitim Merkezi",
+        "body": "Eski Havariler Kilisesi’nin bulunduğu tepeye kurulan Fatih Külliyesi ve Sahn-ı Semân medreseleri, İstanbul’u İslam dünyasının en önde gelen ilim merkezlerinden birine dönüştürdü.",
+        "refs": [
+          "9",
+          "17"
+        ],
+        "pos": [
+          705,
+          257
+        ]
+      },
+      {
+        "id": "20.2",
+        "place": "Topkapı Sarayı (Saray-ı Cedîd)",
+        "title": "Yeni İmparatorluk Sarayı",
+        "body": "Sarayburnu’nda inşasına başlanan Topkapı Sarayı, yüzyıllar boyunca üç kıtaya hükmeden Osmanlı İmparatorluğu’nun yönetim merkezi oldu.",
+        "refs": [
+          "11",
+          "17"
+        ],
+        "pos": [
+          809,
+          383
+        ]
+      },
+      {
+        "id": "20.3",
+        "place": "Trabzon (1461)",
+        "title": "Son Bizans Kalıntısının Sona Ermesi",
+        "body": "1453’te Konstantinopolis’in düşüşünden sekiz yıl sonra Trabzon İmparatorluğu’nun da Osmanlı’ya katılmasıyla Doğu Roma siyasi mirası tamamen sona erdi.",
+        "refs": [
+          "9",
+          "12"
+        ],
+        "pos": [
+          952,
+          325
+        ]
+      },
+      {
+        "id": "20.4",
+        "place": "Mora (1460)",
+        "title": "Balkanlar’da Tam Hâkimiyet",
+        "body": "İstanbul’un fethi sonrasında düzenlenen seferlerle Mora Despotluğu Osmanlı yönetimine katıldı ve Ege çevresindeki güç dengesi kesin biçimde değişti.",
+        "refs": [
+          "9",
+          "12",
+          "16"
+        ],
+        "pos": [
+          588,
+          502
+        ]
+      },
+      {
+        "id": "20.5",
+        "place": "Atlantik / İpek Yolu",
+        "title": "Dünya Tarihinde Yeni Çağ",
+        "body": "Doğu Akdeniz ve Karadeniz ticaret yollarının Osmanlı denetimine girmesi, Avrupa’da yeni deniz yolları arayışlarını hızlandırarak Coğrafi Keşiflere ve Yeni Çağ’ın dönüşümüne zemin hazırladı.",
+        "refs": [
+          "5",
+          "10"
+        ],
+        "pos": [
+          58,
+          372
+        ]
+      }
+    ],
+    "image": "atlas/map20.png",
+    "type": "Bölge haritası"
+  }
+]
