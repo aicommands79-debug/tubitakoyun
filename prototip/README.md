@@ -1,23 +1,11 @@
-# İstanbul’un Fethi 1453 · Gölge Perdesi
+# İstanbul’un Fethi 1453 · Haritalı prototip
 
-[Çevrimdışı prototipi indir (ZIP, 5,2 MB)](https://github.com/aicommands79-debug/tubitakoyun/raw/refs/heads/main/prototip/Golge-Perdesi-1453.zip) · [Animasyonlar ve sesli videolar](../gorseller/ara-sahneler/)
+[Çevrimdışı sürümü indir](https://github.com/aicommands79-debug/tubitakoyun/releases/download/ara-sahneler-prototip-v3/Golge-Perdesi-1453.zip)
 
-ZIP dosyasını çıkarıp **Golge-Perdesi-1453.html** dosyasını Chrome, Edge veya Firefox’ta açın. **Başlat** ile seçki sırayla oynar. Proje klasöründe çalışıyorsanız doğrudan **index.html** dosyasını da açabilirsiniz. Kurulum ve internet bağlantısı gerekmez.
+ZIP’i çıkarıp Golge-Perdesi-1453.html dosyasını açın. Kurulum gerekmez.
 
-![Haliç’e açılan yol](../gorseller/ara-sahneler/05.gif)
+**Başlat** ile ana sahneyi izleyin. Sahne bitince harita açılır. **Harita** düğmesiyle de doğrudan geçebilirsiniz. Haritadaki numaraya veya listedeki konuma tıklayın. Ara sahne bitince aynı haritaya dönersiniz. Ziyaret edilen konumlar yeşil görünür.
 
-## Oynatma
+**Sonraki ana sahne** ile ilerleyin. **Sahneler** menüsünden istediğiniz ana sahneye geçebilirsiniz. Seçkide 1, 2, 3, 4, 7, 8, 9, 16, 18, 19 ve 20. bölümler ile bunlara bağlı seçilmiş 20 konum bulunur. Rumeli Hisarı 3. haritada tek noktadır.
 
-- **Sahneler** menüsünde 10 perdeden bir konum seçebilirsiniz.
-- **Boşluk** veya perdeye tıklama oynatmayı duraklatır ve sürdürür. **←** ve **→** sahne değiştirir. Zaman çubuğunda sahne içinde ileri veya geri gidebilirsiniz.
-- **Tarihsel bilgi** o konuma ait metni ve kaynakları gösterir. Panel açıkken ses ve hareket durur.
-- 20 ayrı konum toplam 21 kez oynatılır. Rumeli Hisarı seçilen sıraya göre ikinci ve yedinci perdelerde yer alır. Toplam süre yaklaşık 2 dakika 45 saniyedir.
-
-## İçerik ve dosyalar
-
-Sahne metinleri ve kaynaklar mevcut oyunun seçilen ara sahnelerinden alındı. Türkçe seslendirmeler ElevenLabs ile üretildi. Canlandırmalar temsildir. Ortak stil referansı ile Pollinations üzerinden üretilen dekorlar ve kuklalar, çizim koduyla hareket ettirilen nesnelerden ayrıdır. Prototip yalnızca bu seçkiyi içerir.
-
-- **secim.js** sahne sırası, replik zamanları, açıklamalar ve kaynakları içerir.
-- **perde.js** kuklaların eklemlerini, kontrol çubuklarını, dekorları ve nesne hareketlerini çizer.
-- **oyun.js** ses, altyazı, zaman çubuğu ve menüleri yönetir.
-- **paketle.py** tek dosyalık çevrimdışı sürümü paketler. Yeniden oluşturmak için bu klasörde Python 3 ile `python paketle.py` çalıştırın.
+Ana sahnelerde oyunun özgün çizimleri ve sesleri, ara sahnelerde çubuklu kuklalar ve ElevenLabs seslendirmeleri kullanılır. Tarihsel bilgi paneli metinleri ve kaynakları gösterir.

@@ -8,6 +8,8 @@ root = Path(__file__).resolve().parent
 html = (root / "index.html").read_text(encoding="utf8")
 media = {}
 for folder, ext, mime in [
+    ("ana", "png", "image/png"),
+    ("ana", "webp", "image/webp"),
     ("dekor", "webp", "image/webp"),
     ("kukla", "webp", "image/webp"),
     ("ses", "ogg", "audio/ogg"),

@@ -80,3 +80,15 @@ h2{font-size:26px}h3{font-size:21px;color:var(--gold);margin:20px 0 10px}
  main{width:min(96vw,calc((100svh - 169px)*2.6667));padding:0}
  .controls{justify-content:space-between}
 }
+canvas{aspect-ratio:auto}
+#mapBtn{margin:0}
+.mapGrid{display:grid;grid-template-columns:1.75fr 1fr;align-items:center;gap:3%}
+.chart{position:relative}
+.chart img{display:block;width:100%;border:1px solid var(--gold)}
+.chart button{position:absolute;transform:translate(-50%,-50%);border-radius:50%;background:#8d2125;border:2px solid #ffe2a1;color:white;box-shadow:0 3px 10px #0008;font-weight:bold;width:46px;padding:0}
+.mapGrid>div+div button{width:100%;margin:8px 0;border:1px solid var(--line);text-align:left;justify-content:start}
+.mapGrid .seen{background:#205746}
+.mapGrid .forward,.mapGrid button:hover:enabled{background:var(--gold);color:#241521}
+.mapGrid p{color:var(--gold)}
+@media(max-width:760px){.mapGrid{display:block}.chart{margin-bottom:15px}.chart button{width:31px;min-height:31px;font-size:12px}.controls{flex-wrap:wrap}#mapBtn{font-size:13px}}
+@media(max-height:570px) and (orientation:landscape){#mapView{width:91vw;margin-left:calc(50% - 45.5vw)}.mapGrid{display:grid}.mapGrid button{font-size:13px;min-height:32px}}

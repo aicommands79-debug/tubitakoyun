@@ -54,7 +54,7 @@
       <input aria-label="Sahne içinde ilerle" id="seek" type="range" min="0" max="10" step="0.01" value="0">
       <span id="time"></span>
     </div>
-    <div class="controls">
+    <div class="controls"><button class="outline" id="mapBtn">Harita</button>
       <button id="prev" title="Önceki sahne (←)" aria-label="Önceki sahne"><svg style="transform:scaleX(-1)"><use href="#step"/></svg></button>
       <button id="play" disabled><svg><use href="#playIcon"/></svg><span>Başlat</span></button>
       <button id="next" title="Sonraki sahne (→)" aria-label="Sonraki sahne"><svg><use href="#step"/></svg></button>
@@ -65,7 +65,7 @@
     </div>
     <div id="status" role="status"></div>
   </section>
-</main>
+<div id="mapView" hidden></div></main>
 <dialog id="panel">
   <div class="bar"><h2 id="heading"></h2><button id="dismiss" aria-label="Kapat"><svg><use href="#close"/></svg></button></div>
   <div id="content"></div>
