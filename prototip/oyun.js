@@ -28,7 +28,7 @@ function controls(){
 
 function render(){
   if(!ready)return
-  const cue=scene.num?mainFrame():draw(scene.id,t)
+  const cue=draw(scene.id,t)
   if(lastLine!==cue){
     $('line').textContent=scene.lines[cue].text
     $('who').textContent=scene.lines[cue].who || (cue?'II. Tanık':'I. Tanık')
@@ -50,7 +50,7 @@ function loadScene(i,run=false,id=null){
   onMap=false
   $('mapView').hidden=true
   document.querySelector('section').hidden=false
-  $('stage').height=id?600:497
+  $('stage').height=600
   pause()
   index=i;scene=id?{...atlas.scenes[id],id}:playlist[i];t=0;lastLine=-1;complete=false
   $('status').textContent=''
@@ -182,7 +182,7 @@ async function init(){
 
   const files=new Set(['ship','flag'])
   const backdrops=new Set()
-  for(const {cast:[bg,...roles]} of Object.values(atlas.scenes)){
+  for(const {cast:[bg,...roles]} of [...playlist,...Object.values(atlas.scenes)]){
     backdrops.add(bg)
     for(const role of roles){
       if(['scout','sailor','master'].includes(role)){
@@ -197,13 +197,6 @@ async function init(){
     images[id]=im
   }
   await Promise.all([...Array.from(files,id=>load('kukla',id)),...Array.from(backdrops,id=>load('dekor',id))])
-  const names=new Set()
-  for(const ch of playlist){
-    names.add('main'+ch.num)
-    ch.motion.forEach(o=>names.add(o[0]))
-    ch.actors.forEach(a=>{for(let j=0;j<(a[4]?5:2);j++)names.add(a[3]+j)})
-  }
-  await Promise.all(Array.from(names,id=>load('ana',id)))
   draw=createStage($('stage').getContext('2d'),atlas,images)
   ready=true
   $('loading').hidden=true
@@ -215,24 +208,6 @@ init().catch(e=>{
   console.error(e)
 })
 
-function mainFrame(){
-  const c=$('stage').getContext('2d'), q=Math.max(0,scene.lines.findLastIndex(l=>l.at<=t))
-  c.save()
-  c.scale(1600/1740,497/540)
-  c.drawImage(images['main'+scene.num],0,0,1740,540)
-  function place(im,x,y,z,ax){
-    c.drawImage(im,x-im.width*z*ax,y-im.height*z,im.width*z,im.height*z)
-  }
-  const flow=Math.min(1,t/23)
-  for(const [name,x,y,z,d] of scene.motion)place(images[name],x+d*flow,y+(name==='sled'?22*flow:0),z,.5)
-  scene.actors.forEach(([x,y,z,name,d],i)=>{
-    const p=Math.min(1,Math.max(0,(t-1.3)/8.5)),walk=d&&p>0&&p<1
-    const j=walk?[2,3,4,3][Math.floor(t*5)%4]:Number(scene.lines[q].v===i+1&&t%3.5<1.85)
-    place(images[name+j],x+d*p,y-(walk&&j===3?3:0),z/1.5,.47)
-  })
-  c.restore()
-  return q
-}
 function advance(){
   if(index<count-1)loadScene(index+1,true)
   else{

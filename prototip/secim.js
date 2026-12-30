@@ -585,30 +585,6 @@ const atlas = {
           564
         ]
       },
-      "actors": [
-        [
-          539,
-          510,
-          1.28,
-          "fig0rpaper",
-          0
-        ],
-        [
-          1188,
-          515,
-          1.33,
-          "fig4l",
-          0
-        ],
-        [
-          90,
-          535,
-          1.03,
-          "fig7rpaper",
-          235
-        ]
-      ],
-      "motion": [],
       "witness": "Saray görevlisi",
       "lines": [
         {
@@ -616,31 +592,36 @@ const atlas = {
           "text": "Tahtın önündeki kalabalık iki yana açıldı. Genç hükümdar Edirne’ye dönmüştü.",
           "who": "Anlatıcı",
           "v": 0,
-          "at": 0.22
+          "at": 0.2
         },
         {
           "id": "s01_1",
           "text": "Yeni padişahın önüne hangi haritayı sereyim?",
           "who": "Kâtip",
           "v": 1,
-          "at": 6.94
+          "at": 6.28
         },
         {
           "id": "s01_2",
           "text": "İki yakayı da göstersin. Şu dar geçit ikisini birbirine bağlıyor.",
           "who": "Görevli",
           "v": 2,
-          "at": 10.97
+          "at": 9.466
         },
         {
           "id": "s01_3",
           "text": "İkinci Mehmed, ikinci kez tahta çıktığında on dokuz yaşındaydı. Önce barış antlaşmalarını yeniledi ve hazırlıklara girişti.",
           "who": "Anlatıcı",
           "v": 0,
-          "at": 17.17
+          "at": 14.199
         }
       ],
-      "length": 30
+      "length": 23.855,
+      "cast": [
+        "s01",
+        "scout",
+        "master"
+      ]
     },
     {
       "id": "s02",
@@ -670,30 +651,6 @@ const atlas = {
           443
         ]
       },
-      "actors": [
-        [
-          539,
-          510,
-          1.28,
-          "fig0rpaper",
-          0
-        ],
-        [
-          1188,
-          515,
-          1.33,
-          "fig4l",
-          0
-        ],
-        [
-          90,
-          535,
-          1.03,
-          "fig7rpaper",
-          235
-        ]
-      ],
-      "motion": [],
       "witness": "Divan kâtibi",
       "lines": [
         {
@@ -701,31 +658,36 @@ const atlas = {
           "text": "Bizans elçileri, taht üzerinde hak iddia edebilecek Şehzade Orhan için daha fazla para istiyordu.",
           "who": "Anlatıcı",
           "v": 0,
-          "at": 0.22
+          "at": 0.2
         },
         {
           "id": "s02_1",
           "text": "Karaman’dan haber geldi. Sultan dönüş yolunda.",
           "who": "Ulak",
           "v": 1,
-          "at": 8.23
+          "at": 8.509
         },
         {
           "id": "s02_2",
           "text": "Venedik elçisine de haber ver. Macaristan mektubu henüz mühürlenmedi.",
           "who": "Kâtip",
           "v": 2,
-          "at": 13.2
+          "at": 11.928
         },
         {
           "id": "s02_3",
           "text": "Anadolu’daki seferin ardından yenilenen antlaşmalar, Osmanlıların İstanbul’a yönelmesini kolaylaştırdı.",
           "who": "Anlatıcı",
           "v": 0,
-          "at": 19.56
+          "at": 17.079
         }
       ],
-      "length": 30
+      "length": 24.877,
+      "cast": [
+        "s02",
+        "guard",
+        "scout"
+      ]
     },
     {
       "id": "s03",
@@ -758,31 +720,6 @@ const atlas = {
           605
         ]
       },
-      "actors": [
-        [
-          371,
-          507,
-          1.14,
-          "fig2rstone",
-          341
-        ],
-        [
-          1418,
-          525,
-          1.35,
-          "fig3l",
-          0
-        ]
-      ],
-      "motion": [
-        [
-          "boat",
-          1090,
-          353,
-          0.54,
-          166
-        ]
-      ],
       "witness": "Taş ustası",
       "lines": [
         {
@@ -790,31 +727,36 @@ const atlas = {
           "text": "Bin dört yüz elli ikinin baharında, Boğaz’ın en dar yerinde taş üstüne taş konuyordu.",
           "who": "Anlatıcı",
           "v": 0,
-          "at": 0.22
+          "at": 0.2
         },
         {
           "id": "s03_1",
           "text": "Taşı buraya bırak. Karşı kıyıdaki kaleyi görüyor musun?",
           "who": "Usta",
           "v": 1,
-          "at": 7.24
+          "at": 6.884
         },
         {
           "id": "s03_2",
           "text": "Görüyorum. Burç bitince buradan bütün geçidi görebileceğiz.",
           "who": "İşçi",
           "v": 2,
-          "at": 12.64
+          "at": 10.86
         },
         {
           "id": "s03_3",
           "text": "Yaklaşık dört ayda yükselen Rumeli Hisarı, Anadolu Hisarı ile birlikte Karadeniz’den gelen gemilerin geçişini denetledi.",
           "who": "Anlatıcı",
           "v": 0,
-          "at": 18.26
+          "at": 15.128
         }
       ],
-      "length": 30
+      "length": 23.577,
+      "cast": [
+        "s03",
+        "master",
+        "mason"
+      ]
     },
     {
       "id": "s04",
@@ -839,31 +781,6 @@ const atlas = {
           340
         ]
       },
-      "actors": [
-        [
-          220,
-          534,
-          1.24,
-          "fig2r",
-          254
-        ],
-        [
-          1278,
-          500,
-          1.12,
-          "fig3l",
-          0
-        ]
-      ],
-      "motion": [
-        [
-          "cart",
-          710,
-          466,
-          1.66,
-          78
-        ]
-      ],
       "witness": "Dökümhane işçisi",
       "lines": [
         {
@@ -871,31 +788,36 @@ const atlas = {
           "text": "Edirne’de Urban ve Osmanlı ustaları büyük tunç toplar döküyordu. Deneme öncesi tellallar halka haber verdi.",
           "who": "Anlatıcı",
           "v": 0,
-          "at": 0.22
+          "at": 0.2
         },
         {
           "id": "s04_1",
           "text": "Tekerlek çamura gömüldü. Biraz daha tahta getirin!",
           "who": "Arabacı",
           "v": 1,
-          "at": 9.12
+          "at": 8.973
         },
         {
           "id": "s04_2",
           "text": "Önce şu köprüye bakalım. Bu ağırlığı taşımalı.",
           "who": "Yol ustası",
           "v": 2,
-          "at": 14.45
+          "at": 12.485
         },
         {
           "id": "s04_3",
           "text": "İşçilerin bir bölümü yolu düzeltti. Diğerleri dev yükü dengede tutarak İstanbul’a kadar konvoya eşlik etti.",
           "who": "Anlatıcı",
           "v": 0,
-          "at": 19.41
+          "at": 16.243
         }
       ],
-      "length": 30
+      "length": 24.552,
+      "cast": [
+        "s04",
+        "sailor",
+        "master"
+      ]
     },
     {
       "id": "s07",
@@ -916,23 +838,6 @@ const atlas = {
           109
         ]
       },
-      "actors": [
-        [
-          208,
-          530,
-          1.16,
-          "fig1rguard",
-          -79
-        ],
-        [
-          1462,
-          522,
-          1.28,
-          "fig1llight",
-          0
-        ]
-      ],
-      "motion": [],
       "witness": "Hendek başındaki asker",
       "lines": [
         {
@@ -940,31 +845,36 @@ const atlas = {
           "text": "On sekiz Nisan gecesi, Lykos Vadisi’nde açılan gedik karanlıkta güçlükle seçiliyordu.",
           "who": "Anlatıcı",
           "v": 0,
-          "at": 0.22
+          "at": 0.2
         },
         {
           "id": "s07_1",
           "text": "Hendekten ötesini göremiyorum. Meşaleler söndü!",
           "who": "Asker",
           "v": 1,
-          "at": 7.52
+          "at": 6.93
         },
         {
           "id": "s07_2",
           "text": "Geri dönüyoruz. Yanındakileri de çağır, kimse geride kalmasın.",
           "who": "Çavuş",
           "v": 2,
-          "at": 12.57
+          "at": 10.442
         },
         {
           "id": "s07_3",
           "text": "Surların önündeki dar geçitte saldırı durdu. İlk büyük gece hücumunun püskürtülmesi şehirde savunmaya güveni artırdı.",
           "who": "Anlatıcı",
           "v": 0,
-          "at": 18.9
+          "at": 15.082
         }
       ],
-      "length": 30
+      "length": 23.995,
+      "cast": [
+        "s07",
+        "guard",
+        "scout"
+      ]
     },
     {
       "id": "s08",
@@ -985,31 +895,6 @@ const atlas = {
           154
         ]
       },
-      "actors": [
-        [
-          166,
-          502,
-          1.13,
-          "fig3r",
-          99
-        ],
-        [
-          1566,
-          522,
-          1.26,
-          "fig7l",
-          0
-        ]
-      ],
-      "motion": [
-        [
-          "boat",
-          777,
-          464,
-          0.83,
-          162
-        ]
-      ],
       "witness": "Marmara kıyısında bir denizci",
       "lines": [
         {
@@ -1017,31 +902,36 @@ const atlas = {
           "text": "Yirmi Nisan sabahı Marmara’da dört büyük yardım gemisinin yelkenleri belirdi.",
           "who": "Anlatıcı",
           "v": 0,
-          "at": 0.22
+          "at": 0.2
         },
         {
           "id": "s08_1",
           "text": "Rüzgâr kesildi. Gemiler yerinden kıpırdamıyor.",
           "who": "Kayıkçı",
           "v": 1,
-          "at": 6.29
+          "at": 5.769
         },
         {
           "id": "s08_2",
           "text": "Bayrağa bak! Rüzgâr geri döndü. Şimdi Haliç’e gidiyorlar.",
           "who": "Denizci",
           "v": 2,
-          "at": 11.38
+          "at": 9.188
         },
         {
           "id": "s08_3",
           "text": "Yüksek bordalı gemiler Osmanlı kadırgalarını aşarak zincirin ardına geçti. Kuşatma için yeni bir yol aranacaktı.",
           "who": "Anlatıcı",
           "v": 0,
-          "at": 17.86
+          "at": 13.596
         }
       ],
-      "length": 30
+      "length": 22.88,
+      "cast": [
+        "s08",
+        "sailor",
+        "scout"
+      ]
     },
     {
       "id": "s09",
@@ -1063,31 +953,6 @@ const atlas = {
           145
         ]
       },
-      "actors": [
-        [
-          166,
-          502,
-          1.13,
-          "fig3r",
-          99
-        ],
-        [
-          1566,
-          522,
-          1.26,
-          "fig7l",
-          0
-        ]
-      ],
-      "motion": [
-        [
-          "sled",
-          750,
-          422,
-          1.43,
-          112
-        ]
-      ],
       "witness": "Kızak hattındaki işçi",
       "lines": [
         {
@@ -1095,31 +960,36 @@ const atlas = {
           "text": "Yirmi bir Nisan gecesi, Galata sırtlarında yağlanmış kalaslar Tophane’den Haliç’e uzanıyordu.",
           "who": "Anlatıcı",
           "v": 0,
-          "at": 0.22
+          "at": 0.2
         },
         {
           "id": "s09_1",
           "text": "Halat gerildi. Birlikte çekelim. Hazır mısınız?",
           "who": "Usta",
           "v": 1,
-          "at": 7.96
+          "at": 7.673
         },
         {
           "id": "s09_2",
           "text": "Biraz daha! Tepeyi aştık. Aşağıda su görünüyor!",
           "who": "İşçi",
           "v": 2,
-          "at": 13.75
+          "at": 11.277
         },
         {
           "id": "s09_3",
           "text": "Sabah olduğunda onlarca gemi Haliç’teydi. Zincir yerinde duruyordu ama artık şehrin kuzey kıyıları da tehdit altındaydı.",
           "who": "Anlatıcı",
           "v": 0,
-          "at": 19.76
+          "at": 14.757
         }
       ],
-      "length": 30
+      "length": 23.669,
+      "cast": [
+        "s09",
+        "master",
+        "sailor"
+      ]
     },
     {
       "id": "s16",
@@ -1140,23 +1010,6 @@ const atlas = {
           309
         ]
       },
-      "actors": [
-        [
-          462,
-          527,
-          1.21,
-          "fig6r",
-          201
-        ],
-        [
-          1281,
-          531,
-          1.27,
-          "fig4lpaper",
-          0
-        ]
-      ],
-      "motion": [],
       "witness": "Şehir sakini",
       "lines": [
         {
@@ -1164,31 +1017,36 @@ const atlas = {
           "text": "Yirmi dokuz Mayıs öğleden sonra İkinci Mehmed şehre girdi. Ayasofya çevresinde kalabalık bekliyordu.",
           "who": "Anlatıcı",
           "v": 0,
-          "at": 0.22
+          "at": 0.2
         },
         {
           "id": "s16_1",
           "text": "Sokağın başında bir duyuru okudular. Ne söylediler?",
           "who": "Şehir sakini",
           "v": 1,
-          "at": 8.57
+          "at": 8.091
         },
         {
           "id": "s16_2",
           "text": "Can güvenliği sözü verildiğini söylüyorlar. Yakınlarımızı arayalım.",
           "who": "Komşu",
           "v": 2,
-          "at": 13.91
+          "at": 11.881
         },
         {
           "id": "s16_3",
           "text": "Kronikler halka güvence verildiğini aktarır. Savaş ve yağmanın ardından sokaklarda düzeni yeniden kurmak zaman alacaktı.",
           "who": "Anlatıcı",
           "v": 0,
-          "at": 19.98
+          "at": 16.382
         }
       ],
-      "length": 30
+      "length": 25.806,
+      "cast": [
+        "s16",
+        "scout",
+        "master"
+      ]
     },
     {
       "id": "s18",
@@ -1209,23 +1067,6 @@ const atlas = {
           436
         ]
       },
-      "actors": [
-        [
-          371,
-          507,
-          1.14,
-          "fig2rstone",
-          341
-        ],
-        [
-          1418,
-          525,
-          1.35,
-          "fig3l",
-          0
-        ]
-      ],
-      "motion": [],
       "witness": "Eyüp’te bir ziyaretçi",
       "lines": [
         {
@@ -1233,31 +1074,36 @@ const atlas = {
           "text": "Haliç kıyısında, yüzyıllar önce İstanbul önlerinde vefat eden Ebu Eyyub el Ensari’nin mezarı aranıyordu.",
           "who": "Anlatıcı",
           "v": 0,
-          "at": 0.22
+          "at": 0.2
         },
         {
           "id": "s18_1",
           "text": "Kıyıya neden bu kadar çok usta gelmiş?",
           "who": "Ziyaretçi",
           "v": 1,
-          "at": 8.41
+          "at": 9.624
         },
         {
           "id": "s18_2",
           "text": "Buraya bir türbe yapılacak. Yanına da bir cami kurulacak.",
           "who": "Usta",
           "v": 2,
-          "at": 12.19
+          "at": 12.485
         },
         {
           "id": "s18_3",
           "text": "Osmanlı kronikleri, yeri Akşemseddin’in işaret ettiğini anlatır. Eyüp zamanla kentin önemli ziyaret merkezlerinden biri oldu.",
           "who": "Anlatıcı",
           "v": 0,
-          "at": 17.7
+          "at": 17.218
         }
       ],
-      "length": 30
+      "length": 27.106,
+      "cast": [
+        "s18",
+        "scout",
+        "master"
+      ]
     },
     {
       "id": "s19",
@@ -1278,30 +1124,6 @@ const atlas = {
           118
         ]
       },
-      "actors": [
-        [
-          539,
-          510,
-          1.28,
-          "fig0rpaper",
-          0
-        ],
-        [
-          1188,
-          515,
-          1.33,
-          "fig6l",
-          0
-        ],
-        [
-          90,
-          535,
-          1.03,
-          "fig7rpaper",
-          235
-        ]
-      ],
-      "motion": [],
       "witness": "Berat törenindeki görevli",
       "lines": [
         {
@@ -1309,31 +1131,36 @@ const atlas = {
           "text": "Bin dört yüz elli dört yılının ocak ayında Ortodoks Patrikliği için yeni bir dönem başladı.",
           "who": "Anlatıcı",
           "v": 0,
-          "at": 0.22
+          "at": 0.2
         },
         {
           "id": "s19_1",
           "text": "Berat hazır mı? Patrik için gelenler avluda bekliyor.",
           "who": "Kâtip",
           "v": 1,
-          "at": 7.12
+          "at": 6.93
         },
         {
           "id": "s19_2",
           "text": "Hazır. Cemaatin ibadet ve yönetim hakları da metinde yer alıyor.",
           "who": "Görevli",
           "v": 2,
-          "at": 12.59
+          "at": 10.86
         },
         {
           "id": "s19_3",
           "text": "İkinci Mehmed, Gennadios’u patrik olarak onayladı. Bu düzenleme farklı inanç topluluklarının yönetiminde etkili olacaktı.",
           "who": "Anlatıcı",
           "v": 0,
-          "at": 18.73
+          "at": 15.546
         }
       ],
-      "length": 30
+      "length": 24.645,
+      "cast": [
+        "s19",
+        "scout",
+        "master"
+      ]
     },
     {
       "id": "s20",
@@ -1363,23 +1190,6 @@ const atlas = {
           372
         ]
       },
-      "actors": [
-        [
-          371,
-          507,
-          1.14,
-          "fig2rpaper",
-          341
-        ],
-        [
-          1418,
-          525,
-          1.35,
-          "fig3l",
-          0
-        ]
-      ],
-      "motion": [],
       "witness": "Bedestende bir zanaatkâr",
       "lines": [
         {
@@ -1387,31 +1197,36 @@ const atlas = {
           "text": "Fetih sonrasında Anadolu ve Rumeli’den getirilen aileler, ustalar ve tüccarlar mahallelere yerleşti.",
           "who": "Anlatıcı",
           "v": 0,
-          "at": 0.22
+          "at": 0.2
         },
         {
           "id": "s20_1",
           "text": "Dün kepenkleri takmıştık. Bugün ilk kumaşlar geldi.",
           "who": "Zanaatkâr",
           "v": 1,
-          "at": 8.13
+          "at": 8.091
         },
         {
           "id": "s20_2",
           "text": "Çarşıya su da geldi. Yarın komşu dükkân açılıyor.",
           "who": "Tüccar",
           "v": 2,
-          "at": 13.65
+          "at": 11.463
         },
         {
           "id": "s20_3",
           "text": "Bedesten, medreseler ve külliyelerle İstanbul yeni bir başkente dönüşüyordu. Bin dört yüz elli üç, Doğu Roma İmparatorluğu’nun sonu oldu.",
           "who": "Anlatıcı",
           "v": 0,
-          "at": 18.88
+          "at": 15.639
         }
       ],
-      "length": 30
+      "length": 27.013,
+      "cast": [
+        "s20",
+        "sailor",
+        "master"
+      ]
     }
   ]
 };

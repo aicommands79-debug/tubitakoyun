@@ -191,8 +191,51 @@ function createStage(ctx, atlas, art) {
     rect(0,506,1600,96,grad(506,90,'#391b21','#160f1a'))
     line(0,507,1600,507,'#ae6534',3)
     range(23,i=>line(800+(i-11)*77,512,800+(i-11)*91,600,'#d6a15519',2))
-    if(!['1.1','4.1','19.2','4.4'].includes(id))birds(494,83,t)
+    if(!['s01','s02','s19','s20','s07','1.1','4.1','19.2','4.4'].includes(id))birds(494,83,t)
     switch(id){
+      case 's01':
+        lamp(520,135,.67,t);lamp(1080,135,.67,t)
+        if(t>5)desk(800,465,.75,t-5,true)
+        break
+      case 's02':
+        lamp(790,140,.75,t);desk(800,452,1,t,true);break
+      case 's03':
+        ship(1074+112*p,447,.3,t)
+        barrel(495,520,.8);break
+      case 's04':
+        group(673+237*p,451+2*sin(t*4),0,1,()=>{
+          rect(-210,-26,420,35,dark)
+          poly([-198,-119,190,-105,209,-123,234,-123,234,-23,-198,-23],grad(-120,97,'#604020','#e8af59','#5e321d','#31191a'),ink,6)
+          for(const dx of [-179,-139,12,127,204]){rect(dx,-115,13,91,ink);rect(dx+3,-111,4,84,brass)}
+          range(7,i=>star(i*40-111,-69,11,gold))
+          for(const dx of [-141,131])group(dx,15,p*4.9,1,()=>{
+            oval(0,0,51,51,dark,ink,8)
+            range(12,i=>line(0,0,47*cos(tau*i/12),47*sin(tau*i/12),brass,4))
+            oval(0,0,15,15,ink,gold,3)
+          })
+        });break
+      case 's07':
+        rect(0,0,1600,505,'#10163755')
+        range(27,i=>{const q=(t*.34+i*.11)%1;oval(800+sin(i*5+q)*135,423-q*190,2,3,gold)})
+        glow(782,420,160+13*cos(t*6),'#ff802887');break
+      case 's08':
+        range(4,i=>ship(458+174*i+165*p,369+22*i,.31+.044*i,t+i));break
+      case 's09':
+        group(802,427,.15,1,()=>{
+          range(19,i=>{rect(-432+48*i,-18,22,58,ink);rect(-429+48*i,-15,7,51,brass)})
+          rect(-450,-19,900,13,dark)
+          c.drawImage(art.ship,-395+184*p,-319)
+        });break
+      case 's16':
+        desk(800,432,1,t,true);pennant(565,487,1.05,t,-1);break
+      case 's18':
+        glow(800,302,240+10*sin(t),'#ffd58d55')
+        range(12,i=>{const x=467+i*58;line(x,503,x+6*sin(t+i),475,teal,3);star(x+6*sin(t+i),472,9,gold)})
+        break
+      case 's19':
+        lamp(520,135,.73,t);lamp(1080,135,.73,t);desk(800,437,1,t,true);break
+      case 's20':
+        loom(681,t);cart(1030-82*p,526,t,true);break
       case '1.4':
         desk(800,421,.98,t,true)
         pennant(560,496,1.5,t,-1);pennant(1040,496,1.5,t,1)
@@ -334,15 +377,15 @@ function createStage(ctx, atlas, art) {
   }
 
   return function draw(id,t){
-    const scene=atlas.scenes[id]
+    const scene=atlas.scenes[id] || atlas.chapters.find(ch=>ch.id===id)
     const [bg,left,right]=scene.cast
     c.save();c.scale(c.canvas.width/1600,c.canvas.height/600)
     c.lineCap='round'; c.lineJoin='round'
     scenery(id,bg,t,clamp(t/scene.length))
     const cue=scene.lines.findLastIndex(l=>l.at<=t)
     const power=cue<0?0:clamp((t-scene.lines[cue].at)*5)*clamp(((scene.lines[cue+1]?.at??scene.length)-t)*4)
-    puppet(left,0,t,cue===0?power:0,clamp((t-.12)/3.1))
-    puppet(right,1,t,cue===1?power:0,0)
+    puppet(left,0,t,scene.lines[cue]?.v===1?power:0,clamp((t-.12)/3.1))
+    puppet(right,1,t,scene.lines[cue]?.v===2?power:0,0)
     frame()
     c.restore()
     return Math.max(0,cue)
