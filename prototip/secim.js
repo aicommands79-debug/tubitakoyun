@@ -66,16 +66,16 @@ const atlas = {
         "scout",
         "guard"
       ],
-      "length": 10,
+      "length": 7.067,
       "lines": [
         {
           "v": 1,
-          "at": 0.22,
+          "at": 0.18,
           "text": "Konya’dan gelen haberi duydun mu?"
         },
         {
           "v": 2,
-          "at": 3.36,
+          "at": 2.573,
           "text": "İbrahim Bey sınırda harekete geçmiş. Sultan önce Anadolu’ya dönecek."
         }
       ]
@@ -93,16 +93,16 @@ const atlas = {
         "guard",
         "master"
       ],
-      "length": 10,
+      "length": 8.832,
       "lines": [
         {
           "v": 1,
-          "at": 0.22,
+          "at": 0.18,
           "text": "Belgrad yolundaki ulak geri döndü mü?"
         },
         {
           "v": 2,
-          "at": 3.57,
+          "at": 2.945,
           "text": "Döndü. Macaristan’la ateşkes yenilenince sınırdaki gerginlik biraz azaldı."
         }
       ]
@@ -120,16 +120,16 @@ const atlas = {
         "scout",
         "sailor"
       ],
-      "length": 10,
+      "length": 7.717,
       "lines": [
         {
           "v": 1,
-          "at": 0.22,
+          "at": 0.18,
           "text": "Buradan geçen bütün gemileri görebilir miyiz?"
         },
         {
           "v": 2,
-          "at": 3.91,
+          "at": 3.084,
           "text": "Görüyoruz ama hepsini durduramıyoruz. Karşı kıyıya da bir hisar kurulacakmış."
         }
       ]
@@ -147,16 +147,16 @@ const atlas = {
         "sailor",
         "scout"
       ],
-      "length": 10,
+      "length": 7.485,
       "lines": [
         {
           "v": 1,
-          "at": 0.22,
+          "at": 0.18,
           "text": "Dümeni kır, kıyıdan işaret veriyorlar!"
         },
         {
           "v": 2,
-          "at": 4.05,
+          "at": 2.62,
           "text": "Yeni hisardan izin almadan artık Boğaz’ı geçemeyiz. Yelkenleri indir."
         }
       ]
@@ -174,16 +174,16 @@ const atlas = {
         "master",
         "sailor"
       ],
-      "length": 10,
+      "length": 7.903,
       "lines": [
         {
           "v": 1,
-          "at": 0.22,
+          "at": 0.18,
           "text": "Kefe’den çıkan gemide ne var?"
         },
         {
           "v": 2,
-          "at": 3.05,
+          "at": 2.388,
           "text": "Buğday çuvalları. İstanbul’a varması için önce yeni hisarın önünden geçmesi gerekiyor."
         }
       ]
@@ -201,16 +201,16 @@ const atlas = {
         "guard",
         "master"
       ],
-      "length": 10,
+      "length": 7.578,
       "lines": [
         {
           "v": 1,
-          "at": 0.22,
+          "at": 0.18,
           "text": "Divanda bugün kimler var?"
         },
         {
           "v": 2,
-          "at": 3.05,
+          "at": 2.202,
           "text": "Çandarlı Paşa da orada. Yeni hükümdarın çevresinde yeni yüzler görüyorum."
         }
       ]
@@ -228,16 +228,16 @@ const atlas = {
         "mason",
         "master"
       ],
-      "length": 10,
+      "length": 7.903,
       "lines": [
         {
           "v": 1,
-          "at": 0.22,
+          "at": 0.18,
           "text": "Kalıpları hazırladınız mı?"
         },
         {
           "v": 2,
-          "at": 2.86,
+          "at": 2.248,
           "text": "Tunç hazır. Bakırla kalayı karıştırdık. Bu büyük döküm için çok malzeme gerekti."
         }
       ]
@@ -255,16 +255,16 @@ const atlas = {
         "sailor",
         "master"
       ],
-      "length": 10.7,
+      "length": 8.414,
       "lines": [
         {
           "v": 1,
-          "at": 0.22,
+          "at": 0.18,
           "text": "Venedik’ten yardım gemileri çıkacak mı?"
         },
         {
           "v": 2,
-          "at": 3.64,
+          "at": 2.713,
           "text": "Tüccarlar beklemek istiyor. Osmanlı limanlarıyla alışverişi kaybetmekten korkuyorlar."
         }
       ]
@@ -282,16 +282,16 @@ const atlas = {
         "master",
         "scout"
       ],
-      "length": 10,
+      "length": 7.624,
       "lines": [
         {
           "v": 1,
-          "at": 0.22,
+          "at": 0.18,
           "text": "Galata kapılarını kime açacak?"
         },
         {
           "v": 2,
-          "at": 3.24,
+          "at": 2.48,
           "text": "İki yakayla da ticaret yapıyoruz. Burada herkes tarafsız kalmaktan söz ediyor."
         }
       ]
@@ -309,16 +309,16 @@ const atlas = {
         "sailor",
         "master"
       ],
-      "length": 10,
+      "length": 7.578,
       "lines": [
         {
           "v": 1,
-          "at": 0.22,
+          "at": 0.18,
           "text": "Bu kütükleri neden denize indiriyoruz?"
         },
         {
           "v": 2,
-          "at": 3.54,
+          "at": 2.62,
           "text": "Zinciri suyun üstünde tutacaklar. Öbür ucunu Galata kıyısına bağlayacağız."
         }
       ]
@@ -336,16 +336,16 @@ const atlas = {
         "guard",
         "scout"
       ],
-      "length": 10,
+      "length": 7.624,
       "lines": [
         {
           "v": 1,
-          "at": 0.22,
+          "at": 0.18,
           "text": "Tepeden Haliç’in öbür yakası görünüyor."
         },
         {
           "v": 2,
-          "at": 3.67,
+          "at": 2.806,
           "text": "Bak, kara surları kadar kalabalık değil. Kıyıda çok az nöbetçi var."
         }
       ]
@@ -363,16 +363,16 @@ const atlas = {
         "sailor",
         "master"
       ],
-      "length": 10,
+      "length": 7.253,
       "lines": [
         {
           "v": 1,
-          "at": 0.22,
+          "at": 0.18,
           "text": "Bu kalasları nereye sereceğiz?"
         },
         {
           "v": 2,
-          "at": 3.26,
+          "at": 2.202,
           "text": "Kasımpaşa’ya kadar. Kızakların rahatça kayması için tahtalar yağlanacak."
         }
       ]
@@ -390,16 +390,16 @@ const atlas = {
         "scout",
         "sailor"
       ],
-      "length": 10.4,
+      "length": 7.903,
       "lines": [
         {
           "v": 1,
-          "at": 0.22,
+          "at": 0.18,
           "text": "Şu direkler dün burada mıydı?"
         },
         {
           "v": 2,
-          "at": 2.98,
+          "at": 2.248,
           "text": "Hayır. Gemileri gece tepeden geçirmişler. Sabah Haliç’te görünce gözlerime inanamadım."
         }
       ]
@@ -417,16 +417,16 @@ const atlas = {
         "guard",
         "master"
       ],
-      "length": 10,
+      "length": 7.95,
       "lines": [
         {
           "v": 1,
-          "at": 0.22,
+          "at": 0.18,
           "text": "Trabzon’dan son haber nedir?"
         },
         {
           "v": 2,
-          "at": 3.25,
+          "at": 2.759,
           "text": "İstanbul’un fethinden sekiz yıl sonra Trabzon da Osmanlı yönetimine geçti."
         }
       ]
@@ -445,16 +445,16 @@ const atlas = {
         "master",
         "sailor"
       ],
-      "length": 10,
+      "length": 7.624,
       "lines": [
         {
           "v": 1,
-          "at": 0.22,
+          "at": 0.18,
           "text": "Mora’daki yolculuğun nasıl geçti?"
         },
         {
           "v": 2,
-          "at": 3.38,
+          "at": 2.62,
           "text": "Yarımadada yönetim değişti. Limanlarda şimdi Ege’deki yeni dengeler konuşuluyor."
         }
       ]
@@ -472,16 +472,16 @@ const atlas = {
         "guard",
         "master"
       ],
-      "length": 10,
+      "length": 8.832,
       "lines": [
         {
           "v": 1,
-          "at": 0.22,
+          "at": 0.18,
           "text": "Saray yine Edirne’de mi kalacak?"
         },
         {
           "v": 2,
-          "at": 3.14,
+          "at": 2.991,
           "text": "Sultan İstanbul’u yönetim merkezi yapmak istiyor. Şehrin ihtiyaçları kayda geçiriliyor."
         }
       ]
@@ -499,16 +499,16 @@ const atlas = {
         "scout",
         "guard"
       ],
-      "length": 10,
+      "length": 7.81,
       "lines": [
         {
           "v": 1,
-          "at": 0.22,
+          "at": 0.18,
           "text": "Mora’dan İstanbul’a asker gidecek mi?"
         },
         {
           "v": 2,
-          "at": 3.65,
+          "at": 2.806,
           "text": "Turahan Bey’in akını başladı. Buradaki birliklerin ayrılması şimdi çok zor."
         }
       ]
@@ -527,16 +527,16 @@ const atlas = {
         "scout",
         "master"
       ],
-      "length": 10,
+      "length": 8.321,
       "lines": [
         {
           "v": 1,
-          "at": 0.22,
+          "at": 0.18,
           "text": "Yoldaki kafile nereden geliyor?"
         },
         {
           "v": 2,
-          "at": 3.32,
+          "at": 2.759,
           "text": "Rumeli’den aileler getirilmiş. Aralarında dokumacılar ve başka ustalar da var."
         }
       ]
@@ -554,16 +554,16 @@ const atlas = {
         "master",
         "sailor"
       ],
-      "length": 10,
+      "length": 7.903,
       "lines": [
         {
           "v": 1,
-          "at": 0.22,
+          "at": 0.18,
           "text": "Tezgâhları da yanınızda mı getirdiniz?"
         },
         {
           "v": 2,
-          "at": 3.39,
+          "at": 2.898,
           "text": "Evet. Karaman’dan yola çıktık. İstanbul’da yeni bir dükkân kuracağız."
         }
       ]
@@ -581,16 +581,16 @@ const atlas = {
         "sailor",
         "scout"
       ],
-      "length": 10.7,
+      "length": 8.553,
       "lines": [
         {
           "v": 1,
-          "at": 0.22,
+          "at": 0.18,
           "text": "Tüccarlar neden başka yolları tartışıyor?"
         },
         {
           "v": 2,
-          "at": 3.85,
+          "at": 2.666,
           "text": "Doğu Akdeniz’de dengeler değişiyor. Batıda da uzak denizlere açılan yeni yollar aranıyor."
         }
       ]
