@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#180e18">
+<title>İstanbul’un Fethi 1453 · Gölge Perdesi</title>
+<link rel="stylesheet" href="perde.css">
+</head>
+<body>
+<svg id="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <symbol id="rosette" viewBox="0 0 48 48">
+    <g stroke="currentColor" stroke-width="1.6" fill="none">
+      <path d="M24 1 31 7H41V17L47 24 41 31V41H31L24 47 17 41H7V31L1 24 7 17V7H17Z"/>
+      <path d="M24 6Q13 15 24 24 35 15 24 6M24 42Q13 33 24 24 35 33 24 42M6 24Q15 13 24 24 15 35 6 24M42 24Q33 13 24 24 33 35 42 24"/>
+      <path d="M11 11 24 16 37 11 32 24 37 37 24 32 11 37 16 24Z"/>
+      <circle cx="24" cy="24" r="4" fill="#bd5d39"/>
+    </g>
+  </symbol>
+  <symbol id="list" viewBox="0 0 24 24"><path d="M8 5h13M8 12h13M8 19h13M3 5h.5M3 12h.5M3 19h.5"/></symbol>
+  <symbol id="book" viewBox="0 0 24 24"><path d="M12 6Q8 3 2 5v14q5-2 10 1 5-3 10-1V5q-6-2-10 1v14"/></symbol>
+  <symbol id="playIcon" viewBox="0 0 24 24"><path d="M6 4 20 12 6 20Z" fill="currentColor"/></symbol>
+  <symbol id="pauseIcon" viewBox="0 0 24 24"><path d="M7 5v14M17 5v14" stroke-width="4"/></symbol>
+  <symbol id="step" viewBox="0 0 24 24"><path d="M5 5 15 12 5 19Z" fill="currentColor"/><path d="M19 5v14"/></symbol>
+  <symbol id="volume" viewBox="0 0 24 24"><path d="M3 9h4l5-5v16l-5-5H3ZM16 8q4 4 0 8M19 5q7 7 0 14"/></symbol>
+  <symbol id="muteIcon" viewBox="0 0 24 24"><path d="M3 9h4l5-5v16l-5-5H3ZM16 9l6 6m0-6-6 6"/></symbol>
+  <symbol id="expand" viewBox="0 0 24 24"><path d="M3 9V3h6M15 3h6v6M21 15v6h-6M9 21H3v-6"/></symbol>
+  <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+  <symbol id="replay" viewBox="0 0 24 24"><path d="M4 10a8.5 8.5 0 1 1 1 7M4 4v6h6"/></symbol>
+</svg>
+<main>
+  <header>
+    <svg class="seal"><use href="#rosette"/></svg>
+    <div class="brand">İstanbul’un Fethi <em>1453</em><small>Gölge Perdesi</small></div>
+    <button id="menu" class="outline"><svg><use href="#list"/></svg>Sahneler</button>
+  </header>
+  <section aria-label="Gölge oyunu">
+    <div class="heading">
+      <div>
+        <div class="kicker"><span id="chapter"></span><span class="gem"></span><span id="number"></span></div>
+        <h1 id="place"></h1>
+      </div>
+      <button id="info" aria-label="Tarihsel bilgi" class="text"><svg><use href="#book"/></svg><span>Tarihsel bilgi</span></button>
+    </div>
+    <div class="box">
+      <canvas id="stage" width="1600" height="600" aria-label="Çubuklu kukla sahnesi"></canvas>
+      <div id="loading">Perde hazırlanıyor…</div>
+      <div class="subtitle" aria-live="polite">
+        <div class="speaker"><svg><use href="#rosette"/></svg><b id="who"></b></div>
+        <div id="line"></div>
+      </div>
+    </div>
+    <div class="progress">
+      <input aria-label="Sahne içinde ilerle" id="seek" type="range" min="0" max="10" step="0.01" value="0">
+      <span id="time"></span>
+    </div>
+    <div class="controls">
+      <button id="prev" title="Önceki sahne (←)" aria-label="Önceki sahne"><svg style="transform:scaleX(-1)"><use href="#step"/></svg></button>
+      <button id="play" disabled><svg><use href="#playIcon"/></svg><span>Başlat</span></button>
+      <button id="next" title="Sonraki sahne (→)" aria-label="Sonraki sahne"><svg><use href="#step"/></svg></button>
+      <span id="count"></span>
+      <button id="again" title="Sahneyi tekrarla" aria-label="Sahneyi tekrarla"><svg><use href="#replay"/></svg></button>
+      <button id="sound" aria-label="Sesi kapat"><svg><use href="#volume"/></svg></button>
+      <button id="full" title="Tam ekran" aria-label="Tam ekran"><svg><use href="#expand"/></svg></button>
+    </div>
+    <div id="status" role="status"></div>
+  </section>
+</main>
+<dialog id="panel">
+  <div class="bar"><h2 id="heading"></h2><button id="dismiss" aria-label="Kapat"><svg><use href="#close"/></svg></button></div>
+  <div id="content"></div>
+</dialog>
+<audio id="voice" preload="auto"></audio>
+<script src="secim.js"></script>
+<script src="perde.js"></script>
+<script src="oyun.js"></script>
+</body>
+</html>

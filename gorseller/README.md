@@ -1,5 +1,7 @@
 # İstanbul’un Fethi 1453
 
+[10 perdelik ara sahne prototipi](../prototip/) · [GIF ve sesli video galerisi](ara-sahneler/)
+
 [Üç sahnenin çubuklu kukla animasyonlarını izle](animasyon/)
 
 Üç sürümde de ilk repliğin başlamasından 0,55 saniye sonra alınan oyun içi görüntüler. Tam boy görmek için kareye tıklayın.
